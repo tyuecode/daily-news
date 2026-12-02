@@ -35,6 +35,7 @@ from typing import Any, Optional
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import normalize as N  # noqa: E402
+import script_text as ST  # noqa: E402  稿件归一化与哈希，与 make_audio.py 共用
 
 # --------------------------------------------------------------------------
 # 常量
@@ -1088,7 +1089,9 @@ def load_audio_index(audio_dir: Path, briefings: list[dict], issues: list) -> di
         script_text = ""
         if script_path.exists():
             script_text = script_path.read_text(encoding="utf-8", errors="replace")
-            script_hash = hashlib.sha256(script_text.encode("utf-8")).hexdigest()
+            # 必须用与 make_audio.py 相同的口径（先归一化再哈希），
+            # 否则稿件里的首尾空白/连续空行会让这里永远判成「陈旧音频」
+            script_hash = ST.script_fingerprint(script_text)
 
         try:
             meta = json.loads(meta_path.read_text(encoding="utf-8"))

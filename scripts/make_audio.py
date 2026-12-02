@@ -36,6 +36,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import script_text  # noqa: E402  稿件归一化与哈希的唯一实现
+
 try:
     import edge_tts
 except ImportError:  # pragma: no cover
@@ -68,21 +72,14 @@ def sha256_text(text: str) -> str:
 
 
 def clean_text(raw: str) -> str:
-    """清理 TTS 文本：去 BOM、统一换行、压缩多余空白。"""
-    text = raw.replace("\ufeff", "")
-    text = text.replace("\r\n", "\n").replace("\r", "\n")
-    lines = [ln.strip() for ln in text.split("\n")]
-    out: list[str] = []
-    blank = False
-    for ln in lines:
-        if not ln:
-            if not blank:
-                out.append("")
-            blank = True
-        else:
-            out.append(ln)
-            blank = False
-    return "\n".join(out).strip()
+    """
+    清理 TTS 文本。
+
+    实现已移到 script_text.py，与 build_site.py 共用同一份，
+    避免「生成用归一化哈希、校验用原文哈希」导致陈旧音频误报。
+    此函数保留为薄封装，兼容既有调用。
+    """
+    return script_text.clean_text(raw)
 
 
 def collect_jobs(src_dir: Path, only: Optional[str]) -> list[tuple[str, Path]]:
@@ -217,7 +214,8 @@ async def main_async(args: argparse.Namespace) -> int:
             failed.append((date, "稿件内容为空"))
             continue
 
-        digest = sha256_text(text)
+        # 统一走 script_text.script_fingerprint，与 build_site.py 的校验口径一致
+        digest = script_text.script_fingerprint(raw)
         meta_path = out_dir / f"{date}.json"
         meta = read_meta(meta_path)
         old_voices = meta.get("voices") if isinstance(meta.get("voices"), dict) else {}
