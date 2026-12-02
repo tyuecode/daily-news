@@ -1082,7 +1082,7 @@
         "category": "中国政策与政务",
         "location": "中国（入境政策）",
         "event_time": "2026-12-01（外交部例行记者会宣布延长政策）",
-        "publish_time": "Reuters：2026-12-01 07:39 UTC（北京时间15:39）；外交部：2026-12-01（网页登记日期）",
+        "publish_time": "外交部通知：2026-12-01（官网登记日期，未列具体时分）",
         "summary": "中国宣布将对49个国家普通护照持有人实施的单方面免签入境政策延长至2028年12月31日。符合条件人员可因商务、旅游、探亲、交流访问或过境等目的免签入境，停留不超过30天，具体适用国家和入境条件以外交部及驻外使领馆公告为准。",
         "key_facts": [
           "延长对象为49个国家普通护照持有人。",
@@ -1124,12 +1124,6 @@
             "title": "关于延长对49国普通护照持有人免签政策的通知",
             "url": "https://www.fmprc.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html",
             "publish_time": "2026-12-01（网页登记日期）"
-          },
-          {
-            "organization": "Reuters",
-            "title": "China extends visa-free entry policy for 49 countries until end of 2028",
-            "url": "https://www.reuters.com/world/asia-pacific/china-extends-visa-free-entry-policy-49-countries-end-2028-2026-12-01/",
-            "publish_time": "2026-12-01 07:39 UTC"
           }
         ],
         "follow_up": [
