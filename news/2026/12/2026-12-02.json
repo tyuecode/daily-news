@@ -1,0 +1,1776 @@
+{
+  "briefing_config": {
+    "title": "每日国际与中国热点新闻早报",
+    "news_date": "2026-12-02",
+    "generated_at": "2026-12-02T09:18:10+08:00",
+    "timezone": "Asia/Shanghai",
+    "coverage_period": "2026-12-01 09:18:10 至 2026-12-02 09:18:10（北京时间，Asia/Shanghai）"
+  },
+  "daily_overview": {
+    "headline": "乌克兰战事与霍尔木兹航运风险推高外部不确定性，欧盟碳边境规则扩围，朝鲜领导人访华",
+    "international_overview": "过去24小时，俄罗斯对乌克兰发动大规模导弹和无人机袭击，多地能源设施受损；伊朗方面声称三艘油轮在霍尔木兹海峡附近触雷，但该说法尚未独立核实，油价已上涨近5%；欧盟就扩大碳边境调节机制达成临时协议。全球制造业调查显示人工智能相关需求仍支撑部分工厂活动，美国职位空缺回升，南加州遭遇强降雨。",
+    "china_overview": "习近平会见金正恩；商务部就欧盟碳边境规则扩围影响征求意见；对49国普通护照持有人的免签政策延长至2028年底。中国官方制造业PMI为49.4，RatingDog调查为51.6，样本口径不同但共同显示复苏分化。美国国会审查英伟达相关跨境算力安排，国内机器人出口管制和研发伦理政策进入持续观察期。",
+    "key_takeaways": [
+      "乌克兰遭大规模导弹和无人机袭击，能源设施与冬季民生保障承压，后续防空和外交动向值得关注。",
+      "霍尔木兹海峡油轮触雷说法目前只有伊朗方面声明，尚未独立证实；但国际油价已上涨近5%，中国能源进口成本风险上升。",
+      "欧盟拟从2028年起将碳边境调节机制扩展至417类下游产品，中国商务部已启动影响征求意见。",
+      "习近平会见金正恩，双方强调深化传统友好与务实合作；公开报道尚未显示新的正式条约或核问题安排。",
+      "中国制造业PMI官方与RatingDog调查分化，英伟达跨境算力调查则凸显先进AI芯片和海外云算力合规风险。"
+    ]
+  },
+  "top_5_headlines": [
+    {
+      "id": "INT-20261202-01",
+      "title": "俄罗斯对乌克兰发动大规模导弹与无人机袭击，多地能源设施受损",
+      "category": "国际政治与外交",
+      "location": "乌克兰（基辅、切尔卡瑟等地区）",
+      "event_time": "2026-12-01（乌克兰当地时间；基辅市政府时间线自05:57起记录空袭警报与袭击进展，首轮攻击具体时刻未完整披露）",
+      "publish_time": "Reuters：2026-12-01 08:25 UTC（北京时间16:25）；基辅市政府：2026-12-01 13:13（乌克兰当地时间，UTC+2；北京时间19:13）",
+      "summary": "乌方称俄罗斯在白天发动大规模导弹和无人机袭击。Reuters报道基辅至少5人死亡、62人受伤，乌总理称7个地区的能源设施受损，电力、供暖和供水出现中断；乌方总统称袭击使用约40枚弹道及巡航导弹、近百架无人机。",
+      "key_facts": [
+        "乌克兰总统称袭击动用了约40枚弹道及巡航导弹和近百架无人机。",
+        "基辅市长通报至少5人死亡、62人受伤，部分伤者住院。",
+        "乌总理称7个地区的能源设施受损；基辅部分地区电力、集中供暖和供水受到影响。",
+        "基辅市政府公布了12月1日当天的空袭警报、交通管制和救援信息。"
+      ],
+      "importance_score": 9.4,
+      "importance_reason": "袭击规模大，直接冲击冬季民用能源与交通设施，并可能影响欧洲安全和能源风险定价。",
+      "impact_assessment": {
+        "level": "高",
+        "period": "短期至中期",
+        "confidence": "高",
+        "details": "人员伤亡和能源设施受损已由多方报道；后续攻击规模、停电持续时间及外交后果仍在发展。"
+      },
+      "china_impact_analysis": {
+        "degree": "中",
+        "horizon": "短期至中期",
+        "confidence": "中",
+        "channels": {
+          "trade": "中：若冲突扩大，欧洲能源、粮食和运输成本可能波动；目前没有中国直接贸易中断证据。",
+          "finance": "中：地缘风险可能推升避险需求，增加全球股债和汇率波动。",
+          "technology": "中：防空、无人机、电子战和军民两用技术竞争可能加速。",
+          "industry": "中：欧洲能源基础设施修复和国防采购可能改变部分工业订单。",
+          "energy": "中：欧洲能源风险可能间接影响全球天然气、成品油和电力价格。",
+          "employment": "低：对中国就业的直接影响有限。",
+          "public_livelihood": "中：能源和粮食价格若持续波动，可能通过进口成本间接传导。",
+          "policy": "中：中国外交和能源安全部门需持续评估冲突外溢风险。"
+        }
+      },
+      "verification_status": "已确认袭击发生；Reuters与基辅市政府当日通报相互印证。伤亡和受损范围可能随救援进展更新。",
+      "developing_details": [
+        "乌方表示可能还有后续导弹攻击。",
+        "能源设施恢复情况、冬季供暖和供水保障仍需跟踪。",
+        "乌方已向北约通报防空需求；后续防空弹药交付和外交接触值得观察。"
+      ],
+      "sources": [
+        {
+          "organization": "Reuters",
+          "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+          "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+          "publish_time": "2026-12-01 08:25 UTC"
+        },
+        {
+          "organization": "基辅市政府",
+          "title": "Ворожа атака на столицю 1 грудня（12月1日基辅遭袭通报）",
+          "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-1-hrudnia",
+          "publish_time": "2026-12-01 13:13（乌克兰当地时间，UTC+2）"
+        }
+      ],
+      "follow_up": [
+        "跟踪基辅及其他地区伤亡、停电和供暖恢复数据。",
+        "观察乌克兰防空弹药交付、北约表态及年内下一轮谈判安排。"
+      ],
+      "tags": [
+        "乌克兰",
+        "俄罗斯",
+        "导弹袭击",
+        "能源设施",
+        "北约",
+        "人道风险"
+      ]
+    },
+    {
+      "id": "INT-20261202-02",
+      "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷，航运说法尚未独立核实",
+      "category": "国际政治与外交",
+      "location": "霍尔木兹海峡、阿曼穆桑代姆半岛附近海域",
+      "event_time": "2026-12-01（伊朗革命卫队声明所称事故日期；实际事故时间、船名和船旗尚未独立确认）",
+      "publish_time": "Reuters：2026-12-01 11:31 UTC（北京时间19:31）；The National：2026-12-01（页面更新时刻标示为16:33，时区未注明）",
+      "summary": "伊朗革命卫队海军声称三艘油轮在试图驶离霍尔木兹海峡时触雷并起火。Reuters未能独立确认事故，伊方没有公布船名、船旗、船员和伤亡信息；The National明确指出该说法无法独立核实。同期国际油价上涨近5%，能源供应风险成为市场焦点。",
+      "key_facts": [
+        "伊朗革命卫队称三艘未具名油轮触雷并发生爆炸或火灾。",
+        "Reuters指出，海事安全机构记录的相关事件数量与伊朗革命卫队说法并不总是一致。",
+        "The National报道布伦特原油上涨约4.7%至每桶94.67美元，西德克萨斯中质原油上涨约4.9%至每桶86.45美元。",
+        "目前没有可靠公开资料确认涉事船只名称、船旗、船员伤亡或航道实际关闭。"
+      ],
+      "importance_score": 9,
+      "importance_reason": "霍尔木兹海峡是全球重要能源运输通道；即使事故说法尚未证实，市场已对航运风险作出明显反应。",
+      "impact_assessment": {
+        "level": "高",
+        "period": "短期",
+        "confidence": "中",
+        "details": "油价上涨和伊方声明可核实；油轮实际触雷、航道受阻程度尚未独立确认。"
+      },
+      "china_impact_analysis": {
+        "degree": "高",
+        "horizon": "短期至中期",
+        "confidence": "中",
+        "channels": {
+          "trade": "中：若航运保险和绕航成本上升，中国中东原油进口及相关海运贸易成本可能增加。",
+          "finance": "中：油价上涨可能推升能源板块波动、通胀预期和人民币风险溢价。",
+          "technology": "低：暂无直接科技供应链影响。",
+          "industry": "中：炼化、化工、航空和物流企业可能面临原料与运输成本上行。",
+          "energy": "高：若航道风险持续，原油到岸成本、运费和保险费可能上升；目前无中国供应中断证据。",
+          "employment": "低至中：能源密集行业成本上升可能压缩部分企业利润。",
+          "public_livelihood": "中：若油价持续高位，交通、物流和部分化工消费品价格可能受到间接影响。",
+          "policy": "中：需要关注战略库存、进口来源多元化和海上通道安全评估。"
+        }
+      },
+      "verification_status": "未独立核实：目前确认的是伊朗革命卫队作出声明；Reuters与The National均提示无法独立确认油轮触雷事实。油价上涨为媒体报道的市场数据，不等于事故已被证实。",
+      "developing_details": [
+        "需要出现具名船舶、船旗国、船东、船员情况或独立海事机构通报，才能进一步确认事故。",
+        "关注霍尔木兹海峡船舶通行量、战争险保费、航运绕行及原油价格。",
+        "伊朗议会高层关于限制海湾石油出口的表态仍属政治威胁，不能等同于已经实施封锁。"
+      ],
+      "sources": [
+        {
+          "organization": "Reuters",
+          "title": "Iran says three tankers hit naval mines near the Strait of Hormuz",
+          "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/",
+          "publish_time": "2026-12-01 11:31 UTC"
+        },
+        {
+          "organization": "The National",
+          "title": "Oil up nearly 5% on supply concerns amid rising regional tension",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
+          "publish_time": "2026-12-01 16:33（网页标示，时区未注明）"
+        }
+      ],
+      "follow_up": [
+        "等待独立海事安全机构、船旗国和船东信息。",
+        "跟踪布伦特原油、油轮运费、战争险保费及霍尔木兹海峡通行情况。"
+      ],
+      "tags": [
+        "伊朗",
+        "霍尔木兹海峡",
+        "原油",
+        "航运安全",
+        "未独立核实",
+        "能源价格"
+      ]
+    },
+    {
+      "id": "CHN-20261202-01",
+      "title": "习近平会见金正恩，双方表示将深化中朝传统友好与务实合作",
+      "category": "中国政策与政务",
+      "location": "中国北京",
+      "event_time": "2026-12-01（会谈在北京举行；公开报道未披露具体开始时分）",
+      "publish_time": "中国政府网：2026-12-01 16:57（北京时间）；Reuters：2026-12-01 22:39 UTC（北京时间12月2日06:39）",
+      "summary": "习近平在北京会见来华访问的朝鲜劳动党总书记、国务委员长金正恩。双方表示将延续传统友好关系并深化务实合作。公开报道未显示双方当天签署新的重大条约，也未公布有关核问题或具体经济项目的新增承诺。",
+      "key_facts": [
+        "习近平与金正恩于12月1日在北京会见。",
+        "双方公开表态强调传统友好、战略沟通和务实合作。",
+        "朝方称加强对华关系是其重要战略任务。",
+        "公开报道暂未显示新的正式条约、核问题安排或具体经贸项目清单。"
+      ],
+      "importance_score": 8.9,
+      "importance_reason": "中朝高层会晤关系到东北亚安全格局、朝鲜半岛外交与中国周边稳定，具有持续战略影响。",
+      "impact_assessment": {
+        "level": "高",
+        "period": "中期至长期",
+        "confidence": "高",
+        "details": "会晤事实和公开表态由中国政府网及Reuters报道确认；具体政策成果和后续安排仍需官方文件。"
+      },
+      "china_impact_analysis": {
+        "degree": "高",
+        "horizon": "中期至长期",
+        "confidence": "中",
+        "channels": {
+          "trade": "中：若边境贸易和人员往来进一步恢复，可能影响东北地区口岸贸易；目前没有新增贸易金额或项目承诺。",
+          "finance": "低：短期对人民币和资本市场直接影响有限。",
+          "technology": "中：双方可能扩大部分产业和科研交流，但受联合国制裁及国际合规环境约束。",
+          "industry": "中：边境基础设施和物流合作若推进，可能影响东北地区产业和口岸服务。",
+          "energy": "中：能源与交通合作仍受制裁和区域安全局势制约。",
+          "employment": "低至中：潜在影响集中在东北口岸、物流和服务业，尚无具体项目。",
+          "public_livelihood": "低：短期对居民生活没有直接政策变化。",
+          "policy": "高：中国需要在半岛稳定、无核化、联合国制裁和周边关系之间保持政策平衡。"
+        }
+      },
+      "verification_status": "中国政府网和Reuters均确认会晤及双方表态；尚无公开资料证明双方宣布了新的正式条约或核问题协议。",
+      "developing_details": [
+        "关注金正恩访华后续行程和双方是否发布联合文件。",
+        "关注朝鲜后续军事活动、半岛外交沟通及联合国制裁执行情况。"
+      ],
+      "sources": [
+        {
+          "organization": "中国政府网",
+          "title": "Xi meets Kim Jong Un in Beijing",
+          "url": "https://english.www.gov.cn/news/202612/01/content_WS6b0e8c0ac6d00ca5f9a0eadf.html",
+          "publish_time": "2026-12-01 16:57（北京时间）"
+        },
+        {
+          "organization": "Reuters",
+          "title": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties",
+          "url": "https://www.reuters.com/world/china/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-2026-12-01/",
+          "publish_time": "2026-12-01 22:39 UTC"
+        }
+      ],
+      "follow_up": [
+        "关注访问结束前是否公布具体经贸、交通或人员往来安排。",
+        "跟踪朝鲜半岛核与导弹动态，避免把外交表态直接解读为政策转向。"
+      ],
+      "tags": [
+        "习近平",
+        "金正恩",
+        "中朝关系",
+        "东北亚",
+        "外交"
+      ]
+    },
+    {
+      "id": "INT-20261202-04",
+      "title": "欧盟与欧洲议会达成临时协议，将碳边境调节机制扩展至417类下游产品",
+      "category": "全球经济与金融市场",
+      "location": "欧盟",
+      "event_time": "2026-12-01（欧盟理事会与欧洲议会达成临时协议）",
+      "publish_time": "欧盟理事会：2026-12-01（未列具体时分）；Reuters：2026-12-01（报道日期）",
+      "summary": "欧盟理事会与欧洲议会就加强碳边境调节机制达成临时协议，计划从2028年起将覆盖范围扩大至417类含钢铁或铝的下游产品。协议仍需完成正式通过程序，最终产品清单和执行细则仍待确认。这将把碳排放核算压力从原材料进一步传导至部分加工制造环节。",
+      "key_facts": [
+        "临时协议拟把碳边境调节机制扩展至417类钢铁、铝相关下游产品。",
+        "计划实施日期为2028年1月1日。",
+        "协议仍需完成正式通过程序，具体产品范围以最终法律文本和税则清单为准。",
+        "欧盟委员会认为扩围可减少通过下游加工规避碳边境要求的空间。"
+      ],
+      "importance_score": 8.7,
+      "importance_reason": "规则从钢铁、铝等基础材料延伸至下游制成品，可能改变对欧出口企业的碳核算、采购和供应链管理成本。",
+      "impact_assessment": {
+        "level": "高",
+        "period": "中期至长期",
+        "confidence": "高",
+        "details": "临时协议及拟扩围范围由欧盟官方确认；具体企业成本取决于最终产品清单、排放核算规则和正式通过文本。"
+      },
+      "china_impact_analysis": {
+        "degree": "高",
+        "horizon": "中期至长期",
+        "confidence": "高",
+        "channels": {
+          "trade": "高：对欧出口的钢铝下游产品可能增加碳数据披露、核算和合规成本；具体税则范围仍待最终文本。",
+          "finance": "中：高碳排放企业可能面临估值和资本开支压力，但2028年前不应将其视为即时新增关税。",
+          "technology": "中：推动碳核算、产品追踪、低碳工艺和供应链数据系统升级。",
+          "industry": "高：钢铁、铝加工、机械、汽车零部件及相关下游制造商需要提前评估。",
+          "energy": "中：能源结构和单位产品碳强度将影响合规成本。",
+          "employment": "中：高碳制造环节可能承压，碳管理和低碳改造岗位需求可能增加。",
+          "public_livelihood": "低至中：若企业将合规成本传导至价格，可能影响部分耐用品成本。",
+          "policy": "高：中国企业和主管部门需要参与规则评估、碳数据互认和贸易沟通。"
+        }
+      },
+      "verification_status": "欧盟理事会、欧洲议会及欧盟委员会确认临时协议；最终法律文本仍需正式通过，不能将其描述为已全面生效。",
+      "developing_details": [
+        "最终417类产品清单、排放核算方法和第三方核查要求仍待正式文本。",
+        "2028年实施前，企业仍有准备碳数据和供应链证明的时间。"
+      ],
+      "sources": [
+        {
+          "organization": "欧盟理事会",
+          "title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/pdf/",
+          "publish_time": "2026-12-01"
+        },
+        {
+          "organization": "欧盟委员会",
+          "title": "Commission welcomes provisional agreement on strengthening the Carbon Border Adjustment Mechanism",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf#page=1",
+          "publish_time": "2026-12-01"
+        },
+        {
+          "organization": "Reuters",
+          "title": "EU reaches provisional deal to strengthen carbon border levy",
+          "url": "https://www.reuters.com/business/energy/eu-council-parliament-reach-provisional-deal-strengthen-carbon-emissions-scheme-2026-12-01/",
+          "publish_time": "2026-12-01（页面日期）"
+        }
+      ],
+      "follow_up": [
+        "核对最终法律文本、417类产品的税则编码和核算细则。",
+        "关注中国商务部意见征集结果及中欧碳数据互认进展。"
+      ],
+      "tags": [
+        "欧盟",
+        "CBAM",
+        "碳边境调节机制",
+        "钢铁",
+        "铝",
+        "贸易合规"
+      ]
+    },
+    {
+      "id": "CHN-20261202-05",
+      "title": "英伟达芯片跨境算力安排遭美国国会审查，路透披露Megaspeed内部交易记录",
+      "category": "中国科技与人工智能",
+      "location": "美国、新加坡、中国及东南亚数据中心",
+      "event_time": "2026-12-01（英伟达CEO黄仁勋接受美国众议院委员会闭门问询；Reuters同日发布内部文件调查）",
+      "publish_time": "Reuters：2026-12-01 08:11 UTC（北京时间16:11）；AP：2026-12-01（页面日期，报道黄仁勋国会问询）",
+      "summary": "Reuters查阅的内部文件显示，新加坡公司Megaspeed在2024至2025年有110笔合同审批、交易和相关安排，合计约133亿美元，涉及英伟达受美国出口管制的AI硬件，并出现阿里巴巴新加坡子公司Apex Enterprise Solutions。金额包括订金、合同修订、贷款和重叠承诺，不等于已完成销售额；文件没有证明芯片已运入中国，也没有确认最终用户或中国企业是否实际远程使用。黄仁勋向美国国会表示，他不了解芯片被违规转运的情况，并称英伟达遵守出口管制。",
+      "key_facts": [
+        "Reuters披露110笔内部审批和交易记录，合计约133亿美元，涵盖合同、订金、修订、贷款及数据中心安排，并非已完成销售收入。",
+        "文件包含阿里巴巴新加坡子公司Apex相关安排，包括21.2亿美元可退还订金和15.2亿美元的Blackwell系统订单记录；两项均涉及既有算力供应协议的修订。",
+        "Reuters明确表示，文件没有证明硬件抵达中国，也未确认最终用户、许可情况或中国企业是否远程使用。",
+        "AP报道黄仁勋在国会闭门问询中否认知晓违规转运；英伟达称正配合调查并加强合规。"
+      ],
+      "importance_score": 8.6,
+      "importance_reason": "美国对先进AI芯片、境外数据中心和云算力访问的监管审查，可能改变中国企业获取海外算力的路径，并影响全球AI供应链。",
+      "impact_assessment": {
+        "level": "高",
+        "period": "中期至长期",
+        "confidence": "中",
+        "details": "内部记录和国会问询均有可靠报道，但记录不证明交易已全部完成，也不证明芯片进入中国或发生违法转运。"
+      },
+      "china_impact_analysis": {
+        "degree": "高",
+        "horizon": "中期至长期",
+        "confidence": "中",
+        "channels": {
+          "trade": "高：美国可能进一步限制境外数据中心向中国客户提供先进算力，增加跨境云服务和设备采购合规成本。",
+          "finance": "中：英伟达及中国AI企业估值可能受监管不确定性影响，但短期股价方向不确定。",
+          "technology": "高：先进GPU、海外云算力和数据中心访问可能收紧，推动国产芯片、集群软件和本土算力替代。",
+          "industry": "高：服务器、云计算、数据中心、AI模型训练和东南亚算力项目均可能受影响。",
+          "energy": "中：算力本地化和数据中心建设将增加电力、冷却和基础设施需求。",
+          "employment": "中：合规、国产算力和数据中心建设岗位可能增加，部分海外项目面临调整。",
+          "public_livelihood": "低：短期对普通居民没有直接价格变化。",
+          "policy": "高：出口管制、云服务跨境合规和国产算力政策可能成为中美科技议题重点。"
+        }
+      },
+      "verification_status": "Reuters内部文件调查与AP国会问询报道相互补充；已确认的是交易记录和国会审查，未证实违法转运、芯片入境中国或最终用户实际使用。",
+      "developing_details": [
+        "美国众议院委员会计划于12月2日（美国当地时间）与英伟达总法律顾问Tim Teter会面，具体时刻未公布。",
+        "黄仁勋预计于12月3日（美国当地时间）出席参议院银行委员会公开听证，可能超出本次未来24小时窗口。",
+        "需等待国会问询记录、美国商务部出口许可信息和相关企业正式回应。"
+      ],
+      "sources": [
+        {
+          "organization": "Reuters",
+          "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+          "publish_time": "2026-12-01 08:11 UTC"
+        },
+        {
+          "organization": "美联社",
+          "title": "Nvidia's Jensen Huang questioned on Capitol Hill",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+          "publish_time": "2026-12-01（页面日期）"
+        }
+      ],
+      "follow_up": [
+        "关注Tim Teter与美国众议院委员会会面及相关问询记录。",
+        "核对美国新规是否覆盖境外数据中心向中国客户提供算力的具体场景。",
+        "持续区分内部合同记录、已履行交易和实际芯片流向。"
+      ],
+      "tags": [
+        "英伟达",
+        "Megaspeed",
+        "阿里巴巴",
+        "Apex",
+        "AI芯片",
+        "出口管制",
+        "云算力"
+      ]
+    }
+  ],
+  "international_news": {
+    "politics_and_diplomacy": [
+      {
+        "id": "INT-20261202-01",
+        "title": "俄罗斯对乌克兰发动大规模导弹与无人机袭击，多地能源设施受损",
+        "category": "国际政治与外交",
+        "location": "乌克兰（基辅、切尔卡瑟等地区）",
+        "event_time": "2026-12-01（乌克兰当地时间；基辅市政府时间线自05:57起记录空袭警报与袭击进展，首轮攻击具体时刻未完整披露）",
+        "publish_time": "Reuters：2026-12-01 08:25 UTC（北京时间16:25）；基辅市政府：2026-12-01 13:13（乌克兰当地时间，UTC+2；北京时间19:13）",
+        "summary": "乌方称俄罗斯在白天发动大规模导弹和无人机袭击。Reuters报道基辅至少5人死亡、62人受伤，乌总理称7个地区的能源设施受损，电力、供暖和供水出现中断；乌方总统称袭击使用约40枚弹道及巡航导弹、近百架无人机。",
+        "key_facts": [
+          "乌克兰总统称袭击动用了约40枚弹道及巡航导弹和近百架无人机。",
+          "基辅市长通报至少5人死亡、62人受伤，部分伤者住院。",
+          "乌总理称7个地区的能源设施受损；基辅部分地区电力、集中供暖和供水受到影响。",
+          "基辅市政府公布了12月1日当天的空袭警报、交通管制和救援信息。"
+        ],
+        "importance_score": 9.4,
+        "importance_reason": "袭击规模大，直接冲击冬季民用能源与交通设施，并可能影响欧洲安全和能源风险定价。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "短期至中期",
+          "confidence": "高",
+          "details": "人员伤亡和能源设施受损已由多方报道；后续攻击规模、停电持续时间及外交后果仍在发展。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "短期至中期",
+          "confidence": "中",
+          "channels": {
+            "trade": "中：若冲突扩大，欧洲能源、粮食和运输成本可能波动；目前没有中国直接贸易中断证据。",
+            "finance": "中：地缘风险可能推升避险需求，增加全球股债和汇率波动。",
+            "technology": "中：防空、无人机、电子战和军民两用技术竞争可能加速。",
+            "industry": "中：欧洲能源基础设施修复和国防采购可能改变部分工业订单。",
+            "energy": "中：欧洲能源风险可能间接影响全球天然气、成品油和电力价格。",
+            "employment": "低：对中国就业的直接影响有限。",
+            "public_livelihood": "中：能源和粮食价格若持续波动，可能通过进口成本间接传导。",
+            "policy": "中：中国外交和能源安全部门需持续评估冲突外溢风险。"
+          }
+        },
+        "verification_status": "已确认袭击发生；Reuters与基辅市政府当日通报相互印证。伤亡和受损范围可能随救援进展更新。",
+        "developing_details": [
+          "乌方表示可能还有后续导弹攻击。",
+          "能源设施恢复情况、冬季供暖和供水保障仍需跟踪。",
+          "乌方已向北约通报防空需求；后续防空弹药交付和外交接触值得观察。"
+        ],
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+            "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+            "publish_time": "2026-12-01 08:25 UTC"
+          },
+          {
+            "organization": "基辅市政府",
+            "title": "Ворожа атака на столицю 1 грудня（12月1日基辅遭袭通报）",
+            "url": "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-1-hrudnia",
+            "publish_time": "2026-12-01 13:13（乌克兰当地时间，UTC+2）"
+          }
+        ],
+        "follow_up": [
+          "跟踪基辅及其他地区伤亡、停电和供暖恢复数据。",
+          "观察乌克兰防空弹药交付、北约表态及年内下一轮谈判安排。"
+        ],
+        "tags": [
+          "乌克兰",
+          "俄罗斯",
+          "导弹袭击",
+          "能源设施",
+          "北约",
+          "人道风险"
+        ]
+      },
+      {
+        "id": "INT-20261202-02",
+        "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷，航运说法尚未独立核实",
+        "category": "国际政治与外交",
+        "location": "霍尔木兹海峡、阿曼穆桑代姆半岛附近海域",
+        "event_time": "2026-12-01（伊朗革命卫队声明所称事故日期；实际事故时间、船名和船旗尚未独立确认）",
+        "publish_time": "Reuters：2026-12-01 11:31 UTC（北京时间19:31）；The National：2026-12-01（页面更新时刻标示为16:33，时区未注明）",
+        "summary": "伊朗革命卫队海军声称三艘油轮在试图驶离霍尔木兹海峡时触雷并起火。Reuters未能独立确认事故，伊方没有公布船名、船旗、船员和伤亡信息；The National明确指出该说法无法独立核实。同期国际油价上涨近5%，能源供应风险成为市场焦点。",
+        "key_facts": [
+          "伊朗革命卫队称三艘未具名油轮触雷并发生爆炸或火灾。",
+          "Reuters指出，海事安全机构记录的相关事件数量与伊朗革命卫队说法并不总是一致。",
+          "The National报道布伦特原油上涨约4.7%至每桶94.67美元，西德克萨斯中质原油上涨约4.9%至每桶86.45美元。",
+          "目前没有可靠公开资料确认涉事船只名称、船旗、船员伤亡或航道实际关闭。"
+        ],
+        "importance_score": 9,
+        "importance_reason": "霍尔木兹海峡是全球重要能源运输通道；即使事故说法尚未证实，市场已对航运风险作出明显反应。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "短期",
+          "confidence": "中",
+          "details": "油价上涨和伊方声明可核实；油轮实际触雷、航道受阻程度尚未独立确认。"
+        },
+        "china_impact_analysis": {
+          "degree": "高",
+          "horizon": "短期至中期",
+          "confidence": "中",
+          "channels": {
+            "trade": "中：若航运保险和绕航成本上升，中国中东原油进口及相关海运贸易成本可能增加。",
+            "finance": "中：油价上涨可能推升能源板块波动、通胀预期和人民币风险溢价。",
+            "technology": "低：暂无直接科技供应链影响。",
+            "industry": "中：炼化、化工、航空和物流企业可能面临原料与运输成本上行。",
+            "energy": "高：若航道风险持续，原油到岸成本、运费和保险费可能上升；目前无中国供应中断证据。",
+            "employment": "低至中：能源密集行业成本上升可能压缩部分企业利润。",
+            "public_livelihood": "中：若油价持续高位，交通、物流和部分化工消费品价格可能受到间接影响。",
+            "policy": "中：需要关注战略库存、进口来源多元化和海上通道安全评估。"
+          }
+        },
+        "verification_status": "未独立核实：目前确认的是伊朗革命卫队作出声明；Reuters与The National均提示无法独立确认油轮触雷事实。油价上涨为媒体报道的市场数据，不等于事故已被证实。",
+        "developing_details": [
+          "需要出现具名船舶、船旗国、船东、船员情况或独立海事机构通报，才能进一步确认事故。",
+          "关注霍尔木兹海峡船舶通行量、战争险保费、航运绕行及原油价格。",
+          "伊朗议会高层关于限制海湾石油出口的表态仍属政治威胁，不能等同于已经实施封锁。"
+        ],
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Iran says three tankers hit naval mines near the Strait of Hormuz",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/",
+            "publish_time": "2026-12-01 11:31 UTC"
+          },
+          {
+            "organization": "The National",
+            "title": "Oil up nearly 5% on supply concerns amid rising regional tension",
+            "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
+            "publish_time": "2026-12-01 16:33（网页标示，时区未注明）"
+          }
+        ],
+        "follow_up": [
+          "等待独立海事安全机构、船旗国和船东信息。",
+          "跟踪布伦特原油、油轮运费、战争险保费及霍尔木兹海峡通行情况。"
+        ],
+        "tags": [
+          "伊朗",
+          "霍尔木兹海峡",
+          "原油",
+          "航运安全",
+          "未独立核实",
+          "能源价格"
+        ]
+      },
+      {
+        "id": "INT-20261202-03",
+        "title": "爱沙尼亚关闭与俄罗斯的陆路口岸，边境安全紧张加剧",
+        "category": "国际政治与外交",
+        "location": "爱沙尼亚—俄罗斯边境",
+        "event_time": "2026-12-01（各陆路口岸按当地安排分批关闭；Narva口岸先行，其他道路口岸随后关闭）",
+        "publish_time": "Reuters：2026-12-01（报道页面日期；时分以页面记录为准）；AP：2026-12-01（页面未显示精确时分）",
+        "summary": "爱沙尼亚关闭与俄罗斯之间的全部陆路口岸，官方称至少持续六个月。塔林将决定与边境附近一起疑似破坏事件后的安全担忧联系起来，并指责俄罗斯；莫斯科否认参与破坏活动。边境关闭事实已获多家媒体报道，破坏事件责任归属仍有争议。",
+        "key_facts": [
+          "爱沙尼亚宣布关闭与俄罗斯之间的全部陆路口岸，措施预计至少持续六个月。",
+          "爱沙尼亚方面称，边境安全担忧与一家国防企业遭疑似破坏事件有关。",
+          "俄罗斯否认欧洲方面关于其参与破坏活动的指控。",
+          "口岸关闭将影响当地居民通行、货运和跨境交通。"
+        ],
+        "importance_score": 7.4,
+        "importance_reason": "北约东翼边境管控进一步收紧，反映俄欧安全互信持续恶化，并可能扰动波罗的海地区交通与贸易。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "中期",
+          "confidence": "高",
+          "details": "口岸关闭事实可由多家媒体确认；破坏事件责任归属属于爱沙尼亚方面指控，俄方否认，尚无独立结论。"
+        },
+        "china_impact_analysis": {
+          "degree": "低",
+          "horizon": "中期",
+          "confidence": "中",
+          "channels": {
+            "trade": "低：对中欧贸易没有直接改变，但可能增加波罗的海区域物流和合规成本。",
+            "finance": "低：对中国金融市场的直接影响有限。",
+            "technology": "低：暂无直接技术链条变化。",
+            "industry": "低至中：若区域交通长期受限，部分物流和工业供应链可能调整。",
+            "energy": "低：未见直接能源供应影响。",
+            "employment": "低：对中国就业直接影响有限。",
+            "public_livelihood": "低：主要影响当地边境居民和跨境交通。",
+            "policy": "中：体现欧洲安全和制裁执行环境趋严，企业需关注区域合规变化。"
+          }
+        },
+        "verification_status": "口岸关闭由媒体报道相互印证；有关俄罗斯参与破坏活动的指控尚未得到独立证实，俄方予以否认。",
+        "developing_details": [
+          "六个月关闭期内，边境货运和居民通行可能转向其他口岸。",
+          "关注爱沙尼亚是否公布进一步安全措施，以及俄罗斯的外交回应。"
+        ],
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears",
+            "url": "https://www.reuters.com/world/estonia-seals-russia-border-with-concrete-blocks-razor-wire-amid-sabotage-fears-2026-12-01/",
+            "publish_time": "2026-12-01（页面日期）"
+          },
+          {
+            "organization": "美联社",
+            "title": "Estonia closes its land border crossings with Russia amid security concerns",
+            "url": "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b",
+            "publish_time": "2026-12-01（页面日期）"
+          }
+        ],
+        "follow_up": [
+          "跟踪口岸恢复条件、货运改道和当地边境居民通行安排。",
+          "关注有关破坏事件的调查结论，避免将交战方或政府指控当作已证实事实。"
+        ],
+        "tags": [
+          "爱沙尼亚",
+          "俄罗斯",
+          "北约东翼",
+          "边境安全",
+          "波罗的海"
+        ]
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "INT-20261202-04",
+        "title": "欧盟与欧洲议会达成临时协议，将碳边境调节机制扩展至417类下游产品",
+        "category": "全球经济与金融市场",
+        "location": "欧盟",
+        "event_time": "2026-12-01（欧盟理事会与欧洲议会达成临时协议）",
+        "publish_time": "欧盟理事会：2026-12-01（未列具体时分）；Reuters：2026-12-01（报道日期）",
+        "summary": "欧盟理事会与欧洲议会就加强碳边境调节机制达成临时协议，计划从2028年起将覆盖范围扩大至417类含钢铁或铝的下游产品。协议仍需完成正式通过程序，最终产品清单和执行细则仍待确认。这将把碳排放核算压力从原材料进一步传导至部分加工制造环节。",
+        "key_facts": [
+          "临时协议拟把碳边境调节机制扩展至417类钢铁、铝相关下游产品。",
+          "计划实施日期为2028年1月1日。",
+          "协议仍需完成正式通过程序，具体产品范围以最终法律文本和税则清单为准。",
+          "欧盟委员会认为扩围可减少通过下游加工规避碳边境要求的空间。"
+        ],
+        "importance_score": 8.7,
+        "importance_reason": "规则从钢铁、铝等基础材料延伸至下游制成品，可能改变对欧出口企业的碳核算、采购和供应链管理成本。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "中期至长期",
+          "confidence": "高",
+          "details": "临时协议及拟扩围范围由欧盟官方确认；具体企业成本取决于最终产品清单、排放核算规则和正式通过文本。"
+        },
+        "china_impact_analysis": {
+          "degree": "高",
+          "horizon": "中期至长期",
+          "confidence": "高",
+          "channels": {
+            "trade": "高：对欧出口的钢铝下游产品可能增加碳数据披露、核算和合规成本；具体税则范围仍待最终文本。",
+            "finance": "中：高碳排放企业可能面临估值和资本开支压力，但2028年前不应将其视为即时新增关税。",
+            "technology": "中：推动碳核算、产品追踪、低碳工艺和供应链数据系统升级。",
+            "industry": "高：钢铁、铝加工、机械、汽车零部件及相关下游制造商需要提前评估。",
+            "energy": "中：能源结构和单位产品碳强度将影响合规成本。",
+            "employment": "中：高碳制造环节可能承压，碳管理和低碳改造岗位需求可能增加。",
+            "public_livelihood": "低至中：若企业将合规成本传导至价格，可能影响部分耐用品成本。",
+            "policy": "高：中国企业和主管部门需要参与规则评估、碳数据互认和贸易沟通。"
+          }
+        },
+        "verification_status": "欧盟理事会、欧洲议会及欧盟委员会确认临时协议；最终法律文本仍需正式通过，不能将其描述为已全面生效。",
+        "developing_details": [
+          "最终417类产品清单、排放核算方法和第三方核查要求仍待正式文本。",
+          "2028年实施前，企业仍有准备碳数据和供应链证明的时间。"
+        ],
+        "sources": [
+          {
+            "organization": "欧盟理事会",
+            "title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/pdf/",
+            "publish_time": "2026-12-01"
+          },
+          {
+            "organization": "欧盟委员会",
+            "title": "Commission welcomes provisional agreement on strengthening the Carbon Border Adjustment Mechanism",
+            "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2634/IP_26_2634_EN.pdf#page=1",
+            "publish_time": "2026-12-01"
+          },
+          {
+            "organization": "Reuters",
+            "title": "EU reaches provisional deal to strengthen carbon border levy",
+            "url": "https://www.reuters.com/business/energy/eu-council-parliament-reach-provisional-deal-strengthen-carbon-emissions-scheme-2026-12-01/",
+            "publish_time": "2026-12-01（页面日期）"
+          }
+        ],
+        "follow_up": [
+          "核对最终法律文本、417类产品的税则编码和核算细则。",
+          "关注中国商务部意见征集结果及中欧碳数据互认进展。"
+        ],
+        "tags": [
+          "欧盟",
+          "CBAM",
+          "碳边境调节机制",
+          "钢铁",
+          "铝",
+          "贸易合规"
+        ]
+      },
+      {
+        "id": "INT-20261202-05",
+        "title": "全球制造业调查显示人工智能相关需求支撑工厂活动，欧洲制造业景气升至四年半高位",
+        "category": "全球经济与金融市场",
+        "location": "欧洲、美国、日本、韩国及亚洲主要经济体",
+        "event_time": "2026-12-01（11月制造业采购经理人调查陆续公布）",
+        "publish_time": "Reuters：2026-12-01 03:11 UTC（北京时间11:11）；美国ISM官网：2026-12-01（页面未列具体时分）",
+        "summary": "11月全球制造业调查显示，欧元区制造业采购经理人指数升至53.0，为54个月高位；美国指数为55.4，日本、韩国和中国台湾地区制造业也录得扩张。人工智能设备需求和部分国防订单提供支撑，但成本压力与供应中断仍是风险。中国官方与RatingDog调查的分化另见中国经济条目。",
+        "key_facts": [
+          "欧元区制造业PMI升至53.0，高于10月的52.7，为54个月高位。",
+          "美国ISM制造业PMI为55.4，略低于10月的55.5，但高于市场调查预期。",
+          "日本、韩国和中国台湾地区11月制造业活动扩张，芯片及人工智能相关产品需求仍有支撑。",
+          "调查同时提示成本压力、供应中断和人工智能需求可持续性仍是风险。"
+        ],
+        "importance_score": 7.8,
+        "importance_reason": "制造业调查反映全球订单和工业周期，人工智能资本开支已成为亚洲电子与设备出口的重要需求来源。",
+        "impact_assessment": {
+          "level": "中高",
+          "period": "短期至中期",
+          "confidence": "中高",
+          "details": "PMI数据来自各地区调查，方向具有参考价值，但样本和方法不同，不能简单横向等同于GDP增速。"
+        },
+        "china_impact_analysis": {
+          "degree": "中高",
+          "horizon": "短期至中期",
+          "confidence": "中",
+          "channels": {
+            "trade": "中高：海外AI设备和芯片需求可支撑部分中国电子、零部件和设备出口；能源与贸易政策风险可能抵消部分增量。",
+            "finance": "中：全球制造业景气有助于风险偏好，但美债收益率和能源价格波动仍可能影响资金流。",
+            "technology": "高：AI服务器、芯片设备和数据中心投资继续推动全球算力产业链需求。",
+            "industry": "中高：全球订单扩张利好部分高端制造，但传统制造业和出口订单表现分化。",
+            "energy": "中：制造业扩张与能源冲击并存，能源成本可能挤压利润。",
+            "employment": "中：出口型电子制造和设备行业可能受益，低景气行业就业仍有压力。",
+            "public_livelihood": "低至中：工业订单对就业和收入的传导通常有时滞。",
+            "policy": "中：关注外需结构变化、产业升级和企业用能成本。"
+          }
+        },
+        "verification_status": "Reuters汇总多国制造业调查；美国数据可与ISM官方报告核对。各地调查口径不同，不能将指数直接当作产出增速。",
+        "developing_details": [
+          "欧元区制造业回升主要由德国等经济体带动，法国仍处收缩状态。",
+          "AI设备与芯片需求仍支撑亚洲制造业，但市场担忧AI投资回报和2027年监管收紧。",
+          "能源冲击若持续，可能改变亚洲制造业成本和出口竞争力。"
+        ],
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "AI demand fires up factories worldwide in November",
+            "url": "https://www.reuters.com/world/china/global-economy-asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty-2026-12-01/",
+            "publish_time": "2026-12-01 03:11 UTC"
+          },
+          {
+            "organization": "美国供应管理协会（ISM）",
+            "title": "November 2026 Manufacturing PMI Report",
+            "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+            "publish_time": "2026-12-01（官网日期）"
+          }
+        ],
+        "follow_up": [
+          "关注12月全球制造业PMI、出口新订单和AI服务器资本开支。",
+          "观察能源价格与美国数据中心监管是否改变亚洲制造业订单。"
+        ],
+        "tags": [
+          "全球制造业",
+          "PMI",
+          "人工智能需求",
+          "半导体",
+          "出口订单"
+        ]
+      },
+      {
+        "id": "INT-20261202-06",
+        "title": "美国职位空缺回升至773.9万，科技股带动美股收高",
+        "category": "全球经济与金融市场",
+        "location": "美国",
+        "event_time": "2026-12-01 10:00（美国东部时间，BLS发布10月JOLTS）；2026-12-01 16:00（美国东部时间，美股收盘）",
+        "publish_time": "BLS：2026-12-01 10:00 ET（北京时间23:00）；AP：2026-12-01（报道当日美股收盘，页面未列具体时分）",
+        "summary": "美国劳工统计局公布的10月职位空缺升至773.9万，较前月增加约21.4万，职位空缺率为4.6%。同日美股收高，标普500指数上涨约0.8%，纳斯达克指数上涨约1.3%，道指上涨约0.2%，人工智能相关股票反弹。职位空缺回升可能影响美联储对劳动力市场和利率的判断，但单月数据不足以确定政策路径。",
+        "key_facts": [
+          "10月职位空缺约773.9万，前月约752.5万，职位空缺率为4.6%。",
+          "BLS同时公布的招聘和离职数据未显示劳动力市场出现剧烈转折。",
+          "AP报道标普500指数上涨约0.8%，纳斯达克上涨约1.3%，道指上涨约0.2%。",
+          "美股反弹与AI股票回升相关，强劲经济数据和油价上涨也推动债券收益率波动。"
+        ],
+        "importance_score": 7.6,
+        "importance_reason": "职位空缺和股市风险偏好会影响美联储利率预期、美元和全球资本成本，对中国外需与金融市场有间接影响。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "短期",
+          "confidence": "中高",
+          "details": "职位空缺数据来自BLS官方；美股收盘幅度由AP报道。单月JOLTS数据不能单独决定美联储政策。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "短期",
+          "confidence": "中",
+          "channels": {
+            "trade": "中：美国就业和需求韧性可能支撑部分中国出口订单，但关税和供应链政策仍是独立约束。",
+            "finance": "中：若利率预期偏紧，美元和美债收益率可能上行，影响人民币、港股和A股估值。",
+            "technology": "中：AI股票反弹反映算力投资情绪，对全球科技资本开支预期有影响。",
+            "industry": "中：美国需求韧性有利于部分消费电子和资本品出口。",
+            "energy": "中：高油价与强需求可能增加能源进口成本。",
+            "employment": "低至中：对中国出口制造业岗位的影响取决于订单持续性。",
+            "public_livelihood": "低：暂无直接居民价格或就业变化。",
+            "policy": "中：关注美元利率路径和跨境资金波动，不宜依据单月数据推断政策转向。"
+          }
+        },
+        "verification_status": "BLS官方JOLTS数据已确认；股指涨跌幅来自AP市场收盘报道。市场表现是历史收盘口径，不是实时行情。",
+        "developing_details": [
+          "美国11月ADP就业报告将在北京时间12月2日晚公布。",
+          "后续需结合ADP、每周初请失业金和官方非农数据判断就业趋势。"
+        ],
+        "sources": [
+          {
+            "organization": "美国劳工统计局（BLS）",
+            "title": "Job Openings and Labor Turnover Survey — October 2026",
+            "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+            "publish_time": "2026-12-01 10:00 ET"
+          },
+          {
+            "organization": "美联社",
+            "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
+            "publish_time": "2026-12-01（页面日期）"
+          }
+        ],
+        "follow_up": [
+          "关注ADP就业报告及美国国债收益率变化。",
+          "等待12月官方就业数据，不将单月职位空缺回升解读为美联储必然加息或降息。"
+        ],
+        "tags": [
+          "美国就业",
+          "JOLTS",
+          "美股",
+          "美联储",
+          "科技股"
+        ]
+      }
+    ],
+    "technology_and_ai": [
+      {
+        "id": "INT-20261202-07",
+        "title": "谷歌称向外部客户销售自研AI芯片不会拖慢自身研发，计划扩大TPU合作渠道",
+        "category": "国际科技与人工智能",
+        "location": "美国（纽约Reuters NEXT会议）",
+        "event_time": "2026-12-01（Reuters NEXT会议期间的采访）",
+        "publish_time": "Reuters：2026-12-02 00:46 UTC（北京时间08:46）",
+        "summary": "谷歌人工智能基础设施负责人阿明·瓦达特表示，向外部客户销售自研张量处理器不会削弱谷歌自身的AI研发能力，并称公司预计在与甲骨文和Crux AI等合作后，进一步扩大TPU分销伙伴。谷歌同时强调缩短数据中心建设和电力接入周期的重要性。",
+        "key_facts": [
+          "谷歌表示其TPU已通过外部客户和云平台伙伴提供给第三方使用。",
+          "公司提及与Oracle和Crux AI的合作，并预计还会有更多分销伙伴。",
+          "谷歌称AI基础设施建设和电力交付周期是当前重要瓶颈。",
+          "上述内容来自谷歌高管采访，不代表新的芯片发布或独立性能测试。"
+        ],
+        "importance_score": 7,
+        "importance_reason": "AI算力供应从单一GPU生态向多种自研芯片和云平台渠道扩展，可能影响全球数据中心投资与芯片竞争。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "中期",
+          "confidence": "中",
+          "details": "谷歌高管的战略表态由Reuters记录；TPU性能、客户规模和实际出货情况未在本次采访中独立验证。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "中期至长期",
+          "confidence": "中",
+          "channels": {
+            "trade": "低至中：若TPU外部销售扩大，全球算力设备和云服务贸易结构可能变化。",
+            "finance": "中：AI基础设施资本开支预期可能影响全球科技估值和风险偏好。",
+            "technology": "中高：多芯片路线增加算力供给选择，但中国企业能否获得相关芯片或云服务仍受出口管制和商业政策限制。",
+            "industry": "中：数据中心、电力、服务器和云平台投资竞争加剧。",
+            "energy": "中高：AI算力扩张对电力供应、变压器和冷却设备需求持续增加。",
+            "employment": "低至中：可能增加数据中心建设、运维和芯片软件岗位。",
+            "public_livelihood": "低：短期对居民消费和生活成本没有直接变化。",
+            "policy": "中：关注算力出口规则、云服务跨境合规和数据中心能源政策。"
+          }
+        },
+        "verification_status": "单一Reuters高管采访来源；已确认的是谷歌高管作出上述表态，未将其视为新的技术突破或独立性能验证。",
+        "developing_details": [
+          "谷歌预计与更多第三方云平台建立TPU分销合作。",
+          "数据中心建设周期、电力接入和AI需求预测仍是算力扩张约束。"
+        ],
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Selling AI chips did not constrain Google in AI race, infrastructure chief says",
+            "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/",
+            "publish_time": "2026-12-02 00:46 UTC"
+          }
+        ],
+        "follow_up": [
+          "观察谷歌新增TPU合作方、外部客户实际部署规模及云服务价格。",
+          "关注多芯片算力生态对英伟达市场份额和中国企业算力采购的影响。"
+        ],
+        "tags": [
+          "Google",
+          "TPU",
+          "AI算力",
+          "数据中心",
+          "云计算"
+        ]
+      }
+    ],
+    "major_social_events": [
+      {
+        "id": "INT-20261202-08",
+        "title": "美国南加州遭强降雨袭击，泥石流和山洪风险持续",
+        "category": "国际重大社会事件",
+        "location": "美国加利福尼亚州南部（文图拉县、洛杉矶周边等）",
+        "event_time": "2026-12-01至2026-12-02（美国太平洋时间；强降雨、山洪和泥石流过程持续）",
+        "publish_time": "AP：2026-12-01（页面日期）；美国国家气象局：2026-12-01（预警页面，具体更新时间随警报滚动）",
+        "summary": "强降雨影响美国南加州，部分地区出现洪水、泥石流和道路中断。AP报道文图拉县部分区域24小时降雨超过9英寸，并有一人失踪、被推定可能遇难；美国国家气象局发布山洪和泥石流相关警报。失踪者状态与灾情统计仍需以当地后续通报为准。",
+        "key_facts": [
+          "AP报道文图拉县部分地区24小时降雨超过9英寸。",
+          "当地有人员失踪，媒体报道为推定可能遇难，尚不应写成已确认死亡。",
+          "美国国家气象局对南加州部分区域发布山洪、泥石流和道路危险预警。",
+          "强降雨可能影响道路通行、救援和局部居民撤离。"
+        ],
+        "importance_score": 6.9,
+        "importance_reason": "强降雨覆盖人口稠密地区，山洪和泥石流具有直接生命安全风险，交通和救援可能受阻。",
+        "impact_assessment": {
+          "level": "高（局部）",
+          "period": "短期",
+          "confidence": "高",
+          "details": "天气预警由美国国家气象局发布；人员失踪和降雨量由AP报道，灾情仍在更新。"
+        },
+        "china_impact_analysis": {
+          "degree": "低",
+          "horizon": "短期",
+          "confidence": "高",
+          "channels": {
+            "trade": "低：未见对中美贸易和国际航运的直接影响。",
+            "finance": "低：主要为局部灾害风险。",
+            "technology": "低：暂无直接技术影响。",
+            "industry": "低：局部交通和公共设施可能受损。",
+            "energy": "低：暂无大范围能源供应中断证据。",
+            "employment": "低：影响主要集中在当地服务和交通岗位。",
+            "public_livelihood": "低：对中国居民没有直接影响；可关注极端降雨和山火后泥石流风险治理。",
+            "policy": "低至中：对城市排水、山火后坡地治理和灾害预警有参考价值。"
+          }
+        },
+        "verification_status": "AP报道与美国国家气象局预警相互印证；失踪人员状态仍在确认，不能将推定失踪写为已确认死亡。",
+        "developing_details": [
+          "继续关注搜救、道路封闭、居民撤离和洪水警报解除时间。",
+          "观察降雨向圣迭戈等地区移动后的影响。"
+        ],
+        "sources": [
+          {
+            "organization": "美联社",
+            "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+            "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78",
+            "publish_time": "2026-12-01（页面日期）"
+          },
+          {
+            "organization": "美国国家气象局（NWS）洛杉矶办公室",
+            "title": "Southern California watches and warnings",
+            "url": "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=lox&wwa=all",
+            "publish_time": "2026-12-01（滚动预警页面）"
+          }
+        ],
+        "follow_up": [
+          "关注当地气象局警报、搜救和道路恢复信息。",
+          "若出现新的强降雨或泥石流预警，应以NWS和地方应急部门实时通报为准。"
+        ],
+        "tags": [
+          "美国",
+          "加利福尼亚",
+          "暴雨",
+          "山洪",
+          "泥石流",
+          "公共安全"
+        ]
+      }
+    ]
+  },
+  "china_news": {
+    "policy_and_government": [
+      {
+        "id": "CHN-20261202-01",
+        "title": "习近平会见金正恩，双方表示将深化中朝传统友好与务实合作",
+        "category": "中国政策与政务",
+        "location": "中国北京",
+        "event_time": "2026-12-01（会谈在北京举行；公开报道未披露具体开始时分）",
+        "publish_time": "中国政府网：2026-12-01 16:57（北京时间）；Reuters：2026-12-01 22:39 UTC（北京时间12月2日06:39）",
+        "summary": "习近平在北京会见来华访问的朝鲜劳动党总书记、国务委员长金正恩。双方表示将延续传统友好关系并深化务实合作。公开报道未显示双方当天签署新的重大条约，也未公布有关核问题或具体经济项目的新增承诺。",
+        "key_facts": [
+          "习近平与金正恩于12月1日在北京会见。",
+          "双方公开表态强调传统友好、战略沟通和务实合作。",
+          "朝方称加强对华关系是其重要战略任务。",
+          "公开报道暂未显示新的正式条约、核问题安排或具体经贸项目清单。"
+        ],
+        "importance_score": 8.9,
+        "importance_reason": "中朝高层会晤关系到东北亚安全格局、朝鲜半岛外交与中国周边稳定，具有持续战略影响。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "中期至长期",
+          "confidence": "高",
+          "details": "会晤事实和公开表态由中国政府网及Reuters报道确认；具体政策成果和后续安排仍需官方文件。"
+        },
+        "china_impact_analysis": {
+          "degree": "高",
+          "horizon": "中期至长期",
+          "confidence": "中",
+          "channels": {
+            "trade": "中：若边境贸易和人员往来进一步恢复，可能影响东北地区口岸贸易；目前没有新增贸易金额或项目承诺。",
+            "finance": "低：短期对人民币和资本市场直接影响有限。",
+            "technology": "中：双方可能扩大部分产业和科研交流，但受联合国制裁及国际合规环境约束。",
+            "industry": "中：边境基础设施和物流合作若推进，可能影响东北地区产业和口岸服务。",
+            "energy": "中：能源与交通合作仍受制裁和区域安全局势制约。",
+            "employment": "低至中：潜在影响集中在东北口岸、物流和服务业，尚无具体项目。",
+            "public_livelihood": "低：短期对居民生活没有直接政策变化。",
+            "policy": "高：中国需要在半岛稳定、无核化、联合国制裁和周边关系之间保持政策平衡。"
+          }
+        },
+        "verification_status": "中国政府网和Reuters均确认会晤及双方表态；尚无公开资料证明双方宣布了新的正式条约或核问题协议。",
+        "developing_details": [
+          "关注金正恩访华后续行程和双方是否发布联合文件。",
+          "关注朝鲜后续军事活动、半岛外交沟通及联合国制裁执行情况。"
+        ],
+        "sources": [
+          {
+            "organization": "中国政府网",
+            "title": "Xi meets Kim Jong Un in Beijing",
+            "url": "https://english.www.gov.cn/news/202612/01/content_WS6b0e8c0ac6d00ca5f9a0eadf.html",
+            "publish_time": "2026-12-01 16:57（北京时间）"
+          },
+          {
+            "organization": "Reuters",
+            "title": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties",
+            "url": "https://www.reuters.com/world/china/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-2026-12-01/",
+            "publish_time": "2026-12-01 22:39 UTC"
+          }
+        ],
+        "follow_up": [
+          "关注访问结束前是否公布具体经贸、交通或人员往来安排。",
+          "跟踪朝鲜半岛核与导弹动态，避免把外交表态直接解读为政策转向。"
+        ],
+        "tags": [
+          "习近平",
+          "金正恩",
+          "中朝关系",
+          "东北亚",
+          "外交"
+        ]
+      },
+      {
+        "id": "CHN-20261202-02",
+        "title": "商务部就欧盟碳边境调节机制扩围影响公开征求意见",
+        "category": "中国政策与政务",
+        "location": "中国（商务部）；涉及中国对欧出口企业",
+        "event_time": "2026-12-01 16:01（北京时间，商务部公告发布）",
+        "publish_time": "商务部：2026-12-01 16:01（北京时间）；Reuters：2026-12-01 09:10 UTC（北京时间17:10）",
+        "summary": "商务部发布公告，就欧盟碳边境调节机制拟扩展至417类钢铝下游产品的影响公开征求意见，意见征集截至12月31日。该举措是影响评估和企业意见收集，不是中国已经出台反制措施，也不意味着欧盟新规则已经生效。",
+        "key_facts": [
+          "商务部启动对欧盟CBAM扩围影响的公开意见征集，截止日期为2026年12月31日。",
+          "征求意见针对欧盟拟将碳边境机制扩展至417类下游产品的临时协议。",
+          "企业可就贸易影响、成本、竞争力、就业和应对措施提交信息。",
+          "欧盟协议仍需完成正式通过程序，计划自2028年起实施。"
+        ],
+        "importance_score": 8.4,
+        "importance_reason": "中国主管部门开始收集企业和行业影响信息，显示碳边境规则扩围已进入企业评估和政策沟通阶段。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "中期至长期",
+          "confidence": "高",
+          "details": "商务部征求意见公告为官方事实；企业实际成本取决于最终欧盟产品清单和核算规则。"
+        },
+        "china_impact_analysis": {
+          "degree": "高",
+          "horizon": "中期至长期",
+          "confidence": "高",
+          "channels": {
+            "trade": "高：对欧出口钢铝下游产品企业需提前核对税则编码、产品碳足迹和供应链排放数据。",
+            "finance": "中：高碳企业可能增加合规和改造资本开支，影响利润率预期。",
+            "technology": "中：碳核算、产品追踪、低碳材料和节能工艺需求可能增加。",
+            "industry": "高：钢铝加工、机械、汽车零部件和相关制造业需要开展产品范围排查。",
+            "energy": "中：企业能源结构和单位产品排放将影响未来合规成本。",
+            "employment": "中：部分高碳环节可能面临成本压力，同时增加碳管理和低碳改造岗位。",
+            "public_livelihood": "低至中：长期成本若传导，可能影响部分工业品价格。",
+            "policy": "高：商务部收集数据有助于政策研判、国际沟通和行业应对。"
+          }
+        },
+        "verification_status": "商务部公告和Reuters报道相互印证；征求意见不等于反制措施，欧盟临时协议也尚未完成正式通过。",
+        "developing_details": [
+          "企业意见征集截至2026年12月31日。",
+          "后续需等待欧盟正式法律文本、最终产品清单和排放核算规则。",
+          "关注中欧碳数据核算、认证和互认机制的政策沟通。"
+        ],
+        "sources": [
+          {
+            "organization": "商务部",
+            "title": "商务部就欧盟碳边境调节机制扩围影响公开征求意见",
+            "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_e35f2f6053f043f8bdad5921d518cb3d.html",
+            "publish_time": "2026-12-01 16:01（北京时间）"
+          },
+          {
+            "organization": "Reuters",
+            "title": "China seeks public feedback on EU carbon emissions border levy’s impact on trade",
+            "url": "https://www.reuters.com/sustainability/climate-energy/china-seeks-public-feedback-eu-carbon-emissions-border-levys-impact-trade-2026-12-01/",
+            "publish_time": "2026-12-01 09:10 UTC"
+          }
+        ],
+        "follow_up": [
+          "提醒对欧出口企业尽快核对产品编码、供应链碳数据和核算能力。",
+          "关注商务部后续汇总意见及欧盟正式立法进度。"
+        ],
+        "tags": [
+          "商务部",
+          "CBAM",
+          "欧盟贸易规则",
+          "钢铝下游",
+          "碳核算",
+          "出口合规"
+        ]
+      },
+      {
+        "id": "CHN-20261202-03",
+        "title": "中国将对49国普通护照持有人免签入境政策延长至2028年底",
+        "category": "中国政策与政务",
+        "location": "中国（入境政策）",
+        "event_time": "2026-12-01（外交部例行记者会宣布延长政策）",
+        "publish_time": "Reuters：2026-12-01 07:39 UTC（北京时间15:39）；外交部：2026-12-01（网页登记日期）",
+        "summary": "中国宣布将对49个国家普通护照持有人实施的单方面免签入境政策延长至2028年12月31日。符合条件人员可因商务、旅游、探亲、交流访问或过境等目的免签入境，停留不超过30天，具体适用国家和入境条件以外交部及驻外使领馆公告为准。",
+        "key_facts": [
+          "延长对象为49个国家普通护照持有人。",
+          "政策有效期延长至2028年12月31日。",
+          "符合条件人员可因商务、旅游、探亲、交流访问或过境等事由免签入境，停留不超过30天。",
+          "具体适用条件仍应以外交部和驻外使领馆最新通知为准。"
+        ],
+        "importance_score": 7.2,
+        "importance_reason": "延长免签政策提高入境旅行和商务安排的可预期性，利好入境旅游、酒店、航空和城市服务消费。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "短期至中期",
+          "confidence": "高",
+          "details": "政策期限和适用国家由外交部公布，实际客流和消费拉动仍需后续数据验证。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "短期至中期",
+          "confidence": "高",
+          "channels": {
+            "trade": "中：商务人员往来更便利，有利于部分企业洽谈和服务贸易。",
+            "finance": "低至中：入境旅游收入可能增加，但短期宏观金融影响有限。",
+            "technology": "低：暂无直接科技政策变化。",
+            "industry": "中：航空、酒店、餐饮、零售和文旅服务业可能受益。",
+            "energy": "低：暂无直接能源影响。",
+            "employment": "中：入境客流增加有望支持旅游和服务业岗位，实际效果取决于客流恢复。",
+            "public_livelihood": "低：对国内居民生活成本没有直接影响。",
+            "policy": "高：体现人员往来便利化和高水平对外开放的延续。"
+          }
+        },
+        "verification_status": "外交部政策信息与Reuters报道相互印证；具体国家名单和入境条件应以官方领事通知为准。",
+        "developing_details": [
+          "关注各驻外使领馆更新的适用国家、入境口岸和停留条件。",
+          "观察2027年入境游客、国际航班和酒店入住率变化。"
+        ],
+        "sources": [
+          {
+            "organization": "外交部",
+            "title": "关于延长对49国普通护照持有人免签政策的通知",
+            "url": "https://www.fmprc.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html",
+            "publish_time": "2026-12-01（网页登记日期）"
+          },
+          {
+            "organization": "Reuters",
+            "title": "China extends visa-free entry policy for 49 countries until end of 2028",
+            "url": "https://www.reuters.com/world/asia-pacific/china-extends-visa-free-entry-policy-49-countries-end-2028-2026-12-01/",
+            "publish_time": "2026-12-01 07:39 UTC"
+          }
+        ],
+        "follow_up": [
+          "核对外交部公布的49国名单和各国普通护照适用条件。",
+          "观察入境旅游、商务访问和国际航班数据。"
+        ],
+        "tags": [
+          "免签",
+          "入境旅游",
+          "对外开放",
+          "49国",
+          "人员往来"
+        ]
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "CHN-20261202-04",
+        "title": "中国11月制造业PMI为49.4，官方与RatingDog私营样本调查继续分化",
+        "category": "中国经济与金融市场",
+        "location": "中国全国",
+        "event_time": "2026-12-01 09:30（国家统计局公布11月PMI）；RatingDog调查于同日发布",
+        "publish_time": "国家统计局：2026-12-01 09:30（北京时间）；Reuters转述RatingDog：2026-12-01 03:11 UTC（北京时间11:11）",
+        "summary": "国家统计局数据显示，11月制造业PMI为49.4，非制造业商务活动指数为49.7，综合PMI产出指数为50.0。与此同时，RatingDog中国制造业PMI为51.6，较上月52.0回落，为三个月来较低水平。两项调查的样本结构和方法不同，不能直接视为互相否定；共同信号是制造业复苏不均衡、就业和订单仍需观察。",
+        "key_facts": [
+          "国家统计局制造业PMI为49.4，较上月上升0.1个百分点。",
+          "非制造业商务活动指数为49.7，与上月持平；综合PMI产出指数为50.0。",
+          "国家统计局制造业就业指数为48.3，新出口订单指数为48.9，均低于50。",
+          "RatingDog制造业PMI为51.6，低于上月52.0，仍处扩张区间但扩张速度放缓。"
+        ],
+        "importance_score": 8.2,
+        "importance_reason": "PMI是观察企业订单、生产、就业和经营预期的重要高频指标，官方与私营样本分化有助于识别企业规模和行业结构差异。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "短期至中期",
+          "confidence": "高",
+          "details": "国家统计局原始数据已确认；RatingDog调查由Reuters报道。两项调查样本和计算方法不同，不能简单比较绝对值。"
+        },
+        "china_impact_analysis": {
+          "degree": "高",
+          "horizon": "短期至中期",
+          "confidence": "高",
+          "channels": {
+            "trade": "中高：RatingDog样本仍扩张但出口销售增长放缓，外贸订单分化值得关注。",
+            "finance": "中：PMI影响市场对增长和政策的预期，但不能单凭一个月数据推断A股方向。",
+            "technology": "中：全球AI设备需求对高技术制造形成支撑，但国内传统制造需求偏弱。",
+            "industry": "高：官方制造业PMI低于50，显示整体景气仍偏弱；生产分项扩张但新订单不足。",
+            "energy": "低至中：原材料成本变化会影响制造企业利润。",
+            "employment": "中高：制造业就业指数48.3，非制造业就业指数45.8，岗位需求仍偏弱。",
+            "public_livelihood": "中：就业和企业订单若持续偏弱，可能影响居民收入预期和消费意愿。",
+            "policy": "高：后续政策重点可能仍是扩大内需、改善企业订单和稳定中小企业经营。"
+          }
+        },
+        "verification_status": "国家统计局数据为官方原始统计；RatingDog数据由Reuters报道。两套调查口径不同，不能将51.6与49.4直接当作数据矛盾。",
+        "developing_details": [
+          "制造业生产指数升至50.5，但新订单指数为49.4、就业指数为48.3。",
+          "非制造业商务活动指数为49.7，服务业和建筑业均未进入明显扩张区间。",
+          "RatingDog调查显示私营样本仍扩张，但新订单、出口销售和就业表现放缓。"
+        ],
+        "sources": [
+          {
+            "organization": "国家统计局",
+            "title": "Purchasing Managers’ Index for November 2026",
+            "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+            "publish_time": "2026-12-01 09:30（北京时间）"
+          },
+          {
+            "organization": "Reuters",
+            "title": "AI demand fires up factories worldwide in November（含RatingDog中国PMI）",
+            "url": "https://www.reuters.com/world/china/global-economy-asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty-2026-12-01/",
+            "publish_time": "2026-12-01 03:11 UTC"
+          }
+        ],
+        "follow_up": [
+          "关注12月制造业PMI、出口新订单、企业就业和工业增加值。",
+          "结合消费、投资和出口数据判断内需与外需是否改善。"
+        ],
+        "tags": [
+          "中国经济",
+          "制造业PMI",
+          "RatingDog",
+          "国家统计局",
+          "就业",
+          "出口订单"
+        ]
+      }
+    ],
+    "technology_and_ai": [
+      {
+        "id": "CHN-20261202-05",
+        "title": "英伟达芯片跨境算力安排遭美国国会审查，路透披露Megaspeed内部交易记录",
+        "category": "中国科技与人工智能",
+        "location": "美国、新加坡、中国及东南亚数据中心",
+        "event_time": "2026-12-01（英伟达CEO黄仁勋接受美国众议院委员会闭门问询；Reuters同日发布内部文件调查）",
+        "publish_time": "Reuters：2026-12-01 08:11 UTC（北京时间16:11）；AP：2026-12-01（页面日期，报道黄仁勋国会问询）",
+        "summary": "Reuters查阅的内部文件显示，新加坡公司Megaspeed在2024至2025年有110笔合同审批、交易和相关安排，合计约133亿美元，涉及英伟达受美国出口管制的AI硬件，并出现阿里巴巴新加坡子公司Apex Enterprise Solutions。金额包括订金、合同修订、贷款和重叠承诺，不等于已完成销售额；文件没有证明芯片已运入中国，也没有确认最终用户或中国企业是否实际远程使用。黄仁勋向美国国会表示，他不了解芯片被违规转运的情况，并称英伟达遵守出口管制。",
+        "key_facts": [
+          "Reuters披露110笔内部审批和交易记录，合计约133亿美元，涵盖合同、订金、修订、贷款及数据中心安排，并非已完成销售收入。",
+          "文件包含阿里巴巴新加坡子公司Apex相关安排，包括21.2亿美元可退还订金和15.2亿美元的Blackwell系统订单记录；两项均涉及既有算力供应协议的修订。",
+          "Reuters明确表示，文件没有证明硬件抵达中国，也未确认最终用户、许可情况或中国企业是否远程使用。",
+          "AP报道黄仁勋在国会闭门问询中否认知晓违规转运；英伟达称正配合调查并加强合规。"
+        ],
+        "importance_score": 8.6,
+        "importance_reason": "美国对先进AI芯片、境外数据中心和云算力访问的监管审查，可能改变中国企业获取海外算力的路径，并影响全球AI供应链。",
+        "impact_assessment": {
+          "level": "高",
+          "period": "中期至长期",
+          "confidence": "中",
+          "details": "内部记录和国会问询均有可靠报道，但记录不证明交易已全部完成，也不证明芯片进入中国或发生违法转运。"
+        },
+        "china_impact_analysis": {
+          "degree": "高",
+          "horizon": "中期至长期",
+          "confidence": "中",
+          "channels": {
+            "trade": "高：美国可能进一步限制境外数据中心向中国客户提供先进算力，增加跨境云服务和设备采购合规成本。",
+            "finance": "中：英伟达及中国AI企业估值可能受监管不确定性影响，但短期股价方向不确定。",
+            "technology": "高：先进GPU、海外云算力和数据中心访问可能收紧，推动国产芯片、集群软件和本土算力替代。",
+            "industry": "高：服务器、云计算、数据中心、AI模型训练和东南亚算力项目均可能受影响。",
+            "energy": "中：算力本地化和数据中心建设将增加电力、冷却和基础设施需求。",
+            "employment": "中：合规、国产算力和数据中心建设岗位可能增加，部分海外项目面临调整。",
+            "public_livelihood": "低：短期对普通居民没有直接价格变化。",
+            "policy": "高：出口管制、云服务跨境合规和国产算力政策可能成为中美科技议题重点。"
+          }
+        },
+        "verification_status": "Reuters内部文件调查与AP国会问询报道相互补充；已确认的是交易记录和国会审查，未证实违法转运、芯片入境中国或最终用户实际使用。",
+        "developing_details": [
+          "美国众议院委员会计划于12月2日（美国当地时间）与英伟达总法律顾问Tim Teter会面，具体时刻未公布。",
+          "黄仁勋预计于12月3日（美国当地时间）出席参议院银行委员会公开听证，可能超出本次未来24小时窗口。",
+          "需等待国会问询记录、美国商务部出口许可信息和相关企业正式回应。"
+        ],
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+            "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+            "publish_time": "2026-12-01 08:11 UTC"
+          },
+          {
+            "organization": "美联社",
+            "title": "Nvidia's Jensen Huang questioned on Capitol Hill",
+            "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+            "publish_time": "2026-12-01（页面日期）"
+          }
+        ],
+        "follow_up": [
+          "关注Tim Teter与美国众议院委员会会面及相关问询记录。",
+          "核对美国新规是否覆盖境外数据中心向中国客户提供算力的具体场景。",
+          "持续区分内部合同记录、已履行交易和实际芯片流向。"
+        ],
+        "tags": [
+          "英伟达",
+          "Megaspeed",
+          "阿里巴巴",
+          "Apex",
+          "AI芯片",
+          "出口管制",
+          "云算力"
+        ]
+      },
+      {
+        "id": "CHN-20261202-06",
+        "title": "商务部公布部分腿足式机器人相关物项出口管制安排，12月29日起实施",
+        "category": "中国科技与人工智能",
+        "location": "中国（两用物项出口管理）",
+        "event_time": "2026-11-30 20:00（北京时间，非本期24小时窗口内；作为持续政策背景）",
+        "publish_time": "商务部：2026-11-30（公告及答记者问）；本期将其标注为持续观察，不计作12月2日新消息",
+        "summary": "商务部公布对部分具有特定性能参数的腿足式机器人及相关零部件、软件和技术实施出口管制，安排自2026年12月29日起实施。该政策针对特定两用物项，并非对所有机器人或所有普通机器人出口实行全面禁令；符合规定的出口许可申请仍可依法办理。",
+        "key_facts": [
+          "管制范围针对部分具备特定性能参数、具有两用属性的腿足式机器人相关物项。",
+          "相关零部件、软件和技术可能纳入许可管理，具体以公告清单为准。",
+          "政策拟自2026年12月29日起实施。",
+          "商务部答记者问表示，符合规定的许可申请将依法审查，不等于所有相关出口一律禁止。"
+        ],
+        "importance_score": 7.5,
+        "importance_reason": "腿足式机器人涉及高端制造、传感、控制和军民两用技术，出口许可安排会影响企业产品分类和海外销售合规。",
+        "impact_assessment": {
+          "level": "中高",
+          "period": "中期至长期",
+          "confidence": "高",
+          "details": "商务部公告和答记者问为官方信息；实际受影响产品需逐项对照性能参数和管制清单。"
+        },
+        "china_impact_analysis": {
+          "degree": "中高",
+          "horizon": "中期至长期",
+          "confidence": "高",
+          "channels": {
+            "trade": "中高：部分高性能腿足式机器人及相关技术出口需履行许可程序。",
+            "finance": "低至中：相关企业可能增加合规成本，短期财务影响取决于海外订单结构。",
+            "technology": "高：机器人控制、感知、软件和核心零部件的两用属性受到更严格管理。",
+            "industry": "中高：机器人本体、零部件、软件和系统集成企业需调整出口合规流程。",
+            "energy": "低：暂无直接能源影响。",
+            "employment": "中：合规岗位和高端研发需求可能增加，部分出口订单审批周期可能拉长。",
+            "public_livelihood": "低：短期对居民消费没有直接影响。",
+            "policy": "高：体现对高端机器人和两用技术出口的精细化管理。"
+          }
+        },
+        "verification_status": "商务部官方公告和答记者问确认政策内容；事件于11月30日公布，明确不作为本期24小时新消息。",
+        "developing_details": [
+          "实施日期为2026年12月29日。",
+          "企业需核对产品性能参数、零部件、软件和技术是否落入管制范围。",
+          "符合条件的许可申请并非自动拒绝，仍按规定审查。"
+        ],
+        "sources": [
+          {
+            "organization": "商务部",
+            "title": "商务部就部分两用物项出口管制有关问题答记者问",
+            "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+            "publish_time": "2026-11-30（北京时间）"
+          },
+          {
+            "organization": "商务部",
+            "title": "关于对部分两用物项实施出口管制的公告",
+            "url": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+            "publish_time": "2026-11-30（北京时间）"
+          }
+        ],
+        "follow_up": [
+          "在2026年12月29日前完成产品分类、出口许可和海外客户合规审查。",
+          "关注商务部后续解释和实际许可办理情况。"
+        ],
+        "tags": [
+          "机器人",
+          "腿足式机器人",
+          "两用物项",
+          "出口管制",
+          "产业合规",
+          "背景政策"
+        ]
+      },
+      {
+        "id": "CHN-20261202-07",
+        "title": "科技部发布智能机器人研发伦理指引，强调安全、隐私和人机协同",
+        "category": "中国科技与人工智能",
+        "location": "中国",
+        "event_time": "2026-11-30（非本期24小时窗口内；作为近期科技治理背景）",
+        "publish_time": "科技部：2026-11-30（官网发布；具体时分未列）",
+        "summary": "科技部发布智能机器人研发伦理指引，供科研机构和科研人员参考，强调安全可控、以人为本、隐私保护、责任可追溯和人机协同。该指引属于研发伦理指导文件，不应被描述为已经生效的强制性行政法规。",
+        "key_facts": [
+          "文件面向智能机器人研发活动及相关科研机构、科研人员。",
+          "指引强调安全、隐私、人的主体性、风险管理和责任可追溯。",
+          "文件定位为伦理指导和参考，不等同于强制性行政法规。",
+          "该政策于11月30日发布，列入本期仅作为持续观察背景。"
+        ],
+        "importance_score": 6.8,
+        "importance_reason": "机器人应用从实验室走向工业、服务和家庭场景后，安全责任、隐私和人机交互规则的重要性上升。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "中期至长期",
+          "confidence": "中高",
+          "details": "科技部官方文件已发布；实际约束力取决于科研机构、行业标准和后续监管实践。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "中期至长期",
+          "confidence": "中",
+          "channels": {
+            "trade": "低：暂无直接贸易措施。",
+            "finance": "低：短期对上市公司盈利没有直接量化影响。",
+            "technology": "中高：研发机构需要把安全、隐私和可追溯性纳入机器人设计与测试流程。",
+            "industry": "中：有助于形成机器人产品测试、责任划分和服务部署规范。",
+            "energy": "低：暂无直接能源影响。",
+            "employment": "中：机器人安全测试、伦理评估和运维岗位可能增加。",
+            "public_livelihood": "中：长期有助于降低家庭、医疗和公共服务场景中的机器人安全风险。",
+            "policy": "中高：为后续行业标准、应用规范和监管制度提供参考。"
+          }
+        },
+        "verification_status": "科技部官方发布和配套文件可核实；指引的实际执行范围及后续标准仍需观察。",
+        "developing_details": [
+          "后续关注科研机构和企业是否将指引纳入研发流程。",
+          "观察是否形成配套测试标准、责任制度和场景化规范。"
+        ],
+        "sources": [
+          {
+            "organization": "科技部",
+            "title": "科技部发布《智能机器人研发伦理指引》",
+            "url": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+            "publish_time": "2026-11-30（官网日期）"
+          },
+          {
+            "organization": "科技部",
+            "title": "《智能机器人研发伦理指引》文件",
+            "url": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf",
+            "publish_time": "2026-11-30（官网文件）"
+          }
+        ],
+        "follow_up": [
+          "跟踪伦理指引在科研机构、企业和行业标准中的落地情况。",
+          "关注人机交互安全、个人数据保护和事故责任划分。"
+        ],
+        "tags": [
+          "智能机器人",
+          "研发伦理",
+          "隐私保护",
+          "人机协同",
+          "背景政策"
+        ]
+      },
+      {
+        "id": "CHN-20261202-08",
+        "title": "中国科研团队发布蔬菜大模型，尝试用人工智能提升育种效率",
+        "category": "中国科技与人工智能",
+        "location": "中国（农业科研与种业）",
+        "event_time": "2026-11-29（模型发布；本期报道发表于12月1日，事件本身早于严格24小时窗口）",
+        "publish_time": "国家科技创新平台：2026-12-01（页面登记日期，未列具体时分）",
+        "summary": "中国科研团队发布面向蔬菜育种的人工智能大模型，尝试整合种质资源、基因组和育种知识，为亲本筛选和育种方案提供辅助。项目方称可显著提升育种效率，但相关效率提升幅度尚缺乏独立第三方评估，仍需通过田间试验和品种审定验证。",
+        "key_facts": [
+          "模型面向蔬菜种质资源、基因组信息和育种知识整合。",
+          "研发团队称模型可辅助亲本筛选和育种方案生成。",
+          "项目方所称育种效率提升幅度尚无独立第三方验证。",
+          "模型发布日为11月29日，12月1日为报道日，因此不包装为12月2日新突破。"
+        ],
+        "importance_score": 6.5,
+        "importance_reason": "AI进入种业和农业科研，可能改善育种信息处理效率，并与粮食安全、农业科技自主能力相关。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "中期至长期",
+          "confidence": "中",
+          "details": "科研平台报道确认模型发布；效率提升属于项目方介绍，仍需田间验证、品种审定和商业化数据。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "中期至长期",
+          "confidence": "中",
+          "channels": {
+            "trade": "低至中：若形成可推广品种，可能影响种子和农业技术服务贸易。",
+            "finance": "低：尚处科研和验证阶段，暂无可量化商业收入。",
+            "technology": "中高：多组学数据、育种知识库和模型推理结合，拓展AI在农业科研中的应用。",
+            "industry": "中：种业、农业科研和数字农业服务可能受益，但商业化需要较长周期。",
+            "energy": "低：暂无直接能源影响。",
+            "employment": "中：可能增加农业数据、育种和数字化服务岗位。",
+            "public_livelihood": "中：若长期提高品种抗逆性和育种效率，可能支持农产品供给稳定。",
+            "policy": "中：与种业振兴、粮食安全和农业科技创新方向相关。"
+          }
+        },
+        "verification_status": "国家科技创新平台报道确认模型发布；育种效率提升为研发团队介绍，尚无独立第三方效果评估。",
+        "developing_details": [
+          "后续需要通过多地点田间试验验证模型推荐结果。",
+          "关注是否形成正式品种、种子企业合作和商业化服务。"
+        ],
+        "sources": [
+          {
+            "organization": "国家科技创新平台",
+            "title": "人工智能赋能蔬菜育种：智远蔬菜大模型发布",
+            "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261201_266691.html",
+            "publish_time": "2026-12-01（页面日期）"
+          }
+        ],
+        "follow_up": [
+          "关注模型田间试验、品种审定和与种业企业合作进展。",
+          "不要将研发团队宣传的效率提升幅度当作已经独立验证的生产率结果。"
+        ],
+        "tags": [
+          "人工智能",
+          "农业科技",
+          "蔬菜育种",
+          "种业",
+          "粮食安全",
+          "近期进展"
+        ]
+      }
+    ],
+    "society_and_livelihood": [
+      {
+        "id": "CHN-20261202-09",
+        "title": "中国饮食相关知识与实践列入联合国教科文组织非物质文化遗产名录",
+        "category": "中国社会与民生",
+        "location": "中国厦门（联合国教科文组织非遗委员会会议）",
+        "event_time": "2026-12-01（第21届保护非物质文化遗产政府间委员会会议期间）",
+        "publish_time": "新华社：2026-12-01 18:45:52（北京时间）",
+        "summary": "中国饮食相关知识与实践列入联合国教科文组织人类非物质文化遗产代表作名录，内容涵盖食材选择、加工、烹饪、分享和饮食礼俗等知识与实践。该项目强调饮食文化的传承，不是对某一道菜或单一菜系的商业认证。",
+        "key_facts": [
+          "列入项目名称聚焦中国人民关于食物准备与享用的知识和实践。",
+          "项目内容涵盖食材选择、加工、烹饪、分享和相关社会文化实践。",
+          "列入名录有助于提升传统饮食文化的国际可见度。",
+          "短期经济影响难以量化，不能将名录认定等同于直接商业收入。"
+        ],
+        "importance_score": 6.7,
+        "importance_reason": "传统饮食文化进入国际非遗名录，具有文化传承和国际传播意义，并可能带动文旅与餐饮品牌关注。",
+        "impact_assessment": {
+          "level": "中",
+          "period": "长期",
+          "confidence": "中",
+          "details": "新华社报道了列入名录的消息；本次未将其解读为对具体餐饮产品的认证，经济效果尚无量化数据。"
+        },
+        "china_impact_analysis": {
+          "degree": "中",
+          "horizon": "中期至长期",
+          "confidence": "中低",
+          "channels": {
+            "trade": "低至中：可能提升中国餐饮品牌和食品文化的国际认知，但不直接改变食品贸易规则。",
+            "finance": "低：暂无直接资本市场影响。",
+            "technology": "低：暂无直接技术影响。",
+            "industry": "中：文旅、餐饮、食品品牌和文化体验服务可能获得长期传播机会。",
+            "energy": "低：暂无能源影响。",
+            "employment": "低至中：若文旅和餐饮体验需求增长，可能支持部分服务业岗位。",
+            "public_livelihood": "中：有助于传统饮食文化保护和代际传承。",
+            "policy": "中：可为非遗保护、地方文化项目和国际文化交流提供支持。"
+          }
+        },
+        "verification_status": "新华社报道确认列入名录；本次未能直接核验UNESCO条目页面，因此不将该条目标记为独立双源交叉验证。",
+        "developing_details": [
+          "关注非遗保护、社区传承和相关文化项目后续安排。",
+          "观察地方文旅和餐饮企业是否开展文化传播活动，但不预设直接收入增幅。"
+        ],
+        "sources": [
+          {
+            "organization": "新华社",
+            "title": "中国饮食相关知识与实践列入联合国教科文组织非遗名录",
+            "url": "https://www.news.cn/politics/20261201/07e48b160cd34893a3f934a54dc669cd/c.html",
+            "publish_time": "2026-12-01 18:45:52（北京时间）"
+          }
+        ],
+        "follow_up": [
+          "关注非遗保护和社区传承项目，不将文化名录认定夸大为商业认证。"
+        ],
+        "tags": [
+          "非物质文化遗产",
+          "饮食文化",
+          "文旅",
+          "餐饮",
+          "文化传播"
+        ]
+      }
+    ]
+  },
+  "china_impact_dashboard": {
+    "trade": "高｜中长期｜高：欧盟CBAM拟扩展至417类钢铝下游产品，2028年实施；中国对欧出口企业需提前核对产品编码、碳核算和供应链排放数据。最终清单及成本仍待正式文本。",
+    "finance": "中｜短期｜中：霍尔木兹风险和油价上涨可能推升通胀预期；美国就业韧性也可能影响美元与美债收益率。暂无足够证据判断人民币或A股的单日方向。",
+    "technology": "高｜中长期｜中：美国对英伟达、Megaspeed和境外数据中心算力安排的审查，可能收紧中国企业获取海外先进GPU算力的渠道，推动国产芯片、云算力和集群软件替代。",
+    "energy": "高｜短期｜中：伊朗油轮触雷说法尚未证实，但市场已对航运风险定价；若通行受阻，原油到岸成本、运费和保险费可能上升。目前没有中国供应中断证据。",
+    "employment": "中｜中期｜中：中国官方制造业就业指数48.3、非制造业就业指数45.8，仍低于荣枯线；外贸和制造业岗位表现可能继续分化。",
+    "public_livelihood": "中｜短期｜中：油价和运费若持续上行，可能通过交通、物流和化工品价格间接传导；免签延长则有利于入境旅游和服务业，短期对普通居民价格影响有限。",
+    "overall_outlook": "外部风险偏高：乌克兰冲突和霍尔木兹航运风险带来能源与地缘波动，欧盟碳边境规则扩围增加中长期出口合规要求。全球AI设备需求和部分制造业景气仍提供支撑；国内PMI显示生产恢复但订单、就业和服务业需求仍偏弱。",
+    "confidence": "中。官方政策和统计数据可核实；霍尔木兹油轮事故尚未独立确认，Megaspeed文件不证明芯片进入中国，部分机器人政策为窗口外持续背景。"
+  },
+  "next_24_hours_watchlist": {
+    "events": [
+      {
+        "name": "欧洲央行行长拉加德在欧洲议会经济与货币事务委员会发表讲话",
+        "time_beijing": "2026-12-02 16:40",
+        "status": "正式公布日程",
+        "why_watch": "观察欧洲央行对通胀、增长和金融条件的最新表述。",
+        "potential_impact": "可能影响欧元、欧洲债券收益率和全球利率预期。",
+        "china_link": "欧洲需求和欧元汇率变化会影响中国出口订单及人民币交叉汇率。",
+        "priority": "中",
+        "sources": [
+          {
+            "organization": "欧洲央行",
+            "title": "Weekly schedule: 30 November – 4 December 2026",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publish_time": "官方周日程，页面列出12月2日活动"
+          }
+        ]
+      },
+      {
+        "name": "欧元区银行利率统计公布",
+        "time_beijing": "2026-12-02 17:00",
+        "status": "正式公布日程",
+        "why_watch": "观察银行贷款和存款利率传导，评估欧洲金融条件。",
+        "potential_impact": "可能影响欧元区信贷成本和欧洲央行政策预期。",
+        "china_link": "欧洲融资成本和需求变化可能影响中国对欧出口。",
+        "priority": "中",
+        "sources": [
+          {
+            "organization": "欧洲央行",
+            "title": "Weekly schedule: 30 November – 4 December 2026",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publish_time": "官方周日程，页面列出12月2日活动"
+          }
+        ]
+      },
+      {
+        "name": "ADP美国11月全国就业报告",
+        "time_beijing": "2026-12-02 21:15",
+        "status": "正式公布日程",
+        "why_watch": "提供美国私营部门就业变化的高频参考。",
+        "potential_impact": "若就业明显强于预期，可能推高美元和美债收益率；若偏弱，可能改变降息预期。",
+        "china_link": "美元利率和美国需求变化会影响人民币汇率、跨境资金和中国出口预期。",
+        "priority": "高",
+        "sources": [
+          {
+            "organization": "ADP Research Institute",
+            "title": "November 2026 ADP National Employment Report release schedule",
+            "url": "https://adpemploymentreport.com/artifacts/us_ner/20261104/ADP_NATIONAL_EMPLOYMENT_REPORT_Press_Release_2026_10%20FINAL.pdf#page=3",
+            "publish_time": "官方日程：2026-12-02 08:15 ET"
+          }
+        ]
+      },
+      {
+        "name": "美国县级就业与工资、都市区就业和失业数据",
+        "time_beijing": "2026-12-02 23:00",
+        "status": "正式公布日程",
+        "why_watch": "补充观察美国地方就业和工资分布，不等同于全国非农就业报告。",
+        "potential_impact": "可能影响对美国地区经济韧性和工资压力的判断。",
+        "china_link": "美国区域需求和工资走势对中国出口行业有间接参考意义。",
+        "priority": "中",
+        "sources": [
+          {
+            "organization": "美国劳工统计局（BLS）",
+            "title": "County Employment and Wages / Metropolitan Area Employment and Unemployment release calendar",
+            "url": "https://www.bls.gov/news.release/cewqtr.htm",
+            "publish_time": "官方日程：2026-12-02 10:00 ET"
+          }
+        ]
+      },
+      {
+        "name": "欧洲央行金融稳定会议及监管专题讨论",
+        "time_beijing": "2026-12-02 18:20—2026-12-03 01:30",
+        "status": "正式公布日程",
+        "why_watch": "议程涉及金融监管、数字运营韧性和金融稳定风险。",
+        "potential_impact": "可能影响欧洲金融机构风险管理和监管讨论，未必形成即时政策决定。",
+        "china_link": "跨境金融机构、金融科技和云服务供应商需关注欧洲监管口径。",
+        "priority": "中",
+        "sources": [
+          {
+            "organization": "欧洲央行",
+            "title": "Weekly schedule: 30 November – 4 December 2026",
+            "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+            "publish_time": "官方周日程，页面列出12月2日活动"
+          }
+        ]
+      },
+      {
+        "name": "英伟达总法律顾问Tim Teter与美国众议院委员会会面",
+        "time_beijing": "2026-12-02（美国当地时间；具体时刻待确认）",
+        "status": "媒体确认日期，具体时刻未公布",
+        "why_watch": "会面涉及英伟达出口管制合规及Megaspeed相关调查。",
+        "potential_impact": "可能影响美国对境外数据中心和先进AI芯片出口许可的审查方向。",
+        "china_link": "直接关系中国企业获取海外GPU算力和云服务的合规边界。",
+        "priority": "高",
+        "sources": [
+          {
+            "organization": "美联社",
+            "title": "Nvidia's Jensen Huang questioned on Capitol Hill",
+            "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+            "publish_time": "2026-12-01（页面日期）"
+          }
+        ]
+      },
+      {
+        "name": "金正恩访华后续行程及返程安排",
+        "time_beijing": "2026-12-03（预计日期；具体时间待确认，可能超出本次24小时窗口）",
+        "status": "媒体转述的预期，非正式公布日程",
+        "why_watch": "确认此次访问是否有进一步会谈、文件或经贸安排。",
+        "potential_impact": "可能影响朝鲜半岛外交和东北亚安全预期。",
+        "china_link": "直接涉及中国周边外交、半岛稳定和中朝关系。",
+        "priority": "中",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties",
+            "url": "https://www.reuters.com/world/china/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-2026-12-01/",
+            "publish_time": "2026-12-01 22:39 UTC"
+          }
+        ]
+      }
+    ],
+    "economic_calendar": [
+      {
+        "event": "欧洲央行行长拉加德讲话",
+        "time_beijing": "2026-12-02 16:40",
+        "status": "正式日程",
+        "source": "欧洲央行周日程",
+        "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+        "china_relevance": "欧洲央行政策表态影响欧元、欧洲需求和全球利率预期。"
+      },
+      {
+        "event": "欧元区银行利率统计",
+        "time_beijing": "2026-12-02 17:00",
+        "status": "正式日程",
+        "source": "欧洲央行周日程",
+        "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+        "china_relevance": "欧洲信贷条件变化可能影响中国对欧出口需求。"
+      },
+      {
+        "event": "ADP美国11月全国就业报告",
+        "time_beijing": "2026-12-02 21:15",
+        "status": "正式日程",
+        "source": "ADP Research Institute",
+        "url": "https://adpemploymentreport.com/artifacts/us_ner/20261104/ADP_NATIONAL_EMPLOYMENT_REPORT_Press_Release_2026_10%20FINAL.pdf#page=3",
+        "china_relevance": "美国就业影响美元利率预期、人民币汇率和出口需求。"
+      },
+      {
+        "event": "美国县级就业与工资、都市区就业和失业数据",
+        "time_beijing": "2026-12-02 23:00",
+        "status": "正式日程",
+        "source": "美国劳工统计局",
+        "url": "https://www.bls.gov/news.release/cewqtr.htm",
+        "china_relevance": "补充判断美国区域经济和消费能力。"
+      }
+    ],
+    "policy_announcements": [],
+    "diplomatic_events": [
+      {
+        "event": "金正恩访华后续行程及返程安排",
+        "time_beijing": "2026-12-03（预计，时间待确认）",
+        "status": "媒体预期，非正式日程",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/china/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-2026-12-01/",
+        "china_relevance": "关注中朝会谈后续是否有公开文件和具体合作安排。"
+      }
+    ],
+    "technology_events": [
+      {
+        "event": "英伟达总法律顾问Tim Teter与美国众议院委员会会面",
+        "time_beijing": "2026-12-02（美国当地时间，具体时刻待确认）",
+        "status": "AP确认日期，未公布时刻",
+        "source": "美联社",
+        "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+        "china_relevance": "涉及先进AI芯片出口管制和境外云算力向中国客户提供服务的合规问题。"
+      }
+    ],
+    "potential_risks": [
+      {
+        "risk": "霍尔木兹海峡油轮触雷说法及航运风险",
+        "status": "伊朗方面声明尚未独立核实；油价已明显上涨",
+        "why_watch": "若出现独立确认或航道通行受阻，油价、运费和战争险保费可能进一步波动。",
+        "china_impact": "中国原油进口成本、炼化利润和物流成本可能受到影响；目前没有中国供应中断证据。",
+        "confidence": "中"
+      },
+      {
+        "risk": "乌克兰能源设施遭袭及后续军事升级",
+        "status": "袭击已确认，后续发展中",
+        "why_watch": "冬季电力、供暖和水务设施受损，可能带来新的民生与安全风险。",
+        "china_impact": "通过欧洲能源价格、粮食运输和全球风险偏好间接影响中国。",
+        "confidence": "中高"
+      },
+      {
+        "risk": "美国南加州暴雨、山洪和泥石流",
+        "status": "美国国家气象局预警与AP报道确认，灾情更新中",
+        "why_watch": "关注搜救、道路封闭、撤离和警报解除时间。",
+        "china_impact": "对中国直接影响低，主要为极端降雨和山火后泥石流治理的风险参考。",
+        "confidence": "高"
+      }
+    ]
+  },
+  "quality_control": {
+    "duplicate_check": true,
+    "major_news_cross_verified": false,
+    "unverified_claims_marked": true,
+    "source_urls_checked": true
+  }
+}
