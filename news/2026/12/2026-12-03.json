@@ -1,0 +1,432 @@
+{
+  "briefing_config": {
+    "title": "每日国际与中国热点新闻早报",
+    "news_date": "2026-12-03",
+    "generated_at": "2026-12-03 08:18:58 +08:00",
+    "timezone": "Asia/Shanghai",
+    "coverage_period": "标准回溯窗口：2026-12-02 08:18:58 至 2026-12-03 08:18:58（北京时间）；另列12月3日未来24小时已确认日程。12月1日免签政策仅作窗口外持续背景。"
+  },
+  "daily_overview": {
+    "headline": "霍尔木兹航运风险、全球利率预期与中国稳增长表态成为今日观察重点",
+    "international_overview": "中东关键航道接连出现商船遇险报告，能源运输风险上升；美元走强、日元承压，市场关注美国就业数据与美联储下周会议。苏丹斡旋协调出现分歧，西非移民海难伤亡数字仍待核实。",
+    "china_overview": "李强在厦门与十家国际经济组织负责人举行“1+10”对话，并表示有信心实现全年经济社会发展目标，强调扩大内需和提高政策效能。美国参议院今日将就AI芯片出口管制举行公开听证。",
+    "key_takeaways": [
+      "霍尔木兹海峡航运安全风险值得优先关注，油气供应和运价可能受到影响。",
+      "美国就业数据与美联储政策预期推动美元走强，汇率波动可能外溢至亚洲市场。",
+      "中国官方释放稳增长与扩大开放信号，但具体效果仍需后续数据和政策细则验证。",
+      "黄仁勋出席美国参议院AI出口管制听证，关注其对先进芯片供应链的政策含义。",
+      "毛里塔尼亚外海移民船事故伤亡数字存在来源差异，等待权威机构核实。"
+    ]
+  },
+  "top_5_headlines": [
+    {
+      "id": "INT-001",
+      "title": "霍尔木兹海峡接连发生商船遇险报告，能源运输风险升高",
+      "importance_score": 9,
+      "reason": "霍尔木兹海峡是全球重要能源运输通道，若风险持续，可能推升油气运输成本及能源价格波动。"
+    },
+    {
+      "id": "CHN-001",
+      "title": "李强与十家国际经济组织负责人举行“1+10”对话，强调开放合作",
+      "importance_score": 8,
+      "reason": "多边经济机构集中参与，体现中国对外沟通和维护多边经贸合作的政策信号。"
+    },
+    {
+      "id": "INT-002",
+      "title": "美元走强、日元逼近干预敏感区，市场重新评估美联储路径",
+      "importance_score": 8,
+      "reason": "汇率、利率预期会影响全球资本流动、融资成本和风险资产估值。"
+    },
+    {
+      "id": "INT-005",
+      "title": "英伟达CEO黄仁勋将出席美国参议院AI出口管制公开听证",
+      "importance_score": 8,
+      "reason": "可能影响美国先进芯片出口政策、英伟达对华业务预期及全球AI算力供应链。"
+    },
+    {
+      "id": "INT-004",
+      "title": "毛里塔尼亚外海移民船事故死亡人数仍待核实，联合国机构介入",
+      "importance_score": 8,
+      "reason": "涉及重大人员伤亡和西非至加那利群岛高风险移民路线，具有人道及区域治理意义。"
+    }
+  ],
+  "international_news": {
+    "politics_and_diplomacy": [
+      {
+        "id": "INT-003",
+        "title": "阿联酋退出苏丹问题四方斡旋机制，停火外交协调再遇波折",
+        "category": "国际政治/外交",
+        "location": "苏丹、阿联酋、美国、沙特、埃及",
+        "event_time": "12月2日，阿联酋宣布即时退出",
+        "publish_time": "Reuters及AP，12月2日",
+        "summary": "阿联酋宣布退出由美国、沙特、埃及和阿联酋组成的苏丹问题四方机制，理由是成员对停火路径和文官主导过渡安排未能形成充分共识。阿联酋称将继续提供人道援助。",
+        "key_facts": "四方机制斡旋苏丹内战；阿联酋称退出政治谈判但保留人道援助；苏丹军方关于阿联酋支持快速支援部队的指控遭阿联酋否认。",
+        "importance_score": 7,
+        "importance_reason": "苏丹战争持续造成大规模流离失所和人道危机，斡旋机制分歧可能削弱停火协调。",
+        "impact_assessment": "中；中期；可信度中高。退出决定由阿联酋公开宣布，后续影响仍需观察。",
+        "china_impact_analysis": "对中国直接经济影响低；外交层面需关注红海—非洲之角安全、海外项目人员与航运风险。",
+        "verification_status": "阿联酋关于其在苏丹角色的说法与苏丹军方指控存在争议，不能将指控写作已证实事实。",
+        "developing_details": "观察其他三方是否重组谈判框架，以及人道停火和援助通道能否推进。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "UAE pulls out of Sudan peace group as efforts to end war falter",
+            "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+            "publish_time": "2026-12-02"
+          },
+          {
+            "organization": "AP",
+            "title": "United Arab Emirates quits US-led Sudan peace group, citing lack of consensus as war grinds on",
+            "url": "https://apnews.com/article/51875c3eaf00c36b7ec17e75d6cc60e4",
+            "publish_time": "2026-12-02"
+          }
+        ],
+        "follow_up": "关注联合国及四方其余成员的回应。",
+        "tags": [
+          "苏丹",
+          "阿联酋",
+          "停火",
+          "人道危机"
+        ]
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "INT-001",
+        "title": "霍尔木兹海峡接连发生商船遇险报告，能源运输风险升高",
+        "category": "国际安全/能源",
+        "location": "伊朗—霍尔木兹海峡",
+        "event_time": "12月2日；伊朗海军称一艘油轮当天早些时候触雷起火，另有液化天然气船遭不明飞行物击中",
+        "publish_time": "Reuters，12月2日（报道）；具体发布时间以原文页面为准",
+        "summary": "路透报道援引伊朗方面称油轮触雷起火；另有英国海事贸易行动办公室报告称，一艘液化天然气船在驶离海峡时遭不明飞行物击中，船员安全。事件责任方及部分细节尚未独立确认。",
+        "key_facts": "海峡航运安全出现多起事故报告；船员暂无伤亡报告；伊朗方面对部分事故的解释与独立海事通报并不完全一致。",
+        "importance_score": 9,
+        "importance_reason": "霍尔木兹海峡是全球重要能源运输通道，若风险持续，可能推升油气运输成本及能源价格波动。",
+        "impact_assessment": "高；短期至中期；可信度中。航运风险已获多方报道，但具体肇因和长期影响仍不确定。",
+        "china_impact_analysis": "能源：高/短期/中；中国原油和液化天然气进口运输成本及保险费可能上升。金融：中/短期/中，风险溢价可能影响能源股、航运股及通胀预期。民生：中/中期/低，若持续扰动才可能传导至燃油和化工品价格。",
+        "verification_status": "事件仍在发展；避免将伊朗官方所称触雷事件与其他海事通报直接视为同一事件。",
+        "developing_details": "继续关注船东、海事安全机构及能源市场对航线调整、保险费和装运情况的更新。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz-2026-12-02/",
+            "publish_time": "2026-12-02"
+          },
+          {
+            "organization": "Reuters / UKMTO",
+            "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says",
+            "url": "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/",
+            "publish_time": "2026-12-02"
+          }
+        ],
+        "follow_up": "核对UKMTO后续通报、船舶身份及航运保险报价。",
+        "tags": [
+          "霍尔木兹",
+          "能源安全",
+          "航运"
+        ]
+      },
+      {
+        "id": "INT-002",
+        "title": "美元走强、日元逼近干预敏感区，市场重新评估美联储路径",
+        "category": "全球经济/外汇",
+        "location": "美国、日本、全球市场",
+        "event_time": "12月2日市场交易时段",
+        "publish_time": "Reuters，12月2日",
+        "summary": "美元指数升至报道所称的2025年3月以来高位；日元一度跌至约161.47兑1美元。美国就业相关指标偏强，市场提高对美联储下周加息的押注，但这仍是市场预期而非政策决定。",
+        "key_facts": "ADP公布美国11月私营部门就业增加7.6万人；美元指数报104.90；日元一度触及161.47；日本财务大臣重申必要时将采取果断行动。",
+        "importance_score": 8,
+        "importance_reason": "汇率、利率预期会影响全球资本流动、融资成本和风险资产估值。",
+        "impact_assessment": "中高；短期；可信度中。汇率和就业数据有报道依据，利率路径仍取决于后续数据和美联储决策。",
+        "china_impact_analysis": "金融：中高/短期/中，美元偏强可能增加人民币汇率管理压力并影响外资风险偏好。出口：中/中期/中，汇率变化影响企业结算，但订单和价格因素更关键。",
+        "verification_status": "美联储政策预期尚未成为决议；ADP为民间就业调查，不等同于美国劳工统计局非农就业报告。",
+        "developing_details": "关注12月4日美国非农就业报告及12月8日至9日美联储议息会议。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Dollar gains on Fed expectations, yen eyed for intervention",
+            "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+            "publish_time": "2026-12-02"
+          }
+        ],
+        "follow_up": "观察美国非农、美元指数、美债收益率及日本官方表态。",
+        "tags": [
+          "美元",
+          "日元",
+          "美联储",
+          "汇率"
+        ]
+      }
+    ],
+    "technology_and_ai": [
+      {
+        "id": "INT-005",
+        "title": "英伟达CEO黄仁勋将出席美国参议院AI出口管制公开听证",
+        "category": "国际科技/监管",
+        "location": "美国华盛顿",
+        "event_time": "12月3日10:00（美国东部时间）；北京时间12月3日23:00",
+        "publish_time": "美国参议院银行委员会日程，页面于近期更新",
+        "summary": "美国参议院银行、住房和城市事务委员会安排公开听证，主题为美国AI优势与出口管制监督，英伟达CEO黄仁勋列为证人。听证尚未举行，本期只报告已公布日程，不预判其证词内容。",
+        "key_facts": "委员会官网确认日期、美国东部时间上午10时、公开形式及证人；议题涉及先进AI芯片出口管制监督。",
+        "importance_score": 8,
+        "importance_reason": "可能影响美国先进芯片出口政策、英伟达对华业务预期及全球AI算力供应链。",
+        "impact_assessment": "高；短期至中期；可信度高（听证日程），政策结果可信度低。",
+        "china_impact_analysis": "科技：高/中期/中，若听证推动更严出口限制，可能进一步影响中国获取高端GPU及相关算力，但具体政策需等待正式决定。贸易：中/中期/中，企业合规成本和供应链调整风险上升。",
+        "verification_status": "听证议题不等于已作出新出口限制；证词、调查结论和后续政策尚未发生。",
+        "developing_details": "关注北京时间12月3日23时公开听证及美国商务部后续规则。",
+        "sources": [
+          {
+            "organization": "美国参议院银行委员会",
+            "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+            "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+            "publish_time": "2026-12-03（官方日程）"
+          }
+        ],
+        "follow_up": "听证后核对正式视频、文字记录及委员会文件。",
+        "tags": [
+          "英伟达",
+          "黄仁勋",
+          "AI芯片",
+          "出口管制"
+        ]
+      }
+    ],
+    "major_social_events": [
+      {
+        "id": "INT-004",
+        "title": "毛里塔尼亚外海移民船事故死亡人数仍待核实，联合国机构介入",
+        "category": "国际重大社会事件",
+        "location": "毛里塔尼亚、塞内加尔",
+        "event_time": "事故发生于12月1日前后；国际组织及媒体12月2日更新信息",
+        "publish_time": "Reuters、AP、AFP，12月1日至2日",
+        "summary": "一艘从塞内加尔驶往欧洲的移民船在毛里塔尼亚附近海域发生严重事故。不同来源对死亡及失踪人数统计不一，国际移民组织表示仍在核实，当前不宜采用单一最高数字。",
+        "key_facts": "路透报道援引地方官员及民间组织称至少百人死亡；美联社报道至少50人死亡、多人失踪；AFP援引国际移民组织称船只抵达毛里塔尼亚时有176人在船上，部分人员仍失踪。",
+        "importance_score": 8,
+        "importance_reason": "涉及重大人员伤亡和西非至加那利群岛高风险移民路线，具有人道及区域治理意义。",
+        "impact_assessment": "中；短期；可信度中。事故本身多方报道，但死亡和失踪人数存在差异。",
+        "china_impact_analysis": "对中国直接经济影响低；反映区域贫困、青年就业与人口流动压力，需关注相关地区稳定与国际人道救援。",
+        "verification_status": "伤亡人数尚未统一核实，简报不将媒体援引的最高估算当作最终官方统计。",
+        "developing_details": "等待毛里塔尼亚当局、塞内加尔政府和国际移民组织发布核实后的伤亡数字。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "At least 100 migrants die as Senegal boat sinks off Mauritania",
+            "url": "https://www.reuters.com/world/africa/over-100-dead-sinking-migrant-boat-off-mauritanias-coast-sources-say-2026-12-01/",
+            "publish_time": "2026-12-01"
+          },
+          {
+            "organization": "AP",
+            "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing",
+            "url": "https://apnews.com/article/e53ba0220bd235d7733fe6bb3dd3ff15",
+            "publish_time": "2026-12-02"
+          },
+          {
+            "organization": "AFP",
+            "title": "More than 100 feared dead on migrant boat off Mauritania",
+            "url": "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania",
+            "publish_time": "2026-12-02"
+          }
+        ],
+        "follow_up": "追踪国际移民组织最终核实数据及海上搜救进展。",
+        "tags": [
+          "移民",
+          "海难",
+          "西非",
+          "人道主义"
+        ]
+      }
+    ]
+  },
+  "china_news": {
+    "policy_and_government": [
+      {
+        "id": "CHN-001",
+        "title": "李强与十家国际经济组织负责人举行“1+10”对话，强调开放合作",
+        "category": "中国政策/外交经济",
+        "location": "中国福建厦门",
+        "event_time": "12月2日上午举行",
+        "publish_time": "中国政府网/新华社，12月2日14:38更新；外交部12月2日19:26更新",
+        "summary": "国务院总理李强在厦门与世界银行、国际货币基金组织、世界贸易组织等十家国际经济组织负责人举行“1+10”对话，强调坚持开放合作、提升经济治理效能、发挥科技创新作用并共同扩大经贸合作。",
+        "key_facts": "对话参与方包括世界银行、IMF、WTO、OECD、ILO、BIS及新开发银行等机构负责人；会议主题为通过创新推动持续增长、通过开放促进共同发展。",
+        "importance_score": 8,
+        "importance_reason": "多边经济机构集中参与，体现中国对外沟通和维护多边经贸合作的政策信号。",
+        "impact_assessment": "中高；中期；可信度高。会晤及公开表态有中国官方信息确认。",
+        "china_impact_analysis": "外贸：中/中期/中，强调多边贸易与扩大合作有利于稳定外部预期，但实际效果取决于贸易摩擦和需求。政策：中/中期/高，关注开放、创新及经济治理议题是否转化为具体政策。",
+        "verification_status": "公开报道未披露新的量化承诺或专项政策，不宜把对话表态解读为即时刺激措施。",
+        "developing_details": "关注后续是否发布联合倡议、合作项目或具体政策安排。",
+        "sources": [
+          {
+            "organization": "中国政府网",
+            "title": "China remains committed to integrating with world economy for shared development: premier",
+            "url": "https://english.www.gov.cn/news/202612/02/content_WS6b0fbcebc6d00ca5f9a0eb49.html",
+            "publish_time": "2026-12-02 14:38"
+          },
+          {
+            "organization": "中国外交部",
+            "title": "Premier Li Qiang Holds “1+10” Dialogue with Heads of Major International Economic Organizations",
+            "url": "https://www.fmprc.gov.cn/mfa_eng./xw/zyxw/202612/t20261202_12071982.html",
+            "publish_time": "2026-12-02 19:26"
+          }
+        ],
+        "follow_up": "关注对话后续成果及国际组织负责人公开评价。",
+        "tags": [
+          "李强",
+          "1+10对话",
+          "多边合作",
+          "开放"
+        ]
+      },
+      {
+        "id": "CHN-003",
+        "title": "中国将对49国免签政策延长至2028年底",
+        "category": "中国出入境政策",
+        "location": "中国",
+        "event_time": "12月1日公布；适用期限延长至2028年12月31日",
+        "publish_time": "Reuters，12月1日；外交部相关公告",
+        "summary": "中国外交部宣布，将对49个国家公民的免签入境政策延长至2028年12月31日，覆盖法国、加拿大、日本等国家。此项消息在本期24小时采集窗口开始前公布，作为近期持续有效的政策更新列入背景观察，不计为12月3日新发生事件。",
+        "key_facts": "政策延长期限至2028年12月31日；适用国家及入境条件以外交部正式名单和公告为准。",
+        "importance_score": 7,
+        "importance_reason": "影响国际人员往来、商务旅行和入境旅游便利度，具有持续民生与服务业意义。",
+        "impact_assessment": "中；中长期；可信度高。政策由外交部公布，具体实施须核对适用条件。",
+        "china_impact_analysis": "旅游、航空、酒店和会展：中/中期/中，便利化可能扩大入境客流与服务消费，但效果取决于航班、签证以外的旅行成本和需求。",
+        "verification_status": "该政策为12月1日公布的背景进展，严格标记窗口外，不包装成12月3日新消息。",
+        "developing_details": "关注适用国家名单、停留期限及口岸执行细则。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "China extends visa-free policy to end-2028",
+            "url": "https://www.reuters.com/world/asia-pacific/china-extends-visa-free-policy-end-2028-2026-12-01/",
+            "publish_time": "2026-12-01"
+          }
+        ],
+        "follow_up": "查阅外交部领事服务页面确认具体国家和停留条件。",
+        "tags": [
+          "免签",
+          "入境旅游",
+          "商务往来"
+        ]
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "CHN-002",
+        "title": "李强表示有信心实现全年经济社会发展目标，强调增强政策效能",
+        "category": "中国宏观经济",
+        "location": "中国厦门",
+        "event_time": "12月2日，与国际经济组织负责人会谈期间",
+        "publish_time": "Reuters，12月2日；中国官方媒体同日发布",
+        "summary": "李强表示中国有信心、有能力实现全年经济社会发展目标，并称将保持宏观政策力度、根据需要加强逆周期调节、提高政策效能。该表态没有公布新的目标数值或新增政策细则。",
+        "key_facts": "表态强调扩大内需、挖掘新兴产业投资潜力、激发民间投资活力；路透同时指出四季度初消费偏弱、投资承压。",
+        "importance_score": 8,
+        "importance_reason": "涉及全年宏观目标判断及政策取向，影响市场对增长和稳增长力度的预期。",
+        "impact_assessment": "中高；短期至中期；可信度高（表态事实），经济效果可信度中。",
+        "china_impact_analysis": "消费与投资：中高/中期/中，后续需观察财政支出、消费支持及民间投资数据。金融：中/短期/中，政策预期可能影响债券和权益市场情绪，但不能替代基本面。就业：中/中期/中，若民间投资改善有助于岗位需求。",
+        "verification_status": "这是政策表态，不代表全年数据已经公布，也不构成对未来增长的保证。",
+        "developing_details": "关注12月后续高频消费、投资、就业数据及年末政策部署。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "China confident in achieving 2026 economic targets, premier says",
+            "url": "https://www.reuters.com/markets/asia/china-confident-achieving-2026-economic-targets-premier-says-2026-12-02/",
+            "publish_time": "2026-12-02"
+          },
+          {
+            "organization": "中国政府网",
+            "title": "China remains committed to integrating with world economy for shared development: premier",
+            "url": "https://english.www.gov.cn/news/202612/02/content_WS6b0fbcebc6d00ca5f9a0eb49.html",
+            "publish_time": "2026-12-02 14:38"
+          }
+        ],
+        "follow_up": "核对国家统计局、财政部及商务部后续数据与政策发布。",
+        "tags": [
+          "中国经济",
+          "宏观政策",
+          "内需",
+          "民间投资"
+        ]
+      }
+    ],
+    "technology_and_ai": [],
+    "society_and_livelihood": []
+  },
+  "china_impact_dashboard": {
+    "trade": "中/中期/中：多边开放表态有助于稳定预期，但外需与贸易摩擦仍是主要变量。",
+    "finance": "中高/短期/中：美元偏强与全球利率预期可能影响人民币及跨境资金风险偏好；需结合中间价、利差和实际资金流观察。",
+    "technology": "高/中期/中：美国AI出口管制听证可能影响高端GPU和算力供应政策，但听证尚未举行，不能视为已出台新限制。",
+    "energy": "高/短期/中：霍尔木兹海峡航运事故报告增加运输、保险和油气价格风险；中国进口成本是否上升取决于风险持续时间。",
+    "employment": "中/中期/中：扩大民间投资和新兴产业投资若落实，可能支持岗位需求；当前尚无新的就业量化数据。",
+    "public_livelihood": "中/中期/中：能源成本若持续上行可能传导至交通和化工品价格；免签延长有利于入境旅游相关服务业，但属于窗口外背景政策。",
+    "overall_outlook": "外部能源与金融市场波动加大，中国政策表态强调扩大内需、提高效能和开放合作。短期关注外部风险溢价，中期观察政策落实、消费和民间投资改善情况。",
+    "confidence": "中。主要事件有官方或多家媒体依据；能源事故部分细节、海难伤亡人数及政策传导幅度仍存在不确定性。"
+  },
+  "next_24_hours_watchlist": {
+    "events": [
+      {
+        "event": "美国参议院AI出口管制公开听证，英伟达CEO黄仁勋出席",
+        "beijing_time": "2026-12-03 23:00",
+        "status": "正式公布日程",
+        "why_watch": "国会对先进AI芯片出口管制的监督可能影响政策讨论和企业预期。",
+        "potential_impact": "美国出口许可和监管口径可能成为焦点；不代表听证当日必然出台新规则。",
+        "china_link": "直接关联中国获取先进AI芯片及全球算力供应链。",
+        "priority": "高",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+    ],
+    "economic_calendar": [
+      {
+        "event": "美国每周初请失业金人数",
+        "beijing_time": "2026-12-03 21:30（按美国东部时间08:30换算）",
+        "status": "日历列示，正式发布时间以美国劳工部日历为准",
+        "why_watch": "观察劳动力市场变化，影响利率预期。",
+        "china_link": "可能影响美元、美债收益率和跨境风险偏好。",
+        "priority": "中",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      },
+      {
+        "event": "美国ISM服务业指数及工厂订单",
+        "beijing_time": "2026-12-03 23:00（按美国东部时间10:00换算）",
+        "status": "经济日历列示",
+        "why_watch": "判断服务业景气与制造业订单动能。",
+        "china_link": "影响对美国需求和中国出口前景的评估。",
+        "priority": "中",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      }
+    ],
+    "policy_announcements": [],
+    "diplomatic_events": [
+      {
+        "event": "卢森堡副首相兼外交与外贸大臣贝特尔访华并参加郑州—卢森堡“空中丝绸之路”论坛",
+        "beijing_time": "2026-12-03至12-07；具体会见时间待确认",
+        "status": "中国外交部已正式公布访问安排",
+        "why_watch": "关注中欧地方合作、航空物流及经贸交流。",
+        "china_link": "涉及中欧航空物流、开放合作与郑州枢纽建设。",
+        "priority": "中",
+        "source": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261202_12071859.html"
+      }
+    ],
+    "technology_events": [
+      {
+        "event": "美国参议院AI出口管制听证",
+        "beijing_time": "2026-12-03 23:00",
+        "status": "正式公布日程",
+        "why_watch": "观察美国国会对AI芯片出口监管的政策取向。",
+        "china_link": "关联中国AI算力及半导体供应链。",
+        "priority": "高",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+    ],
+    "potential_risks": [
+      "霍尔木兹海峡船舶安全事件若持续，可能推升油气运费、保险费及能源价格风险。",
+      "美元走强与日元贬值可能引发外汇市场波动，关注日本当局是否干预。",
+      "毛里塔尼亚外海移民船事故伤亡人数仍未最终核实。",
+      "苏丹停火斡旋机制分歧可能削弱人道停火努力。"
+    ]
+  },
+  "quality_control": {
+    "duplicate_check": true,
+    "major_news_cross_verified": true,
+    "unverified_claims_marked": true,
+    "source_urls_checked": true
+  }
+}
