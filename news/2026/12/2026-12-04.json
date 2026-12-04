@@ -1,0 +1,514 @@
+{
+  "briefing_config": {
+    "title": "每日国际与中国热点新闻早报",
+    "news_date": "2026-12-04",
+    "generated_at": "2026-12-04T08:08:15+08:00",
+    "timezone": "Asia/Shanghai",
+    "coverage_period": "2026-12-03 08:08至2026-12-04 08:08（北京时间）；窗口外背景单独标记"
+  },
+  "daily_overview": {
+    "headline": "AI芯片出口限制、美国利率路径与中国AI产业政策成为关注焦点",
+    "international_overview": "美俄围绕乌克兰问题的外交沟通延续；美国国会聚焦AI芯片对华出口管制；全球市场在风险偏好修复与利率担忧之间震荡；联合国警告非洲之角粮食危机。",
+    "china_overview": "中国推动与国际经济组织沟通，央行关注AI对货币政策与金融稳定的影响，同时加快AI向中小企业和城市治理场景落地。",
+    "key_takeaways": [
+      "美国先进AI芯片出口监管仍有收紧可能，国产算力替代的重要性上升。",
+      "今晚美国就业报告是未来24小时最重要的市场事件之一。",
+      "中国央行对AI的评估从产业支持延伸至金融稳定和宏观政策。",
+      "国家统计局今日9时30分有妇女儿童发展统计监测报告发布安排。"
+    ]
+  },
+  "top_5_headlines": [
+    {
+      "id": "I2",
+      "title": "美国AI芯片出口管制听证聚焦英伟达对华供货与芯片转运",
+      "importance_score": 9
+    },
+    {
+      "id": "I1",
+      "title": "特朗普与普京围绕乌克兰问题的高层沟通仍是外交焦点",
+      "importance_score": 8
+    },
+    {
+      "id": "I3",
+      "title": "亚洲股市连续反弹，但美联储政策预期与科技股风险压制市场情绪",
+      "importance_score": 8
+    },
+    {
+      "id": "C1",
+      "title": "李强与主要国际经济组织负责人举行“1+10”对话会",
+      "importance_score": 8
+    },
+    {
+      "id": "C2",
+      "title": "人民银行表示将评估人工智能对经济、货币政策和金融稳定的影响",
+      "importance_score": 8
+    }
+  ],
+  "international_news": {
+    "politics_and_diplomacy": [
+      {
+        "id": "I1",
+        "title": "特朗普与普京围绕乌克兰问题的高层沟通仍是外交焦点",
+        "category": "国际政治与外交",
+        "location": "美国、俄罗斯、乌克兰",
+        "event_time": "2026-12-03（相关沟通）；后续会谈安排未获正式确认",
+        "publish_time": "2026-12-03（CFR每日简报）",
+        "summary": "美国总统特朗普与欧洲领导人讨论对俄施压及乌克兰问题；公开信息显示美俄高层沟通持续，但截至本简报截点，不能确认12月4日举行正式美俄峰会。",
+        "key_facts": [
+          "CFR于12月3日简报称，特朗普与法国、德国、乌克兰等欧洲领导人进行线上沟通。",
+          "特朗普称若俄方不接受结束战争方案，可能面临严重后果。",
+          "会谈是否形成正式安排、领土议题如何处理，仍待各方官方确认。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "战争走向牵动欧洲安全、能源市场及国际制裁格局。",
+        "impact_assessment": "地缘政治风险仍高；短期关注外交表态和制裁信号。",
+        "china_impact_analysis": "贸易：欧洲需求与制裁环境变化可能间接影响中国企业，程度中、周期中期、可信度中。金融：避险情绪可能影响人民币及港股风险偏好，程度中、短期、可信度中。能源：俄欧能源格局变化可能影响全球油气价格，程度中、周期中期、可信度中。",
+        "verification_status": "部分确认；外交沟通由CFR报道，尚无足够官方材料确认所谓12月4日峰会。",
+        "developing_details": "将后续正式会晤、停火条件及新增制裁公告作为观察项。",
+        "sources": [
+          {
+            "organization": "Council on Foreign Relations",
+            "title": "Daily News Brief, December 3, 2026",
+            "url": "https://link.cfr.org/public/41134815",
+            "publish_time": "2026-12-03"
+          }
+        ],
+        "follow_up": "核对白宫、克里姆林宫及乌克兰总统府后续公告。",
+        "tags": [
+          "俄乌冲突",
+          "美俄关系",
+          "欧洲安全"
+        ]
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "I3",
+        "title": "亚洲股市连续反弹，但美联储政策预期与科技股风险压制市场情绪",
+        "category": "全球经济与金融市场",
+        "location": "全球、亚洲、美国",
+        "event_time": "2026-12-03",
+        "publish_time": "2026-12-03",
+        "summary": "亚洲主要股市延续反弹，但中国股市表现分化；美元走强，市场对美国利率路径及英伟达听证保持关注。",
+        "key_facts": [
+          "路透报道亚洲股市连续第六个交易日上涨，韩国和日本市场领涨。",
+          "中国股市表现偏弱，科技与半导体板块相对活跃。",
+          "美股表现分化，美元走强；相关利率路径属于市场定价而非已公布的美联储决定。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "美元、美国利率预期和全球风险偏好影响中国资产定价与跨境资金。",
+        "impact_assessment": "短期市场波动可能加大，不能将单日表现外推为趋势。",
+        "china_impact_analysis": "金融：美元走强可能阶段性增加人民币汇率压力，程度中、短期、可信度中。股市：外部利率预期可能压制成长股估值，程度中、短期、可信度中。外贸：海外需求变化仍需结合后续订单数据判断，程度低至中、周期中期、可信度低。",
+        "verification_status": "市场表现由Reuters报道；本简报不提供未经核实的实时收盘报价。",
+        "developing_details": "等待美国就业报告及下一轮美联储会议信息。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
+            "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+            "publish_time": "2026-12-03"
+          }
+        ],
+        "follow_up": "关注美元指数、美债收益率、人民币中间价及A股成交结构。",
+        "tags": [
+          "全球市场",
+          "美元",
+          "人民币",
+          "美联储"
+        ]
+      }
+    ],
+    "technology_and_ai": [
+      {
+        "id": "I2",
+        "title": "美国AI芯片出口管制听证聚焦英伟达对华供货与芯片转运",
+        "category": "国际科技与人工智能",
+        "location": "美国华盛顿",
+        "event_time": "2026-12-03",
+        "publish_time": "2026-12-03",
+        "summary": "英伟达首席执行官黄仁勋出席美国参议院银行委员会听证，议员关注先进AI芯片对华出口、供应链转运和企业合规责任。",
+        "key_facts": [
+          "参议院银行委员会公布听证主题为美国AI优势与出口管制监督。",
+          "路透报道，听证中围绕公司出口合规职责及中国相关安全问题出现争议。",
+          "黄仁勋在公开作证中谈及芯片可能经供应链被转运，相关个案指控仍需执法证据核实。"
+        ],
+        "importance_score": 9,
+        "importance_reason": "先进芯片获取直接影响中国AI训练、推理算力与半导体供应链。",
+        "impact_assessment": "美国对华技术限制存在进一步收紧风险；影响周期中长期。",
+        "china_impact_analysis": "科技：国产加速器、软件栈和先进封装替代需求上升，程度高、周期中长期、可信度高。产业：云厂商可能调整采购及资本开支，程度中高、周期中期、可信度中。外贸：相关许可与合规成本可能提高，程度中、周期中期、可信度中。",
+        "verification_status": "听证举行及议题已由美国参议院官方日程确认；具体指控与转运个案尚需独立调查。",
+        "developing_details": "关注美国商务部许可政策、国会后续立法以及英伟达正式声明。",
+        "sources": [
+          {
+            "organization": "美国参议院银行委员会",
+            "title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+            "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+            "publish_time": "2026-12-03"
+          },
+          {
+            "organization": "Reuters（经Investing.com转载）",
+            "title": "Key takeaways from Nvidia’s testimony in Congress",
+            "url": "https://www.investing.com/news/stock-market-news/key-takeaways-from-nvidias-testimony-in-congress-5064005",
+            "publish_time": "2026-12-03"
+          }
+        ],
+        "follow_up": "跟踪听证记录、出口管制规则修订及中国厂商产品迭代。",
+        "tags": [
+          "英伟达",
+          "AI芯片",
+          "出口管制"
+        ]
+      }
+    ],
+    "major_social_events": [
+      {
+        "id": "I4",
+        "title": "联合国警告非洲之角饥荒风险上升，呼吁弥补人道援助资金缺口",
+        "category": "国际重大社会事件",
+        "location": "苏丹、南苏丹、索马里",
+        "event_time": "2026-12-02至2026-12-03",
+        "publish_time": "2026-12-03",
+        "summary": "联合国秘书长呼吁为苏丹、南苏丹和索马里筹集约28亿美元援助资金，冲突、降雨不足、歉收和食品价格上涨加剧粮食危机。",
+        "key_facts": [
+          "联合国方面提出约28亿美元资金需求。",
+          "苏丹多个地区被评估为未来数月仍有饥荒风险。",
+          "具体地区风险属于联合国机构评估，并非已确认所有相关地区均发生饥荒。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "危机规模大，涉及粮食安全、冲突外溢和国际援助体系。",
+        "impact_assessment": "人道风险高，短期需关注援助资金落实和安全通道。",
+        "china_impact_analysis": "能源与大宗商品：地区冲突若扩大可能增加部分航运风险，程度低至中、周期短期、可信度低。外交：联合国人道协调与发展援助合作重要性上升，程度中、周期中期、可信度中。",
+        "verification_status": "联合国警告及援助呼吁由AP报道；各地饥荒状态以联合国粮食安全评估更新为准。",
+        "developing_details": "关注粮食援助资金到位、冲突地区通行条件及最新粮食安全分类。",
+        "sources": [
+          {
+            "organization": "Associated Press",
+            "title": "United Nations chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
+            "url": "https://apnews.com/article/b4951d7afe8d666942bc696c9612f9d3",
+            "publish_time": "2026-12-03"
+          }
+        ],
+        "follow_up": "跟踪联合国人道事务协调厅、粮农组织和世界粮食计划署通报。",
+        "tags": [
+          "联合国",
+          "粮食安全",
+          "非洲之角"
+        ]
+      }
+    ]
+  },
+  "china_news": {
+    "policy_and_government": [
+      {
+        "id": "C1",
+        "title": "李强与主要国际经济组织负责人举行“1+10”对话会",
+        "category": "中国政策与政务",
+        "location": "中国",
+        "event_time": "2026-12-03",
+        "publish_time": "2026-12-03",
+        "summary": "国务院总理李强与主要国际经济组织负责人举行对话并分别会见相关机构负责人，强调开放合作和国际经济政策沟通。",
+        "key_facts": [
+          "国务院要闻列出李强与主要国际经济组织负责人举行对话会。",
+          "相关会见对象包括世界银行、国际货币基金组织和世界贸易组织负责人。",
+          "会议释放多边合作与政策沟通信号，具体政策效果仍取决于后续落实。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "关系到中国参与全球经济治理、贸易合作及国际投资预期。",
+        "impact_assessment": "对外政策信号积极，实际效果取决于贸易环境和项目落地。",
+        "china_impact_analysis": "贸易：支持多边贸易体系有利于稳定外部规则预期，程度中、周期中长期、可信度中。金融：国际机构沟通有助于政策透明度，程度低至中、周期中期、可信度中。",
+        "verification_status": "中国政府相关政务信息已确认。",
+        "developing_details": "关注会议成果文件、后续合作项目和多边贸易议题进展。",
+        "sources": [
+          {
+            "organization": "中国政府网（国务院要闻转载）",
+            "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
+            "url": "https://www.jcgov.gov.cn/dtxx/gwyyw/",
+            "publish_time": "2026-12-03"
+          }
+        ],
+        "follow_up": "核对中国政府网及国际组织官网后续发布。",
+        "tags": [
+          "李强",
+          "国际经济组织",
+          "多边合作"
+        ]
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "C2",
+        "title": "人民银行表示将评估人工智能对经济、货币政策和金融稳定的影响",
+        "category": "中国经济与金融",
+        "location": "中国",
+        "event_time": "2026-12-03",
+        "publish_time": "2026-12-03",
+        "summary": "人民银行行长潘功胜表示将持续评估人工智能对经济增长、货币政策和金融稳定的影响，并保持支持性货币政策立场。",
+        "key_facts": [
+          "央行将研究AI对生产率、通胀及金融稳定的多维影响。",
+          "央行将加强对科技创新和AI企业的金融支持。",
+          "有关表述为政策方向，不代表已宣布新的具体利率或信贷额度。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "人工智能投资与金融支持进入宏观审慎和货币政策评估视野。",
+        "impact_assessment": "对科技融资和金融风险监管具有中长期意义。",
+        "china_impact_analysis": "科技：融资支持有利于AI企业研发和产业化，程度中高、周期中长期、可信度中。金融：关注AI投资杠杆、影子融资与风险传导，程度中、周期中期、可信度中。就业：AI提高效率同时改变岗位结构，程度中、长期、可信度中。",
+        "verification_status": "Reuters报道潘功胜12月3日讲话；转载媒体可交叉阅读，官方逐字稿链接尚未确认。",
+        "developing_details": "后续观察央行公开讲话、金融监管政策及AI企业融资数据。",
+        "sources": [
+          {
+            "organization": "Reuters",
+            "title": "China's central bank to assess AI impact, keep policy supportive, governor says",
+            "url": "https://www.reuters.com/world/china/chinas-central-bank-assess-ai-impact-keep-policy-supportive-governor-says-2026-12-03/",
+            "publish_time": "2026-12-03"
+          },
+          {
+            "organization": "Investing.com（转载Reuters）",
+            "title": "China’s central bank to assess AI impact, keep policy supportive, governor says",
+            "url": "https://www.investing.com/news/economy-news/chinas-central-bank-to-assess-ai-impact-keep-policy-supportive-governor-says-5063096",
+            "publish_time": "2026-12-02"
+          }
+        ],
+        "follow_up": "关注货币政策执行报告及金融支持科技创新的具体工具。",
+        "tags": [
+          "人民银行",
+          "人工智能",
+          "货币政策"
+        ]
+      }
+    ],
+    "technology_and_ai": [
+      {
+        "id": "C3",
+        "title": "中国启动人工智能赋能中小企业行动，并推进人工智能+城市治理",
+        "category": "中国科技与人工智能",
+        "location": "中国",
+        "event_time": "2026-12-03",
+        "publish_time": "2026-12-03",
+        "summary": "国务院要闻披露人工智能赋能中小企业全国行启动，拟服务超过两万家企业；同时提出实施“人工智能+城市治理”行动。",
+        "key_facts": [
+          "相关政务信息提出全国行动拟服务超2万家中小企业。",
+          "提出以人工智能推动城市治理应用。",
+          "项目实施范围、预算和量化成效仍需主管部门细则确认。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "AI应用由模型和算力竞争向中小企业、公共服务场景扩散。",
+        "impact_assessment": "有利于应用落地，但需关注数据安全、采购规范和投入产出。",
+        "china_impact_analysis": "科技：增加国产模型、行业软件和算力需求，程度中高、周期中期、可信度中。就业：企业流程自动化可能重塑技能需求，程度中、周期中长期、可信度中。民生：城市治理效率可能改善，程度中、周期中期、可信度中。",
+        "verification_status": "政务信息已公布；具体项目方案和覆盖企业名单尚待后续细则。",
+        "developing_details": "关注工信、发改及地方政府发布的申报办法、试点名单和绩效指标。",
+        "sources": [
+          {
+            "organization": "国务院要闻（地方政府网站转载）",
+            "title": "拟服务超2万家，人工智能赋能中小企业全国行启动；我国将实施“人工智能+城市治理”行动",
+            "url": "https://www.jcgov.gov.cn/dtxx/gwyyw/",
+            "publish_time": "2026-12-03"
+          }
+        ],
+        "follow_up": "追踪地方试点、企业申报和政府采购规则。",
+        "tags": [
+          "人工智能+",
+          "中小企业",
+          "城市治理"
+        ]
+      }
+    ],
+    "society_and_livelihood": [
+      {
+        "id": "C4",
+        "title": "国家统计局公布12月4日统计信息发布安排",
+        "category": "中国经济与民生",
+        "location": "中国",
+        "event_time": "2026-12-04（预定发布）",
+        "publish_time": "2026-12-03前已列入官方发布预告",
+        "summary": "国家统计局发布预告显示，12月4日9时30分将有统计资料发布；现有页面列示妇女发展纲要和儿童发展纲要中期统计监测报告。",
+        "key_facts": [
+          "国家统计局官网发布预告列出12月4日星期五9时30分。",
+          "发布内容涉及妇女发展和儿童发展纲要中期统计监测报告。",
+          "这属于正式发布日程，不是已经公布的统计结论。"
+        ],
+        "importance_score": 6,
+        "importance_reason": "涉及妇女儿童发展、公共服务和民生指标，可提供政策评估依据。",
+        "impact_assessment": "民生政策观察价值较高，宏观市场影响有限。",
+        "china_impact_analysis": "公共服务：报告可帮助观察教育、健康和社会保障进展，程度中、周期长期、可信度高。",
+        "verification_status": "发布时间由国家统计局官网预告确认；具体报告内容以正式发布为准。",
+        "developing_details": "等待12月4日9时30分正式报告及指标数据。",
+        "sources": [
+          {
+            "organization": "国家统计局",
+            "title": "数据发布预告",
+            "url": "https://www.stats.gov.cn/sj/",
+            "publish_time": "页面截至2026-12-04可见预告"
+          }
+        ],
+        "follow_up": "发布后核对报告原文及关键指标。",
+        "tags": [
+          "国家统计局",
+          "妇女发展",
+          "儿童发展",
+          "民生数据"
+        ]
+      }
+    ]
+  },
+  "china_impact_dashboard": {
+    "trade": "中｜中期｜可信度中：多边贸易沟通有助于稳定规则预期，但外部需求仍需观察。",
+    "finance": "中｜短期至中期｜可信度中：美国就业数据和美元走势可能影响人民币及港股风险偏好。",
+    "technology": "高｜中长期｜可信度高：美国芯片监管压力强化国产AI芯片、软件栈和算力生态建设需求。",
+    "energy": "中｜短期｜可信度中低：霍尔木兹海峡风险如持续，可能推高油气运输与保险成本。",
+    "employment": "中｜中长期｜可信度中：AI应用扩张创造技术服务需求，同时改变传统岗位技能结构。",
+    "public_livelihood": "中｜长期｜可信度高：妇女儿童发展监测数据有助评估教育、健康和公共服务进展。",
+    "overall_outlook": "外部利率与科技管制构成主要不确定性；国内AI应用政策和国际沟通提供结构性支撑。",
+    "confidence": "中。主要政策和日程有官方来源；地缘局势及市场传导存在不确定性。"
+  },
+  "next_24_hours_watchlist": {
+    "events": [
+      {
+        "event": "国家统计局发布妇女发展、儿童发展纲要中期统计监测报告",
+        "beijing_time": "2026-12-04 09:30",
+        "status": "官方预告已列日程",
+        "reason": "观察教育、健康、社会保障等民生指标。",
+        "potential_impact": "为相关公共政策评估提供数据。",
+        "china_link": "直接涉及中国妇女儿童发展及公共服务。",
+        "priority": "中",
+        "source": "https://www.stats.gov.cn/sj/"
+      },
+      {
+        "event": "美国11月就业报告（Employment Situation）",
+        "beijing_time": "2026-12-04 21:30",
+        "status": "官方统计日历安排（美国东部时间08:30）",
+        "reason": "就业、工资与失业率影响美联储利率预期。",
+        "potential_impact": "可能引发美元、美债收益率及全球股市波动。",
+        "china_link": "影响人民币汇率、港股风险偏好及出口需求预期。",
+        "priority": "高",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      },
+      {
+        "event": "美国密歇根大学消费者调查初值",
+        "beijing_time": "2026-12-04 23:00",
+        "status": "日历列示，最终以发布机构为准",
+        "reason": "观察居民信心和通胀预期。",
+        "potential_impact": "影响消费前景及利率定价。",
+        "china_link": "通过美国消费需求影响中国出口行业预期。",
+        "priority": "中",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      },
+      {
+        "event": "霍尔木兹海峡航运与中东安全局势后续",
+        "beijing_time": "时间待确认",
+        "status": "持续风险观察，非已确认会议",
+        "reason": "关注商船安全、保险费率和能源运输。",
+        "potential_impact": "油气价格及航运成本可能波动。",
+        "china_link": "中国原油和液化天然气进口运输成本可能受影响。",
+        "priority": "高",
+        "source": "https://www.reuters.com/world/middle-east/"
+      },
+      {
+        "event": "美国参议院AI出口管制听证后续政策动向",
+        "beijing_time": "时间待确认",
+        "status": "听证已于12月3日举行，后续安排未确认",
+        "reason": "关注先进芯片许可、转运监管和立法提案。",
+        "potential_impact": "可能改变全球AI算力供应链。",
+        "china_link": "影响中国云厂商采购和国产芯片替代节奏。",
+        "priority": "高",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+    ],
+    "economic_calendar": [
+      {
+        "event": "美国11月就业报告（Employment Situation）",
+        "beijing_time": "2026-12-04 21:30",
+        "status": "官方统计日历安排（美国东部时间08:30）",
+        "reason": "就业、工资与失业率影响美联储利率预期。",
+        "potential_impact": "可能引发美元、美债收益率及全球股市波动。",
+        "china_link": "影响人民币汇率、港股风险偏好及出口需求预期。",
+        "priority": "高",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      },
+      {
+        "event": "美国密歇根大学消费者调查初值",
+        "beijing_time": "2026-12-04 23:00",
+        "status": "日历列示，最终以发布机构为准",
+        "reason": "观察居民信心和通胀预期。",
+        "potential_impact": "影响消费前景及利率定价。",
+        "china_link": "通过美国消费需求影响中国出口行业预期。",
+        "priority": "中",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      }
+    ],
+    "policy_announcements": [
+      {
+        "event": "国家统计局发布妇女发展、儿童发展纲要中期统计监测报告",
+        "beijing_time": "2026-12-04 09:30",
+        "status": "官方预告已列日程",
+        "reason": "观察教育、健康、社会保障等民生指标。",
+        "potential_impact": "为相关公共政策评估提供数据。",
+        "china_link": "直接涉及中国妇女儿童发展及公共服务。",
+        "priority": "中",
+        "source": "https://www.stats.gov.cn/sj/"
+      }
+    ],
+    "diplomatic_events": [
+      {
+        "event": "霍尔木兹海峡航运与中东安全局势后续",
+        "beijing_time": "时间待确认",
+        "status": "持续风险观察，非已确认会议",
+        "reason": "关注商船安全、保险费率和能源运输。",
+        "potential_impact": "油气价格及航运成本可能波动。",
+        "china_link": "中国原油和液化天然气进口运输成本可能受影响。",
+        "priority": "高",
+        "source": "https://www.reuters.com/world/middle-east/"
+      }
+    ],
+    "technology_events": [
+      {
+        "event": "美国参议院AI出口管制听证后续政策动向",
+        "beijing_time": "时间待确认",
+        "status": "听证已于12月3日举行，后续安排未确认",
+        "reason": "关注先进芯片许可、转运监管和立法提案。",
+        "potential_impact": "可能改变全球AI算力供应链。",
+        "china_link": "影响中国云厂商采购和国产芯片替代节奏。",
+        "priority": "高",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+    ],
+    "potential_risks": [
+      {
+        "event": "美国11月就业报告（Employment Situation）",
+        "beijing_time": "2026-12-04 21:30",
+        "status": "官方统计日历安排（美国东部时间08:30）",
+        "reason": "就业、工资与失业率影响美联储利率预期。",
+        "potential_impact": "可能引发美元、美债收益率及全球股市波动。",
+        "china_link": "影响人民币汇率、港股风险偏好及出口需求预期。",
+        "priority": "高",
+        "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+      },
+      {
+        "event": "霍尔木兹海峡航运与中东安全局势后续",
+        "beijing_time": "时间待确认",
+        "status": "持续风险观察，非已确认会议",
+        "reason": "关注商船安全、保险费率和能源运输。",
+        "potential_impact": "油气价格及航运成本可能波动。",
+        "china_link": "中国原油和液化天然气进口运输成本可能受影响。",
+        "priority": "高",
+        "source": "https://www.reuters.com/world/middle-east/"
+      },
+      {
+        "event": "美国参议院AI出口管制听证后续政策动向",
+        "beijing_time": "时间待确认",
+        "status": "听证已于12月3日举行，后续安排未确认",
+        "reason": "关注先进芯片许可、转运监管和立法提案。",
+        "potential_impact": "可能改变全球AI算力供应链。",
+        "china_link": "影响中国云厂商采购和国产芯片替代节奏。",
+        "priority": "高",
+        "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+      }
+    ]
+  },
+  "quality_control": {
+    "duplicate_check": true,
+    "major_news_cross_verified": false,
+    "unverified_claims_marked": true,
+    "source_urls_checked": true,
+    "notes": "重大事项尽量采用官方资料和独立媒体；美俄沟通主要依据CFR摘要，尚未找到对应双方正式公告；AI听证有官方日程与Reuters报道；市场行情未宣称为实时。"
+  }
+}
