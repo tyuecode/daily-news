@@ -1,0 +1,289 @@
+{
+  "briefing_config": {
+    "title": "每日国际与中国热点新闻早报",
+    "news_date": "2026-12-05",
+    "generated_at": "2026-12-05T08:08:27+08:00",
+    "timezone": "Asia/Shanghai",
+    "coverage_period": "2026-12-04 08:08—2026-12-05 08:08（北京时间）；背景政策另行标注"
+  },
+  "daily_overview": {
+    "headline": "美国就业数据转弱、AI资产承压；中国拟加强人形机器人情感交互治理",
+    "international_overview": "美国11月非农就业人数小幅减少，失业率回落；周五美股科技股明显下跌。联合国警告非洲之角多地面临严重粮食危机。",
+    "china_overview": "中国近期政策焦点包括基础教育高质量发展、人工智能企业融资支持，以及拟对人形机器人情感交互和数据保护提出规范。",
+    "key_takeaways": [
+      "美国就业数据呈现总量疲弱与失业率回落并存，不能据单月数据断言衰退。",
+      "AI相关股票下跌反映市场重新审视算力投资回报，并非人工智能需求已被证伪。",
+      "中国机器人治理进入情感安全、用户同意和数据保护等具体规则讨论阶段。",
+      "中国政策信息中部分发布于12月2日至4日，作为近期进展或政策背景，不冒充12月5日新发布。"
+    ]
+  },
+  "top_5_headlines": [
+    {
+      "id": "I01",
+      "title": "美国11月非农就业人数减少六千，失业率降至百分之四",
+      "importance_score": 9
+    },
+    {
+      "id": "I02",
+      "title": "AI科技股领跌，美股主要指数周五显著回落",
+      "importance_score": 8
+    },
+    {
+      "id": "C01",
+      "title": "中国拟规范人形机器人情感陪伴功能与数据保护",
+      "importance_score": 8
+    },
+    {
+      "id": "I03",
+      "title": "联合国警告非洲之角粮食危机加剧并呼吁追加援助",
+      "importance_score": 8
+    },
+    {
+      "id": "C02",
+      "title": "中国近期推出基础教育高质量发展意见并强化科技融资支持",
+      "importance_score": 7
+    }
+  ],
+  "international_news": {
+    "politics_and_diplomacy": [],
+    "economy_and_markets": [
+      {
+        "id": "I01",
+        "title": "美国11月非农就业人数减少六千，失业率降至百分之四",
+        "category": "经济与就业",
+        "location": "美国",
+        "event_time": "2026-11月统计期；数据于2026-12-04 08:30（美国东部时间）公布",
+        "publish_time": "BLS于2026-12-04公布；Reuters报道于2026-12-04 09:11 ET",
+        "summary": "美国非农就业人数11月基本持平，减少6,000人；失业率为4.0%。9月和10月就业增幅合计下修78,000人。该结果弱于市场此前预期，但失业率并未同步上升。",
+        "key_facts": [
+          "非农就业变化为-6,000，市场调查预期约增加90,000。",
+          "失业率为4.0%，前值4.1%。",
+          "9月和10月就业增幅合计下修78,000。"
+        ],
+        "importance_score": 9,
+        "importance_reason": "美国就业是美联储判断经济与利率路径的核心指标，数据会影响美元利率预期及全球资产定价。",
+        "impact_assessment": "事实：就业人数减少、失业率回落且前值下修。判断：劳动力市场降温信号增强，但单月数据不足以确认经济衰退。",
+        "china_impact_analysis": "金融：中，短期，可信度中；美国利率预期变化可能影响美元及人民币资产定价。外贸：中，中期，可信度中；若美国需求持续放缓，可能压制中国对美出口订单。能源：低，短期，可信度低；增长预期变化可能影响油价。",
+        "verification_status": "已确认；BLS原始公告与Reuters独立报道相互印证。",
+        "developing_details": "后续关注12月美联储会议对就业数据的解读，以及后续月份修正。",
+        "sources": [
+          {
+            "organization": "美国劳工统计局（BLS）",
+            "title": "The Employment Situation — November 2026",
+            "url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+            "publish_time": "2026-12-04 08:30 ET"
+          },
+          {
+            "organization": "Reuters（路透社）",
+            "title": "Soft November jobs report complicates Fed math",
+            "url": "https://www.fidelity.com/news/article/us-economy/202612040911RTRSNEWSCOMBINED_KBN3X91NH-OUSBS_1",
+            "publish_time": "2026-12-04 09:11 ET"
+          }
+        ],
+        "follow_up": "关注美联储12月会议声明、点阵图及后续就业修正。",
+        "tags": [
+          "美国经济",
+          "非农就业",
+          "美联储",
+          "美元"
+        ]
+      },
+      {
+        "id": "I02",
+        "title": "AI科技股领跌，美股主要指数周五显著回落",
+        "category": "全球金融市场",
+        "location": "美国",
+        "event_time": "2026-12-04（美股交易日）",
+        "publish_time": "AP于2026-12-04收盘后报道",
+        "summary": "标普500指数下跌1.5%，纳斯达克综合指数下跌2.4%，道琼斯指数下跌0.8%。人工智能相关股票承压，市场重新评估芯片与数据中心投资的盈利兑现周期。",
+        "key_facts": [
+          "标普500收于7,297.07点，下跌1.5%。",
+          "纳斯达克下跌2.4%，道指下跌0.8%。",
+          "美债收益率在疲弱就业数据后回落。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "美股科技权重高，AI资本开支预期变化会影响全球科技估值、风险偏好和跨境资本流动。",
+        "impact_assessment": "事实：主要指数下跌，AI相关股票拖累市场。判断：投资者关注资本开支回报率，但不能将单日下跌等同于AI产业趋势逆转。",
+        "china_impact_analysis": "科技：中，短期，可信度中；全球AI估值调整可能传导至港股及A股科技板块。产业：中，中期，可信度中；算力采购和数据中心投资节奏若放缓，可能影响服务器、光模块及电力设备链订单。金融：中，短期，可信度中；风险偏好下降可能加大成长股波动。",
+        "verification_status": "已确认；AP收盘市场数据，Reuters就业报道提供宏观背景。",
+        "developing_details": "需观察下周科技企业指引、AI基础设施订单和资本开支预期。",
+        "sources": [
+          {
+            "organization": "美联社（AP）",
+            "title": "How major US stock indexes fared Friday 12/4/2026",
+            "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+            "publish_time": "2026-12-04（收盘后）"
+          }
+        ],
+        "follow_up": "关注大型云厂商资本开支、芯片企业订单与估值变化。",
+        "tags": [
+          "美股",
+          "人工智能",
+          "半导体",
+          "市场风险偏好"
+        ]
+      },
+      {
+        "id": "I03",
+        "title": "联合国警告非洲之角粮食危机加剧并呼吁追加援助",
+        "category": "国际人道主义",
+        "location": "苏丹、南苏丹、索马里",
+        "event_time": "危机持续发展；联合国于2026-12-04发出最新警告",
+        "publish_time": "AP于2026-12-04报道",
+        "summary": "联合国秘书长呼吁为苏丹、南苏丹和索马里提供约28亿美元援助。冲突、降雨不足、收成不佳和食品价格上涨共同推高粮食不安全风险。",
+        "key_facts": [
+          "联合国称苏丹超过1,900万人面临严重粮食不安全。",
+          "南苏丹超过半数人口处于危机级或更严重饥饿状态。",
+          "联合国呼吁及时、灵活的捐助资金。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "涉及大规模人道主义需求，并可能加剧地区不稳定、迁徙与国际援助压力。",
+        "impact_assessment": "已确认的是联合国发出的风险警告及援助呼吁；具体地区风险仍在发展，粮食危机程度需持续监测。",
+        "china_impact_analysis": "能源与大宗商品：低，中期，可信度低；若地区不稳外溢至航运通道，可能增加运费与能源风险溢价。民生：低，中期，可信度中；国际粮价与援助需求变化可能间接影响部分农产品市场。外交：中，长期，可信度中；中国参与联合国人道主义协调的政策关注度可能上升。",
+        "verification_status": "已确认联合国公开表态；当前报道来源为AP，细分地区数据以联合国后续更新为准。",
+        "developing_details": "关注援助资金到位、停火谈判和粮食安全评估更新。",
+        "sources": [
+          {
+            "organization": "美联社（AP）",
+            "title": "United Nations chief warns of famine risk in Horn of Africa, seeks $2.8 billion in aid",
+            "url": "https://apnews.com/article/b4951d7afe8d666942bc696c9612f9d3",
+            "publish_time": "2026-12-04"
+          }
+        ],
+        "follow_up": "跟踪联合国人道主义事务协调厅和粮农组织后续通报。",
+        "tags": [
+          "联合国",
+          "非洲之角",
+          "粮食安全",
+          "人道主义"
+        ]
+      }
+    ],
+    "technology_and_ai": [],
+    "major_social_events": []
+  },
+  "china_news": {
+    "policy_and_government": [
+      {
+        "id": "C02",
+        "title": "中国近期推出基础教育高质量发展意见并强化科技融资支持",
+        "category": "教育与金融政策",
+        "location": "中国",
+        "event_time": "政策文件于2026-12-02前后发布；人民银行相关表态于2026-12-04前后披露",
+        "publish_time": "中国政府网政策页面更新于2026-12-03；新华财经于2026-12-04报道",
+        "summary": "中央办公厅、国务院办公厅印发深入推进基础教育高质量发展意见；人民银行行长潘功胜近期表示将进一步完善人工智能企业融资支持体系。两项内容分别涉及公共教育服务与科技创新融资。",
+        "key_facts": [
+          "基础教育高质量发展意见列入中国政府网最新政策。",
+          "人民银行方面提出提升人工智能企业融资支持的强度和多元化水平。",
+          "国家发展改革委近期向民营企业推介46个投资项目，预计总投资901亿元。"
+        ],
+        "importance_score": 7,
+        "importance_reason": "教育政策影响公共服务供给，科技融资政策关系AI企业融资渠道和创新投资。",
+        "impact_assessment": "文件及政策表态已公开；具体执行细则、资金规模和地方落地进度仍需观察。",
+        "china_impact_analysis": "就业：中，长期，可信度中；教育资源优化和AI产业融资可能改变部分行业人才需求。科技：中，中期，可信度中；融资渠道多元化有助于企业研发，但效果取决于风险定价与商业化能力。民生：中，长期，可信度中；教育资源均衡化的实际效果取决于地方财政和师资配置。",
+        "verification_status": "官方政策目录与新华财经报道可核实；具体配套执行进度尚待后续文件。",
+        "developing_details": "关注教育部门实施细则、地方配套政策，以及AI企业融资产品落地。",
+        "sources": [
+          {
+            "organization": "中国政府网",
+            "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+            "url": "https://www.gov.cn/zhengce/index.htm",
+            "publish_time": "2026-12-02"
+          },
+          {
+            "organization": "中国金融信息网／新华财经",
+            "title": "新华财经早报：12月4日",
+            "url": "https://www.cnfin.com/hb-lb/detail/20261204/4504366_1.html",
+            "publish_time": "2026-12-04"
+          }
+        ],
+        "follow_up": "核对政策全文及教育、金融监管部门后续配套文件。",
+        "tags": [
+          "教育政策",
+          "人工智能融资",
+          "民营投资",
+          "中国政策"
+        ]
+      }
+    ],
+    "economy_and_markets": [],
+    "technology_and_ai": [
+      {
+        "id": "C01",
+        "title": "中国拟规范人形机器人情感陪伴功能与数据保护",
+        "category": "人工智能与机器人监管",
+        "location": "中国",
+        "event_time": "征求意见稿于2026-12-04前后披露",
+        "publish_time": "金融时报于2026-12-04报道",
+        "summary": "中国工信部门拟就人形机器人情感交互提出规则，包括防止过度情感依赖、亲密身体互动须主动同意、提供关闭情感功能选项，并强化数据保护。报道指出相关文本处于公开征求意见阶段。",
+        "key_facts": [
+          "拟要求用户可主动关闭情感功能。",
+          "亲密身体互动拟设置明确同意要求。",
+          "拟加强数据保护并提醒用户机器人并非真人。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "人形机器人进入陪伴和服务场景后，涉及未成年人保护、隐私、情感依赖和人机交互边界。",
+        "impact_assessment": "目前属于拟议规则，不能视为已经生效的强制法规；具体适用范围和最终条文待确认。",
+        "china_impact_analysis": "科技：中，长期，可信度中；合规要求可能增加产品设计和测试成本，同时提升可信赖产品竞争力。民生：中，中期，可信度中；陪伴、养老和家庭服务产品需明确用户同意、隐私与安全边界。产业：中，中期，可信度中；企业需完善数据治理、交互安全和售后机制。",
+        "verification_status": "正在发展；主要依据FT报道，正式征求意见文本和主管部门公告仍需进一步核验。",
+        "developing_details": "报道所述征求意见期约一周；最终文本、适用对象及生效日期尚未确认。",
+        "sources": [
+          {
+            "organization": "金融时报（Financial Times）",
+            "title": "China plans rules to stop people falling for robots",
+            "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
+            "publish_time": "2026-12-04"
+          }
+        ],
+        "follow_up": "等待工信部门正式发布征求意见稿并核对条文。",
+        "tags": [
+          "人形机器人",
+          "AI伦理",
+          "数据保护",
+          "情感交互"
+        ]
+      }
+    ],
+    "society_and_livelihood": []
+  },
+  "china_impact_dashboard": {
+    "trade": "中；短期至中期；可信度中。美国就业走弱若持续，可能压低外需；单月数据不足以调整出口判断。",
+    "finance": "中；短期；可信度中。美债收益率与美元利率预期变化可能影响人民币及成长股风险偏好，需结合后续美联储表态。",
+    "technology": "中；中长期；可信度中。全球AI估值波动与中国机器人规则讨论并行，企业需同时关注资本回报和产品合规。",
+    "energy": "低；短期；可信度低。美国增长预期可能影响油价，但当前资料不足以判断持续趋势。",
+    "employment": "中；中长期；可信度中。教育政策、AI融资与机器人产业扩张将改变技能需求，短期岗位净效应尚不确定。",
+    "public_livelihood": "中；中长期；可信度中。基础教育均衡和机器人陪伴安全规则与家庭服务相关，实际效果取决于执行细则。",
+    "overall_outlook": "外部环境呈现美国就业降温、AI资产波动与地区人道主义风险并存；中国侧重点是稳外需、科技融资效率及新技术治理。上述为方向性判断，不构成确定预测。",
+    "confidence": "整体中等。美国就业数据有官方原始统计与独立报道；中国机器人规则目前主要依赖媒体报道，须等待正式文本。"
+  },
+  "next_24_hours_watchlist": {
+    "events": [
+      {
+        "name": "欧洲央行官员菲利普·莱恩参加金融波动与全球风险讨论",
+        "beijing_time": "2026-12-05；具体北京时间待确认",
+        "status": "公开日程有列示，时区需复核",
+        "reason": "观察欧洲央行对金融稳定和全球风险的判断",
+        "potential_impact": "可能影响市场对欧元区金融条件的预期",
+        "china_link": "通过欧元区需求、汇率和全球风险偏好间接影响中国",
+        "priority": "中",
+        "source": "https://www.financecalendar.com/events/month/"
+      }
+    ],
+    "economic_calendar": [],
+    "policy_announcements": [],
+    "diplomatic_events": [],
+    "technology_events": [],
+    "potential_risks": [
+      "美国就业数据引发的利率预期变化，后续市场反应仍可能延续。",
+      "AI板块估值调整若扩大，可能传导至全球科技供应链融资与资本开支。",
+      "非洲之角粮食危机和相关冲突风险需跟踪联合国后续通报。",
+      "周末突发地缘政治或灾害事件无法由固定日历预先确认。"
+    ]
+  },
+  "quality_control": {
+    "duplicate_check": true,
+    "major_news_cross_verified": true,
+    "unverified_claims_marked": true,
+    "source_urls_checked": true
+  }
+}

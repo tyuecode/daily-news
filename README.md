@@ -4,7 +4,7 @@
 
 - 🌐 **在线阅读：[daily-news.cc.cd](https://daily-news.cc.cd/)**
 - 📚 **全部归档：[daily-news.cc.cd/archive.html](https://daily-news.cc.cd/archive.html)**
-- 🎧 每期配中文语音播报（edge-tts 合成）
+- 🎧 每期配中文语音播报稿
 
 日期统一采用北京时间（Asia/Shanghai）。
 
@@ -12,10 +12,10 @@
 
 ## 最新一期
 
-- [2026-12-04 最新简报](latest.md)
-- [2026-12-04 完整情报 JSON](news/2026/12/2026-12-03.json)
-- [2026-12-04 新闻文字简报](news/2026/12/2026-12-03.md)
-- [2026-12-04 中文语音播报稿](audio-script/2026/12/2026-12-03.txt)
+- [2026-12-05 最新简报](latest.md)
+- [2026-12-05 完整情报 JSON](news/2026/12/2026-12-05.json)
+- [2026-12-05 新闻文字简报](news/2026/12/2026-12-05.md)
+- [2026-12-05 中文语音播报稿](audio-script/2026/12/2026-12-05.txt)
 
 ## 历史归档
 
@@ -24,6 +24,7 @@
 #### 12月
 | 日期 | JSON情报 | 新闻简报 | 语音稿 |
 |---|---|---|---|
+| 2026-12-05 | [JSON](news/2026/12/2026-12-05.json) | [Markdown](news/2026/12/2026-12-05.md) | [TXT](audio-script/2026/12/2026-12-05.txt) |
 | 2026-12-04 | [JSON](news/2026/12/2026-12-04.json) | [Markdown](news/2026/12/2026-12-04.md) | [TXT](audio-script/2026/12/2026-12-04.txt) |
 | 2026-12-03 | [JSON](news/2026/12/2026-12-03.json) | [Markdown](news/2026/12/2026-12-03.md) | [TXT](audio-script/2026/12/2026-12-03.txt) |
 | 2026-12-02 | [JSON](news/2026/12/2026-12-02.json) | [Markdown](news/2026/12/2026-12-02.md) | [TXT](audio-script/2026/12/2026-12-02.txt) |
@@ -37,20 +38,6 @@
 | 2026-11-26 | [JSON](news/2026/11/2026-11-26.json) | [Markdown](news/2026/11/2026-11-26.md) | [TXT](audio-script/2026/11/2026-11-26.txt) |
 
 ---
-
-## 目录结构
-
-```
-daily-news/
-├── news/YYYY/MM/YYYY-MM-DD.json
-├── news/YYYY/MM/YYYY-MM-DD.md
-├── audio-script/YYYY/MM/YYYY-MM-DD.txt
-├── site/
-├── scripts/
-├── .github/workflows/publish.yml
-├── latest.md
-└── README.md
-```
 
 ## 内容标准
 
