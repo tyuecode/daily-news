@@ -1,0 +1,577 @@
+{
+  "briefing_config": {
+    "title": "每日国际与中国热点新闻早报",
+    "news_date": "2026-12-06",
+    "generated_at": "2026-12-06T08:16:23+08:00",
+    "timezone": "Asia/Shanghai",
+    "coverage_period": "2026-12-05 08:16至2026-12-06 08:16（北京时间）；部分政策与经济数据注明实际发生及发布时间"
+  },
+  "daily_overview": {
+    "headline": "突发重大消息：福建隧道火灾伤亡数字更新；国际关注美国就业转弱与霍尔木兹海峡风险，中国深空探测和高端装备取得进展",
+    "international_overview": "美国11月就业人数小幅减少，市场将关注美联储政策判断；俄乌战事仍有新进展，霍尔木兹海峡附近美军军机事故原因未明，能源运输风险值得观察。",
+    "china_overview": "福建宁德隧道火灾是本期最重要突发公共安全事件；天问二号首次小行星采样成功、CR450完成设计定型，工信部公布16个国家先进制造业集群；税务部门澄清个人出售闲置物品涉税口径。",
+    "key_takeaways": [
+      "突发重大消息：福建宁德高速隧道货车起火事故，较早通报22人死亡，后续报道更新为26人；最终以官方调查和最终通报为准。",
+      "天问二号于12月5日成功采集小行星样品，是本期最重要科技进展之一。",
+      "美国就业数据偏弱，但不足以单独判断经济衰退；对美出口和美元利率预期仍需观察。",
+      "霍尔木兹海峡附近军机事故原因未明，尚无证据确认遭到攻击；中国能源进口成本是潜在传导渠道。",
+      "CR450设计定型、16个先进制造业集群公布，体现高端制造和产业集群政策推进。"
+    ]
+  },
+  "top_5_headlines": [
+    {
+      "id": "I01",
+      "title": "美国11月非农就业减少六千人，就业市场降温信号增强",
+      "category": "经济与就业",
+      "location": "美国",
+      "event_time": "统计期为2026年11月；数据于12月4日08:30（美国东部时间）公布",
+      "publish_time": "BLS：2026-12-04 08:30 ET；Reuters：2026-12-04",
+      "summary": "美国劳工统计局公布，11月非农就业人数减少6,000人，失业率为4.0%；9月和10月就业增幅合计下修78,000人。数据弱于此前市场预期，但失业率变化不大，不能仅凭单月数据判断经济衰退。",
+      "key_facts": [
+        "非农就业变化为减少6,000人。",
+        "失业率为4.0%，统计局称较上月变化不大。",
+        "前两个月就业增幅合计下修78,000人。"
+      ],
+      "importance_score": 9,
+      "importance_reason": "美国就业是美联储判断经济与利率路径的核心指标，影响美元利率预期及全球资产定价。",
+      "impact_assessment": "事实：就业人数减少且前值下修。分析：劳动力市场降温迹象增强，但需结合工资、劳动参与率和后续修正判断。",
+      "china_impact_analysis": "外贸：中｜中期｜可信度中，若美国需求持续走弱可能压制中国对美订单。金融：中｜短期｜可信度中，可能改变美元利率预期及人民币资产定价。",
+      "verification_status": "已确认；美国劳工统计局原始数据与路透社报道相互印证。",
+      "developing_details": "后续关注美联储12月会议对就业数据的判断及后续月份修正。",
+      "sources": [
+        {
+          "organization": "美国劳工统计局（BLS）",
+          "title": "The Employment Situation — November 2026",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "publish_time": "2026-12-04 08:30 ET"
+        },
+        {
+          "organization": "Reuters（路透社）",
+          "title": "Soft November jobs report complicates Fed math",
+          "url": "https://www.fidelity.com/news/article/us-economy/202612040911RTRSNEWSCOMBINED_KBN3X91NH-OUSBS_1",
+          "publish_time": "2026-12-04 09:11 ET"
+        }
+      ],
+      "follow_up": "观察12月美联储决议、经济预测及就业数据修正。",
+      "tags": [
+        "美国经济",
+        "非农就业",
+        "美联储",
+        "美元"
+      ]
+    },
+    {
+      "id": "I02",
+      "title": "俄罗斯与乌克兰互相报告新一轮袭击，基辅及第聂伯河流域安全风险持续",
+      "category": "国际安全",
+      "location": "乌克兰",
+      "event_time": "2026-12-05夜间至当天上午；相关报道于12月5日发布",
+      "publish_time": "Reuters：2026-12-05 17:08（报道页面时间）",
+      "summary": "乌克兰总统泽连斯基称，俄方袭击造成当地人员伤亡，导弹袭击涉及基辅及第聂伯河沿线城镇。此为冲突持续发展的最新进展，具体损害与责任细节应以双方后续通报及独立核查为准。",
+      "key_facts": [
+        "乌方公布了人员伤亡及受袭地点信息。",
+        "路透社报道援引乌克兰总统表态。",
+        "俄乌战事仍在持续，暂无可据此确认的停火突破。"
+      ],
+      "importance_score": 8,
+      "importance_reason": "战事影响欧洲安全、能源与粮食供应风险，也牵动大国外交和制裁政策。",
+      "impact_assessment": "已确认的是乌方公开表态及媒体报道；现场损害和部分细节仍在发展。",
+      "china_impact_analysis": "能源：中｜短期｜可信度中，地缘风险可能影响能源风险溢价。金融：低至中｜短期｜可信度中，避险情绪或影响全球风险偏好。外贸：低｜中期｜可信度中，欧洲需求与物流风险需持续观察。",
+      "verification_status": "对中国的直接贸易影响尚不确定；若冲突外溢或能源价格波动加剧，将通过成本、汇率和欧洲需求传导。",
+      "developing_details": "事件仍在发展；目前报道包含乌方表述，独立现场核实有限。",
+      "sources": "继续关注联合国动态、双方官方通报及外交斡旋。",
+      "follow_up": [
+        {
+          "organization": "Reuters（路透社）",
+          "title": "Four killed by Russian attacks on Ukraine, Zelenskiy says",
+          "url": "https://d3ahdtrm1vsak0.cloudfront.net/news/world",
+          "publish_time": "2026-12-05 17:08（页面列示）"
+        },
+        {
+          "organization": "美国外交关系协会（CFR）",
+          "title": "Daily News Brief — December 5, 2026",
+          "url": "https://link.cfr.org/public/41015593",
+          "publish_time": "2026-12-05"
+        }
+      ],
+      "tags": "核实后续伤亡、基础设施受损情况及外交沟通进展。"
+    },
+    {
+      "id": "I03",
+      "title": "霍尔木兹海峡附近发生美军军机坠落事件，飞行员获救，原因仍在调查",
+      "category": "地缘与能源安全",
+      "location": "阿曼附近、霍尔木兹海峡",
+      "event_time": "事故发生于2026-12-04；12月5日出现后续报道",
+      "publish_time": "AP：2026-12-05；Axios：2026-12-05",
+      "summary": "美军一架军用飞机在阿曼附近海域坠落，飞行员获救并接受医疗照护。事故原因仍在调查；目前公开信息不足以确认是否遭到伊朗方面攻击。事件发生在地区军事紧张和海上封锁背景下。",
+      "key_facts": [
+        "美方确认飞行员获救。",
+        "事故原因尚未查明。",
+        "伊朗方面是否参与仍未获独立确认。"
+      ],
+      "importance_score": 8,
+      "importance_reason": "霍尔木兹海峡是全球重要能源运输通道，军事摩擦可能放大油气供应与航运风险。",
+      "impact_assessment": "已确认事故与人员获救；事故原因及是否涉及敌对行动尚未确认。",
+      "china_impact_analysis": "能源：中至高｜短期｜可信度中，若紧张局势升级可能推高原油及航运风险溢价。金融：中｜短期｜可信度中，避险情绪或影响美元和大宗商品。",
+      "verification_status": "中国是重要能源进口国，若海峡航运受扰，进口成本、油价和海运保险费用可能上升；目前尚无证据表明本次事故已导致航运中断。",
+      "developing_details": "原因调查中；避免将未经证实的击落说法写成事实。",
+      "sources": "关注美伊官方说明、海峡通航情况及地区调停进展。",
+      "follow_up": [
+        {
+          "organization": "美联社（AP）",
+          "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+          "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
+          "publish_time": "2026-12-05"
+        },
+        {
+          "organization": "Axios",
+          "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+          "publish_time": "2026-12-05"
+        }
+      ],
+      "tags": "观察霍尔木兹海峡船舶通行、油价及各方调查结论。"
+    },
+    {
+      "id": "C01",
+      "title": "福建宁德高速隧道货车起火事故伤亡数字更新，国务院安委会挂牌督办",
+      "category": "公共安全",
+      "location": "中国福建省宁德市福鼎市",
+      "event_time": "事故发生于2026-12-05约00:00；伤亡数字在当日后续更新",
+      "publish_time": "新华社：2026-12-05 09:46（早期通报）；财新：2026-12-05 20:00；AP：2026-12-06",
+      "summary": "沈海高速吉坑隧道内货车起火并产生浓烟，后方车辆被困。新华社早期报道为22人死亡；财新援引地方通报称后续死亡人数升至26人，AP于12月6日亦报道26人死亡。国务院安委会已挂牌督办，调查仍在进行。",
+      "key_facts": [
+        "事故发生于12月5日凌晨。",
+        "新华社早期通报为22人死亡；后续财新及AP报道为26人死亡，反映统计更新时间不同。",
+        "国务院安委会挂牌督办，事故原因仍待调查结论。"
+      ],
+      "importance_score": 10,
+      "importance_reason": "重大公共安全事故，涉及隧道火灾、危化与普通货物运输管理、应急疏散及道路安全。",
+      "impact_assessment": "已确认事故发生；死亡人数以较晚的26人为当前报道数字，早期22人为初步统计。最终调查结论尚未公布。",
+      "china_impact_analysis": "民生：高｜短期｜可信度高，影响遇险人员家庭及公众对隧道消防、车辆运输安全的关注。政策：中｜中期｜可信度中，可能推动运输安全与隧道应急管理检查。",
+      "verification_status": "对全国道路隧道消防、货运车辆装载及事故联动处置有警示意义；具体责任和整改措施须等待调查。",
+      "developing_details": "数字有时间差；以12月5日晚及12月6日更新报道为准，调查结论待发布。",
+      "sources": "关注事故调查、伤员救治、隧道消防整改及跨区域交通安全排查。",
+      "follow_up": [
+        {
+          "organization": "新华社",
+          "title": "福建宁德一隧道内发生车辆着火事故已致22人死亡",
+          "url": "https://www.xinhuanet.com/politics/20261205/c55e9b7f7e5741168d2033e80030c820/c.html",
+          "publish_time": "2026-12-05 09:46"
+        },
+        {
+          "organization": "财新",
+          "title": "福建宁德高速隧道内一货车失火 后方大巴车上26人遇难",
+          "url": "https://china.caixin.com/2026-12-05/102512188.html",
+          "publish_time": "2026-12-05 20:00"
+        },
+        {
+          "organization": "美联社（AP）",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://apnews.com/article/087df308d73958ecebf6ac71479e2f51",
+          "publish_time": "2026-12-06"
+        }
+      ],
+      "tags": "以应急管理部门最终调查报告为准，跟踪伤员救治和责任认定。"
+    },
+    {
+      "id": "C02",
+      "title": "天问二号首次成功采集近地小行星样品",
+      "category": "航天科技",
+      "location": "中国深空探测任务；小行星2016 HO3",
+      "event_time": "采样操作于2026-12-05 07:30左右（北京时间）实施",
+      "publish_time": "国家航天局：2026-12-05；中国政府网英文稿：2026-12-05 17:57",
+      "summary": "天问二号探测器在距离小行星约30米高度完成自主导航、姿态匹配和接触采样，监视相机数据确认成功获取样品。任务团队计划在确保安全的前提下继续探测，预计2027年4月启程返回地球。",
+      "key_facts": [
+        "首次采样于12月5日实施并获成功确认。",
+        "目标为近地小行星2016 HO3。",
+        "返回舱预计于2027年底将样品送回地球。"
+      ],
+      "importance_score": 9,
+      "importance_reason": "我国深空探测取得关键工程进展，积累自主导航、微重力采样和深空任务管理能力。",
+      "impact_assessment": "国家航天局与中国政府网均发布成功信息；样品最终返回和科学分析仍属后续阶段。",
+      "china_impact_analysis": "科技：高｜长期｜可信度高，促进深空探测技术积累。产业：中｜长期｜可信度中，带动高可靠传感、控制、材料和航天制造需求。",
+      "verification_status": "主要影响在长期科技能力和高端制造链条，短期对宏观经济及居民生活影响有限。",
+      "developing_details": "官方确认采样成功；样品返回时间为任务计划，并非已经完成。",
+      "sources": "关注后续采样、2027年返回窗口及样品分析安排。",
+      "follow_up": [
+        {
+          "organization": "国家航天局",
+          "title": "天问二号探测器首次成功开展小行星采样",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820602/content.html",
+          "publish_time": "2026-12-05"
+        },
+        {
+          "organization": "中国政府网／新华社",
+          "title": "China's Tianwen-2 probe conducts first asteroid sampling",
+          "url": "https://english.www.gov.cn/news/202612/05/content_WS6b13e000c6d00ca5f9a0ec50.html",
+          "publish_time": "2026-12-05 17:57"
+        }
+      ],
+      "tags": "跟踪后续探测和返回任务节点。"
+    }
+  ],
+  "international_news": {
+    "politics_and_diplomacy": [
+      {
+        "id": "I02",
+        "title": "俄罗斯与乌克兰互相报告新一轮袭击，基辅及第聂伯河流域安全风险持续",
+        "category": "国际安全",
+        "location": "乌克兰",
+        "event_time": "2026-12-05夜间至当天上午；相关报道于12月5日发布",
+        "publish_time": "Reuters：2026-12-05 17:08（报道页面时间）",
+        "summary": "乌克兰总统泽连斯基称，俄方袭击造成当地人员伤亡，导弹袭击涉及基辅及第聂伯河沿线城镇。此为冲突持续发展的最新进展，具体损害与责任细节应以双方后续通报及独立核查为准。",
+        "key_facts": [
+          "乌方公布了人员伤亡及受袭地点信息。",
+          "路透社报道援引乌克兰总统表态。",
+          "俄乌战事仍在持续，暂无可据此确认的停火突破。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "战事影响欧洲安全、能源与粮食供应风险，也牵动大国外交和制裁政策。",
+        "impact_assessment": "已确认的是乌方公开表态及媒体报道；现场损害和部分细节仍在发展。",
+        "china_impact_analysis": "能源：中｜短期｜可信度中，地缘风险可能影响能源风险溢价。金融：低至中｜短期｜可信度中，避险情绪或影响全球风险偏好。外贸：低｜中期｜可信度中，欧洲需求与物流风险需持续观察。",
+        "verification_status": "对中国的直接贸易影响尚不确定；若冲突外溢或能源价格波动加剧，将通过成本、汇率和欧洲需求传导。",
+        "developing_details": "事件仍在发展；目前报道包含乌方表述，独立现场核实有限。",
+        "sources": "继续关注联合国动态、双方官方通报及外交斡旋。",
+        "follow_up": [
+          {
+            "organization": "Reuters（路透社）",
+            "title": "Four killed by Russian attacks on Ukraine, Zelenskiy says",
+            "url": "https://d3ahdtrm1vsak0.cloudfront.net/news/world",
+            "publish_time": "2026-12-05 17:08（页面列示）"
+          },
+          {
+            "organization": "美国外交关系协会（CFR）",
+            "title": "Daily News Brief — December 5, 2026",
+            "url": "https://link.cfr.org/public/41015593",
+            "publish_time": "2026-12-05"
+          }
+        ],
+        "tags": "核实后续伤亡、基础设施受损情况及外交沟通进展。"
+      },
+      {
+        "id": "I03",
+        "title": "霍尔木兹海峡附近发生美军军机坠落事件，飞行员获救，原因仍在调查",
+        "category": "地缘与能源安全",
+        "location": "阿曼附近、霍尔木兹海峡",
+        "event_time": "事故发生于2026-12-04；12月5日出现后续报道",
+        "publish_time": "AP：2026-12-05；Axios：2026-12-05",
+        "summary": "美军一架军用飞机在阿曼附近海域坠落，飞行员获救并接受医疗照护。事故原因仍在调查；目前公开信息不足以确认是否遭到伊朗方面攻击。事件发生在地区军事紧张和海上封锁背景下。",
+        "key_facts": [
+          "美方确认飞行员获救。",
+          "事故原因尚未查明。",
+          "伊朗方面是否参与仍未获独立确认。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "霍尔木兹海峡是全球重要能源运输通道，军事摩擦可能放大油气供应与航运风险。",
+        "impact_assessment": "已确认事故与人员获救；事故原因及是否涉及敌对行动尚未确认。",
+        "china_impact_analysis": "能源：中至高｜短期｜可信度中，若紧张局势升级可能推高原油及航运风险溢价。金融：中｜短期｜可信度中，避险情绪或影响美元和大宗商品。",
+        "verification_status": "中国是重要能源进口国，若海峡航运受扰，进口成本、油价和海运保险费用可能上升；目前尚无证据表明本次事故已导致航运中断。",
+        "developing_details": "原因调查中；避免将未经证实的击落说法写成事实。",
+        "sources": "关注美伊官方说明、海峡通航情况及地区调停进展。",
+        "follow_up": [
+          {
+            "organization": "美联社（AP）",
+            "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+            "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
+            "publish_time": "2026-12-05"
+          },
+          {
+            "organization": "Axios",
+            "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+            "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+            "publish_time": "2026-12-05"
+          }
+        ],
+        "tags": "观察霍尔木兹海峡船舶通行、油价及各方调查结论。"
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "I01",
+        "title": "美国11月非农就业减少六千人，就业市场降温信号增强",
+        "category": "经济与就业",
+        "location": "美国",
+        "event_time": "统计期为2026年11月；数据于12月4日08:30（美国东部时间）公布",
+        "publish_time": "BLS：2026-12-04 08:30 ET；Reuters：2026-12-04",
+        "summary": "美国劳工统计局公布，11月非农就业人数减少6,000人，失业率为4.0%；9月和10月就业增幅合计下修78,000人。数据弱于此前市场预期，但失业率变化不大，不能仅凭单月数据判断经济衰退。",
+        "key_facts": [
+          "非农就业变化为减少6,000人。",
+          "失业率为4.0%，统计局称较上月变化不大。",
+          "前两个月就业增幅合计下修78,000人。"
+        ],
+        "importance_score": 9,
+        "importance_reason": "美国就业是美联储判断经济与利率路径的核心指标，影响美元利率预期及全球资产定价。",
+        "impact_assessment": "事实：就业人数减少且前值下修。分析：劳动力市场降温迹象增强，但需结合工资、劳动参与率和后续修正判断。",
+        "china_impact_analysis": "外贸：中｜中期｜可信度中，若美国需求持续走弱可能压制中国对美订单。金融：中｜短期｜可信度中，可能改变美元利率预期及人民币资产定价。",
+        "verification_status": "已确认；美国劳工统计局原始数据与路透社报道相互印证。",
+        "developing_details": "后续关注美联储12月会议对就业数据的判断及后续月份修正。",
+        "sources": [
+          {
+            "organization": "美国劳工统计局（BLS）",
+            "title": "The Employment Situation — November 2026",
+            "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+            "publish_time": "2026-12-04 08:30 ET"
+          },
+          {
+            "organization": "Reuters（路透社）",
+            "title": "Soft November jobs report complicates Fed math",
+            "url": "https://www.fidelity.com/news/article/us-economy/202612040911RTRSNEWSCOMBINED_KBN3X91NH-OUSBS_1",
+            "publish_time": "2026-12-04 09:11 ET"
+          }
+        ],
+        "follow_up": "观察12月美联储决议、经济预测及就业数据修正。",
+        "tags": [
+          "美国经济",
+          "非农就业",
+          "美联储",
+          "美元"
+        ]
+      }
+    ],
+    "technology_and_ai": [],
+    "major_social_events": []
+  },
+  "china_news": {
+    "policy_and_government": [
+      {
+        "id": "C03",
+        "title": "CR450动车组完成设计定型，商业运营仍需后续验证",
+        "category": "先进轨道交通",
+        "location": "中国",
+        "event_time": "设计定型近日完成；新华社于2026-12-05报道",
+        "publish_time": "新华社：2026-12-05 09:01及15:45",
+        "summary": "国铁集团消息称，CR450动车组完成70项整车型式试验和60万公里运用考核，完成设计定型。新华社称中国由此构建时速400公里高速列车技术体系；下一步仍需深化研究及成果应用，争取早日商业运营。",
+        "key_facts": [
+          "完成70项整车型式试验。",
+          "累计完成60万公里运用考核。",
+          "设计定型不等于已开始载客商业运营。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "高速轨道交通关键装备定型，体现高端装备、系统集成和标准体系进展。",
+        "impact_assessment": "国铁集团信息由新华社发布；商业运营时间尚未公布。",
+        "china_impact_analysis": "产业：中至高｜中长期｜可信度中，可能带动轨道交通装备、材料和控制系统升级。就业：低至中｜长期｜可信度中，产业链研发制造需求可能增加。",
+        "verification_status": "有助于高端制造和铁路装备产业链，但乘客何时可体验仍取决于后续运营验证和安排。",
+        "developing_details": "设计定型已报道；商业运营尚未启动或公布具体日期。",
+        "sources": "关注线路适配、运营安全验证、成本能耗及商业化时间表。",
+        "follow_up": [
+          {
+            "organization": "新华社",
+            "title": "新华社权威快报丨世界最快高铁列车完成设计定型",
+            "url": "https://www3.xinhuanet.com/politics/20261205/a068c927574d4bec870c3c0ba1f0c278/c.html",
+            "publish_time": "2026-12-05 09:01"
+          },
+          {
+            "organization": "人民网／新华社",
+            "title": "世界最快高铁列车完成设计定型",
+            "url": "https://finance.people.com.cn/n1/2026/1205/c1004-40846222.html",
+            "publish_time": "2026-12-05 09:23"
+          }
+        ],
+        "tags": "等待国铁集团发布后续应用和商业运营安排。"
+      }
+    ],
+    "economy_and_markets": [],
+    "technology_and_ai": [
+      {
+        "id": "C02",
+        "title": "天问二号首次成功采集近地小行星样品",
+        "category": "航天科技",
+        "location": "中国深空探测任务；小行星2016 HO3",
+        "event_time": "采样操作于2026-12-05 07:30左右（北京时间）实施",
+        "publish_time": "国家航天局：2026-12-05；中国政府网英文稿：2026-12-05 17:57",
+        "summary": "天问二号探测器在距离小行星约30米高度完成自主导航、姿态匹配和接触采样，监视相机数据确认成功获取样品。任务团队计划在确保安全的前提下继续探测，预计2027年4月启程返回地球。",
+        "key_facts": [
+          "首次采样于12月5日实施并获成功确认。",
+          "目标为近地小行星2016 HO3。",
+          "返回舱预计于2027年底将样品送回地球。"
+        ],
+        "importance_score": 9,
+        "importance_reason": "我国深空探测取得关键工程进展，积累自主导航、微重力采样和深空任务管理能力。",
+        "impact_assessment": "国家航天局与中国政府网均发布成功信息；样品最终返回和科学分析仍属后续阶段。",
+        "china_impact_analysis": "科技：高｜长期｜可信度高，促进深空探测技术积累。产业：中｜长期｜可信度中，带动高可靠传感、控制、材料和航天制造需求。",
+        "verification_status": "主要影响在长期科技能力和高端制造链条，短期对宏观经济及居民生活影响有限。",
+        "developing_details": "官方确认采样成功；样品返回时间为任务计划，并非已经完成。",
+        "sources": "关注后续采样、2027年返回窗口及样品分析安排。",
+        "follow_up": [
+          {
+            "organization": "国家航天局",
+            "title": "天问二号探测器首次成功开展小行星采样",
+            "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820602/content.html",
+            "publish_time": "2026-12-05"
+          },
+          {
+            "organization": "中国政府网／新华社",
+            "title": "China's Tianwen-2 probe conducts first asteroid sampling",
+            "url": "https://english.www.gov.cn/news/202612/05/content_WS6b13e000c6d00ca5f9a0ec50.html",
+            "publish_time": "2026-12-05 17:57"
+          }
+        ],
+        "tags": "跟踪后续探测和返回任务节点。"
+      },
+      {
+        "id": "C04",
+        "title": "工信部公布16个2026年国家先进制造业集群，人工智能与机器人入选",
+        "category": "产业政策",
+        "location": "中国",
+        "event_time": "通知发布日期2026-12-04；文件成文日期2026-11-06",
+        "publish_time": "工信部：2026-12-04 09:14",
+        "summary": "工业和信息化部公布16个国家先进制造业集群，包括上海、深广韶、杭甬人工智能集群，以及多个机器人、新能源汽车、低空装备、新型显示和稀有金属新材料集群。政策要求加强规划支持、协同创新和动态评估。",
+        "key_facts": [
+          "共公布16个国家级集群。",
+          "覆盖人工智能、机器人、新能源汽车、低空装备、新型显示和关键材料。",
+          "通知要求建立综合竞争力评价和动态调整机制。"
+        ],
+        "importance_score": 8,
+        "importance_reason": "国家级集群培育影响产业资源配置、区域协同和制造业竞争力。",
+        "impact_assessment": "工信部官网原始通知已发布；通知成文日期为11月6日，公开发布日期为12月4日。",
+        "china_impact_analysis": "科技与产业：高｜中长期｜可信度高，政策资源有望进一步向集群集中。就业：中｜中长期｜可信度中，人才和配套岗位需求可能变化。",
+        "verification_status": "对相关城市产业链、供应商和技术人才有中长期影响；政策本身不意味着立即形成新增订单或补贴。",
+        "developing_details": "已确认官方文件；具体项目、资金及考核结果待地方落实。",
+        "sources": "关注各集群实施方案、跨区域协作和后续评估。",
+        "follow_up": [
+          {
+            "organization": "工业和信息化部",
+            "title": "工业和信息化部关于公布2026年国家先进制造业集群名单的通知",
+            "url": "https://www.miit.gov.cn/jgsj/ghs/wjfb/art/2026/art_e7a8f59775dc496cb40a2c2bb1954c96.html",
+            "publish_time": "2026-12-04 09:14"
+          },
+          {
+            "organization": "工业和信息化部",
+            "title": "2026年国家先进制造业集群名单（附件）",
+            "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/56441fa86d244d5a85907aff7d54f154.pdf",
+            "publish_time": "2026-12-04"
+          }
+        ],
+        "tags": "跟踪地方配套政策和集群年度评估。"
+      }
+    ],
+    "society_and_livelihood": [
+      {
+        "id": "C01",
+        "title": "福建宁德高速隧道货车起火事故伤亡数字更新，国务院安委会挂牌督办",
+        "category": "公共安全",
+        "location": "中国福建省宁德市福鼎市",
+        "event_time": "事故发生于2026-12-05约00:00；伤亡数字在当日后续更新",
+        "publish_time": "新华社：2026-12-05 09:46（早期通报）；财新：2026-12-05 20:00；AP：2026-12-06",
+        "summary": "沈海高速吉坑隧道内货车起火并产生浓烟，后方车辆被困。新华社早期报道为22人死亡；财新援引地方通报称后续死亡人数升至26人，AP于12月6日亦报道26人死亡。国务院安委会已挂牌督办，调查仍在进行。",
+        "key_facts": [
+          "事故发生于12月5日凌晨。",
+          "新华社早期通报为22人死亡；后续财新及AP报道为26人死亡，反映统计更新时间不同。",
+          "国务院安委会挂牌督办，事故原因仍待调查结论。"
+        ],
+        "importance_score": 10,
+        "importance_reason": "重大公共安全事故，涉及隧道火灾、危化与普通货物运输管理、应急疏散及道路安全。",
+        "impact_assessment": "已确认事故发生；死亡人数以较晚的26人为当前报道数字，早期22人为初步统计。最终调查结论尚未公布。",
+        "china_impact_analysis": "民生：高｜短期｜可信度高，影响遇险人员家庭及公众对隧道消防、车辆运输安全的关注。政策：中｜中期｜可信度中，可能推动运输安全与隧道应急管理检查。",
+        "verification_status": "对全国道路隧道消防、货运车辆装载及事故联动处置有警示意义；具体责任和整改措施须等待调查。",
+        "developing_details": "数字有时间差；以12月5日晚及12月6日更新报道为准，调查结论待发布。",
+        "sources": "关注事故调查、伤员救治、隧道消防整改及跨区域交通安全排查。",
+        "follow_up": [
+          {
+            "organization": "新华社",
+            "title": "福建宁德一隧道内发生车辆着火事故已致22人死亡",
+            "url": "https://www.xinhuanet.com/politics/20261205/c55e9b7f7e5741168d2033e80030c820/c.html",
+            "publish_time": "2026-12-05 09:46"
+          },
+          {
+            "organization": "财新",
+            "title": "福建宁德高速隧道内一货车失火 后方大巴车上26人遇难",
+            "url": "https://china.caixin.com/2026-12-05/102512188.html",
+            "publish_time": "2026-12-05 20:00"
+          },
+          {
+            "organization": "美联社（AP）",
+            "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+            "url": "https://apnews.com/article/087df308d73958ecebf6ac71479e2f51",
+            "publish_time": "2026-12-06"
+          }
+        ],
+        "tags": "以应急管理部门最终调查报告为准，跟踪伤员救治和责任认定。"
+      },
+      {
+        "id": "C05",
+        "title": "税务部门明确个人折价出售闲置二手物品通常无需缴纳个税",
+        "category": "税收与民生",
+        "location": "中国",
+        "event_time": "税务部门于2026-12-04发布12366热点问答",
+        "publish_time": "新华社：2026-12-04 21:16；税费服务平台：2026-12-04",
+        "summary": "税务部门说明，个人通过二手平台折价出售自用闲置物品，因转让收入通常低于原购买价，通常无需缴纳个人所得税；若售价高于原值并产生应税所得，仍需依法申报。专门从事二手销售经营活动的，按经营所得规则处理。",
+        "key_facts": [
+          "个人自用闲置物品折价出售通常无需缴纳个税。",
+          "售价高于原值形成应税所得的情形仍依法处理。",
+          "专门经营二手销售与偶发出售个人闲置物品的税务性质不同。"
+        ],
+        "importance_score": 7,
+        "importance_reason": "直接回应平台交易纳税疑问，澄清个人闲置物品转让与经营活动的边界。",
+        "impact_assessment": "税务部门12366问答由新华社及国家税务总局税费服务平台转载说明；具体税务处理仍需结合交易性质和凭证。",
+        "china_impact_analysis": "民生：中｜短期｜可信度高，减少普通居民对偶发出售旧物的误解。",
+        "verification_status": "个人用户可区分自用闲置物品转让与持续经营；经营性销售仍需依法申报，不能把该解释理解为平台交易一律免税。",
+        "developing_details": "已确认官方问答内容；具体个案适用以税务机关解释为准。",
+        "sources": "保留购买凭证、交易记录；经营性交易按规定申报。",
+        "follow_up": [
+          {
+            "organization": "新华社",
+            "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+            "url": "https://www3.xinhuanet.com/20261204/fdff7d80ad9c40e58c8567ad20dfd002/c.html",
+            "publish_time": "2026-12-04 21:16"
+          },
+          {
+            "organization": "国家税务总局税费服务平台",
+            "title": "“闲鱼、转转卖个人闲置品是否要交税”？税务部门回应",
+            "url": "https://static.cdsb.com/micropub/Articles/202612/48983ee49ae8bfd34b5b00c11611970a.html",
+            "publish_time": "2026-12-04 15:31"
+          }
+        ],
+        "tags": "遇到持续经营、盈利或复杂交易时按实际性质咨询税务部门。"
+      }
+    ]
+  },
+  "china_impact_dashboard": {
+    "trade": "中｜中期｜可信度中。美国就业放缓若延续可能压制部分外需；目前单月数据不足以推断出口趋势。",
+    "finance": "中｜短期｜可信度中。就业数据、地区冲突与能源风险可能共同影响美元、人民币及风险资产情绪，方向仍取决于后续政策和市场反应。",
+    "technology": "高｜长期｜可信度中高。天问二号采样和CR450设计定型体现高端工程能力；先进制造业集群政策可能推动人工智能、机器人及装备产业协同。",
+    "energy": "中至高｜短期｜可信度中。霍尔木兹海峡附近事故本身未证明航运中断，但若地区紧张升级，原油进口成本和海运保险可能上升。",
+    "employment": "中｜中长期｜可信度中。先进制造业集群可能带动工程技术岗位，产业升级也将提高技能要求；短期净就业影响尚不确定。",
+    "public_livelihood": "高｜短期｜可信度高。福建隧道事故凸显道路隧道消防、货运车辆和应急疏散安全；二手闲置物品税务问答有助于厘清居民交易规则。",
+    "overall_outlook": "国内呈现重大安全事故警示与科技制造进展并行；外部则有美国就业降温、俄乌冲突和中东能源通道风险。建议关注安全治理、外需变化及能源价格的传导。",
+    "confidence": "整体中等。中国航天、工信政策、税务问答及美国就业数据有官方来源；福建事故数字存在早期与后续更新差异；中东事故原因和部分冲突现场细节仍在调查。"
+  },
+  "next_24_hours_watchlist": {
+    "events": [
+      {
+        "name": "日本10月景气动向指数初值（经济日历列示）",
+        "beijing_time": "2026-12-07 07:00（预计；按日本当地08:00换算）",
+        "status": "公开经济日历列示，建议以日本内阁府最终发布安排复核",
+        "reason": "观察日本经济领先与同步指标变化",
+        "potential_impact": "可能影响日元和日本经济预期",
+        "china_link": "日本是中国重要贸易伙伴，日元及日本需求变化可能影响区域贸易与竞争",
+        "priority": "中",
+        "source": "https://www.globalinstituteoftrading.com/research/economic-calendar?date=2026-12-05"
+      }
+    ],
+    "economic_calendar": [
+      {
+        "name": "日本景气动向指数初值",
+        "beijing_time": "2026-12-07 07:00（待官方日程复核）",
+        "priority": "中",
+        "source": "https://www.globalinstituteoftrading.com/research/economic-calendar?date=2026-12-05"
+      }
+    ],
+    "policy_announcements": [],
+    "diplomatic_events": [],
+    "technology_events": [],
+    "potential_risks": [
+      "福建宁德隧道火灾事故后续调查、伤员救治及交通安全排查。",
+      "霍尔木兹海峡附近军事事故原因调查及海峡航运风险变化。",
+      "俄乌冲突后续发展及能源、粮食和欧洲安全外溢。",
+      "美国就业数据引发的利率预期调整及全球科技股波动。"
+    ]
+  },
+  "quality_control": {
+    "duplicate_check": true,
+    "major_news_cross_verified": true,
+    "unverified_claims_marked": true,
+    "source_urls_checked": true
+  }
+}
