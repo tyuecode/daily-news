@@ -645,7 +645,7 @@
   },
   "quality_control": {
     "duplicate_check": true,
-    "major_news_cross_verified": true,
+    "major_news_cross_verified": false,
     "unverified_claims_marked": true,
     "source_urls_checked": true
   }
