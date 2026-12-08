@@ -1025,9 +1025,36 @@ def validate_briefing(b: dict) -> list[dict]:
     if no_summary:
         err(f"缺少 summary：{', '.join(no_summary[:6])}")
 
-    no_source = [i["id"] for i in items if not i.get("sources")]
-    if no_source:
-        err(f"缺少信息来源：{', '.join(no_source[:6])}")
+    # 字段错位：normalize 已自动对调，这里只做如实告知。
+    # 不改回 error —— 数据已被安全修复，阻断构建只会让站点继续下线。
+    swapped = [i["id"] for i in items if i.get("sources_swapped")]
+    if swapped:
+        warn(
+            "sources 与 follow_up 内容写反，已自动对调后渲染："
+            + ", ".join(swapped[:6])
+            + ("…" if len(swapped) > 6 else "")
+            + "。请让生成端修正字段，否则每期都会触发自动修复。"
+        )
+
+    # sources 是纯文本且不含链接，无法作为信息来源（排除已自动对调的）
+    bad_shape = []
+    for i in items:
+        if i.get("sources_swapped"):
+            continue
+        src = i.get("sources_raw")
+        if isinstance(src, str) and src.strip() and not URL_RE.search(src):
+            bad_shape.append(i["id"])
+    if bad_shape:
+        err(f"sources 为纯文本且不含链接，无法作为信息来源：{', '.join(bad_shape[:6])}")
+
+    # 真正缺失（既没有对象来源，也没被判定为写反）
+    missing_src = [
+        i["id"]
+        for i in items
+        if not i.get("sources") and not i.get("sources_swapped")
+    ]
+    if missing_src:
+        err(f"缺少信息来源：{', '.join(missing_src[:6])}")
 
     bad_url = [
         i["id"]

@@ -157,6 +157,36 @@ jobs:
           name: site-dist
           path: dist
 
+      # 防止「空产物」覆盖线上正常内容。
+      # 站点曾整体变成 404，但 Pages 项目本身正常响应（还带着我们的
+      # _headers），说明当时有一次部署上传的是几乎空目录。
+      # 这里在上传前做一次硬校验：核心文件必须在，期次页数量不能是 0。
+      - name: 校验产物非空
+        run: |
+          set -e
+          fail() { echo "::error::$1"; exit 1; }
+
+          test -d dist || fail "dist 目录不存在"
+          test -f dist/index.html || fail "缺少 dist/index.html"
+          test -f dist/archive.html || fail "缺少 dist/archive.html"
+          test -f dist/404.html || fail "缺少 dist/404.html"
+          test -f dist/sitemap.xml || fail "缺少 dist/sitemap.xml"
+
+          PAGES=$(ls -1 dist/news/*.html 2>/dev/null | wc -l)
+          echo "期次页面：$PAGES 个"
+          [ "$PAGES" -ge 1 ] || fail "期次页面为 0，拒绝部署空站点"
+
+          # 首页必须真的有内容，不能是空壳
+          SIZE=$(wc -c < dist/index.html)
+          echo "首页大小：$SIZE 字节"
+          [ "$SIZE" -ge 2000 ] || fail "dist/index.html 过小（$SIZE 字节），疑似构建不完整"
+
+          # 静态资源必须存在（带哈希或不带哈希都接受）
+          ls dist/style*.css >/dev/null 2>&1 || fail "缺少样式文件"
+          ls dist/site*.js   >/dev/null 2>&1 || fail "缺少脚本文件"
+
+          echo "产物校验通过。"
+
       - name: 发布到 Cloudflare Pages
         id: deploy
         uses: cloudflare/wrangler-action@v3

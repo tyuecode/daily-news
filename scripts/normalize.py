@@ -247,6 +247,24 @@ def detect_breaking(item: dict) -> dict:
 # --------------------------------------------------------------------------
 # 单条新闻
 # --------------------------------------------------------------------------
+def _looks_like_misordered_sources(sources: Any, follow_up: Any) -> bool:
+    """
+    判断 sources 与 follow_up 是否被写反。
+
+    只在这两种形态同时成立时才判为错位，宁可不修也不误改：
+      sources   是纯文本且不含 http 链接（正常的 sources 一定有链接）
+      follow_up 是对象数组且至少一项含 http 链接（正常的 follow_up 是文字）
+    """
+    src_is_text = isinstance(sources, str) and sources.strip() != ""
+    if src_is_text and "http" in sources.lower():
+        return False
+    fu_has_link = isinstance(follow_up, list) and any(
+        isinstance(x, dict) and str(x.get("url") or "").startswith("http")
+        for x in follow_up
+    )
+    return bool(src_is_text and fu_has_link)
+
+
 def normalize_news_item(raw: Any, region: str, section: str = "") -> dict:
     """
     把一条原始新闻规范化。
@@ -259,8 +277,25 @@ def normalize_news_item(raw: Any, region: str, section: str = "") -> dict:
     if not isinstance(raw, dict):
         return {}
 
+    # 自动修复：sources 与 follow_up 写反。
+    #
+    # 生成端实际发生过这种错位——sources 里填了「继续关注…」这类展望文字，
+    # 真正的来源对象（含 url）跑到了 follow_up。渲染后果是「信息来源」区块
+    # 没有链接、「后续关注」区块显示机构名和 URL，比构建失败更难发现。
+    #
+    # 判定条件刻意保守，避免误把正常数据改坏：
+    #   sources   是纯文本，且不含任何 http 链接
+    #   follow_up 是对象数组，且至少一项带 http 链接
+    # 两者同时成立才认为写反，此时对调。
+    raw_sources = raw.get("sources")
+    raw_follow = raw.get("follow_up")
+    swapped = False
+    if _looks_like_misordered_sources(raw_sources, raw_follow):
+        raw_sources, raw_follow = raw_follow, raw_sources
+        swapped = True
+
     sources = []
-    for s in _list(raw.get("sources")):
+    for s in _list(raw_sources):
         if not isinstance(s, dict):
             continue
         sources.append(
@@ -291,8 +326,14 @@ def normalize_news_item(raw: Any, region: str, section: str = "") -> dict:
         ),
         "verification_status": _text(raw.get("verification_status")),
         "developing_details": [t for t in (_text(x) for x in _list(raw.get("developing_details"))) if t],
-        "follow_up": [t for t in (_text(x) for x in _list(raw.get("follow_up"))) if t],
+        # 用对调后的 raw_follow：写反时这里拿到的才是真正的后续关注文字
+        "follow_up": [t for t in (_text(x) for x in _list(raw_follow)) if t],
         "sources": sources,
+        # 保留原始形态供闸门说明「这次是否触发过自动修复」，
+        # 规范化后的 sources 只留对象，错位证据会丢。
+        "sources_raw": raw.get("sources"),
+        "follow_up_raw": raw.get("follow_up"),
+        "sources_swapped": swapped,
         "tags": [t for t in (_text(x) for x in _list(raw.get("tags"))) if t],
     }
     item["breaking"] = detect_breaking(raw)
