@@ -1,0 +1,390 @@
+{
+  "briefing_config": {
+    "title": "每日国际与中国热点新闻早报",
+    "news_date": "2026-12-08",
+    "generated_at": "2026-12-08 20:45:54 +08:00",
+    "timezone": "Asia/Shanghai",
+    "coverage_period": "2026-12-07 20:45:54至2026-12-08 20:45:54（北京时间；仅纳入窗口内新发生或公布的进展，背景信息另行标注）"
+  },
+  "daily_overview": {
+    "headline": "中国年度经济政策定调与外贸数据走强；全球市场聚焦美联储，AI算力监管和欧洲安全风险仍值得关注。",
+    "international_overview": "国际焦点集中在乌克兰冬季民防与欧洲安全、AI相关科技股波动、美国云算力监管倡议，以及澳大利亚央行维持高利率。",
+    "china_overview": "中国方面，中央政治局会议明确2027年宏观政策取向；前11个月外贸保持较快增长；社保基金投资规则将于明年初调整。",
+    "key_takeaways": [
+      "2027年中国政策强调扩大内需、就业优先、积极财政与适度宽松货币政策。",
+      "前11个月中国货物贸易进出口49.8万亿元，同比增长20.8%，但不能据此认定内需全面复苏。",
+      "美联储会议与AI板块估值分歧是全球市场短期焦点。",
+      "云算力客户审查目前仍是微软倡议，不是已经生效的美国法规。",
+      "重大新闻的独立交叉核实覆盖不完全，已在各条核实状态中标明。"
+    ]
+  },
+  "top_5_headlines": [
+    {
+      "id": "CN-POL-001",
+      "title": "中央政治局会议部署2027年经济工作：扩大内需、就业优先与房地产风险化解",
+      "importance_score": 10,
+      "reason": "这是年度宏观政策方向的重要信号，影响财政、货币、就业、房地产和资本市场预期。"
+    },
+    {
+      "id": "CN-ECO-001",
+      "title": "中国前11个月货物贸易进出口总值49.8万亿元，同比增长20.8%",
+      "importance_score": 9,
+      "reason": "外贸是宏观增长与产业链景气的重要指标，数据覆盖全国且具备官方统计基础。"
+    },
+    {
+      "id": "INT-POL-001",
+      "title": "泽连斯基在赫尔辛基呼吁盟友继续对俄施压",
+      "importance_score": 8,
+      "reason": "战争持续影响欧洲安全、能源基础设施与外交联盟协调。"
+    },
+    {
+      "id": "INT-ECO-001",
+      "title": "美股科技板块在美联储会议前出现反弹，AI估值分歧仍在",
+      "importance_score": 8,
+      "reason": "AI资本开支和估值影响全球科技股与风险偏好，美联储会议可能改变金融条件预期。"
+    },
+    {
+      "id": "CN-POL-002",
+      "title": "全国社会保障基金境内投资管理新规公布，2027年1月1日起施行",
+      "importance_score": 8,
+      "reason": "国家长期储备基金投资规则调整，涉及长期资本配置与风险管理框架。"
+    }
+  ],
+  "international_news": {
+    "politics_and_diplomacy": [
+      {
+        "id": "INT-POL-001",
+        "title": "泽连斯基在赫尔辛基呼吁盟友继续对俄施压",
+        "category": "国际政治与外交",
+        "location": "芬兰赫尔辛基、乌克兰",
+        "event_time": "2026-12-08（峰会及公开表态）",
+        "publish_time": "2026-12-08（美联社报道）",
+        "summary": "乌克兰总统泽连斯基在民防与避难设施峰会上质疑部分伙伴是否仍愿对俄罗斯保持压力，并呼吁提供移动防空避难设施。会谈外交取向与冬季基础设施安全成为焦点。",
+        "key_facts": "泽连斯基要求至少1200座移动避难设施；乌方称俄军袭击造成乌境内人员伤亡与能源设施压力；俄罗斯国防部另称拦截乌方无人机，双方表述各自归属。",
+        "importance_score": 8,
+        "importance_reason": "战争持续影响欧洲安全、能源基础设施与外交联盟协调。",
+        "impact_assessment": "欧洲安全与能源风险：中；周期：中期；可信度：中（基于单一现场报道及交战方信息）。",
+        "china_impact_analysis": "若冲突升级，欧洲能源与保险风险溢价可能间接影响中国外需和大宗商品价格；短期影响中、周期短至中期、可信度中。",
+        "verification_status": "现场峰会与泽连斯基表态由美联社报道；战场伤亡和拦截数字属于当事方通报，尚未独立逐项核实。",
+        "developing_details": "冬季能源设施受袭及盟友政策协调仍在发展。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "美联社",
+            "title": "Zelenskyy questions commitment of some Ukraine allies during Helsinki summit",
+            "url": "https://apnews.com/article/russia-ukraine-zelenskyy-finland-allies-putin-62b1e79b0b03b0775d2ca2f34086e1d1",
+            "publish_time": "2026-12-08（页面报道；精确时刻未显示）"
+          }
+        ],
+        "tags": "观察美欧援助安排、冬季能源设施受袭情况及后续外交接触。"
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "INT-ECO-001",
+        "title": "美股科技板块在美联储会议前出现反弹，AI估值分歧仍在",
+        "category": "全球经济与金融市场",
+        "location": "美国",
+        "event_time": "2026-12-08（美股盘前及市场交易）",
+        "publish_time": "2026-12-08（路透社）",
+        "summary": "路透社称，经历前一交易日AI相关股票下跌后，美股股指期货小幅走高，英伟达等芯片股盘前反弹。市场仍关注AI资本开支回报、芯片出口合规与美联储政策路径。",
+        "key_facts": "路透报道英伟达盘前上涨1.4%，此前四个交易日累计下跌超过16%；美联储于12月8日至9日召开年内最后一次会议；市场关注利率决定及主席新闻发布会。",
+        "importance_score": 8,
+        "importance_reason": "AI资本开支和估值影响全球科技股与风险偏好，美联储会议可能改变金融条件预期。",
+        "impact_assessment": "全球风险偏好：中；周期：短期；可信度：中（盘前数据会随交易时段变化）。",
+        "china_impact_analysis": "若美债利率预期上行，人民币资产风险偏好可能受扰；若AI投资放缓，全球算力供应链订单预期或调整。金融影响中、短期、可信度中；科技影响中、中期、可信度中。",
+        "verification_status": "路透社报道为盘前时点，不能视作美股最终收盘表现；利率结果尚未公布。",
+        "developing_details": "关注美联储声明、点阵图及科技公司对AI投入的后续说明。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "路透社",
+            "title": "Wall St futures edge up as AI firms recover; Fed in focus",
+            "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
+            "publish_time": "2026-12-08（美股盘前报道；页面精确时刻未显示）"
+          }
+        ],
+        "tags": "核对美联储正式声明和美股收盘数据后再判断市场方向。"
+      },
+      {
+        "id": "INT-ECO-002",
+        "title": "澳大利亚央行维持现金利率4.85%，强调通胀压力仍广泛存在",
+        "category": "全球经济与金融市场",
+        "location": "澳大利亚",
+        "event_time": "2026-12-08（货币政策委员会会议）",
+        "publish_time": "2026-12-08（澳大利亚储备银行公告）",
+        "summary": "澳大利亚储备银行一致决定将现金利率维持在4.85%。央行指出燃料和其他商品价格、劳动力成本及AI相关技术商品需求仍给通胀带来压力，金融条件需要在一段时间内保持限制性。",
+        "key_facts": "利率维持4.85%；通胀预计在2027年大部分时间高于3%，并在2027年末回到2%至3%目标区间上沿；下一次决议日期为2027年2月9日。",
+        "importance_score": 7,
+        "importance_reason": "澳大利亚利率处于较高水平，反映主要经济体仍需在通胀与增长之间权衡。",
+        "impact_assessment": "澳洲融资成本与消费：中；周期：短至中期；可信度高（央行原始声明）。",
+        "china_impact_analysis": "澳洲需求及融资条件变化可能影响中国对澳出口、矿产贸易和留学消费；对中国贸易影响低至中、周期中期、可信度中。",
+        "verification_status": "利率决定已由央行公布，通胀路径为央行预测而非确定结果。",
+        "developing_details": "后续观察澳洲就业、物价和央行会议纪要。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "澳大利亚储备银行",
+            "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+            "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+            "publish_time": "2026-12-08"
+          },
+          {
+            "organization": "澳大利亚广播公司（ABC）",
+            "title": "Reserve Bank board leaves cash rate on hold at 4.85pc in December in unanimous decision",
+            "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+            "publish_time": "2026-12-08 14:36 AEDT"
+          }
+        ],
+        "tags": "关注澳洲2027年通胀与就业数据。"
+      }
+    ],
+    "technology_and_ai": [
+      {
+        "id": "INT-TECH-001",
+        "title": "哈萨克斯坦企业向英伟达下单逾4亿美元芯片，交付仍待美国许可",
+        "category": "国际科技与人工智能",
+        "location": "哈萨克斯坦、美国",
+        "event_time": "2026-12-08（企业宣布首笔订单）",
+        "publish_time": "2026-12-08（路透社）",
+        "summary": "哈萨克斯坦Freedom Holding称，已为主权AI枢纽项目向英伟达下达超过4亿美元芯片首单，但交付仍需美国出口许可。项目显示中亚国家正加快建设本地AI算力基础设施。",
+        "key_facts": "订单涉及Blackwell架构B300芯片；项目规划总投资约20亿美元；芯片交付受美国出口许可约束。",
+        "importance_score": 7,
+        "importance_reason": "反映先进AI芯片出口许可和全球算力布局持续交织。",
+        "impact_assessment": "全球AI算力布局：中；周期：中长期；可信度：中（订单为企业披露，交付仍待许可）。",
+        "china_impact_analysis": "中亚算力投资可能形成区域云服务竞争，也凸显美国芯片许可制度对第三国采购的影响。对中国云服务与区域数字合作影响中、长期、可信度中。",
+        "verification_status": "订单及融资计划来自企业新闻发布会转述；实际交付与许可证尚未确认。",
+        "developing_details": "后续关注美国许可审批、设备交付与项目融资。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "路透社",
+            "title": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track",
+            "url": "https://www.reuters.com/world/asia-pacific/kazakhstans-freedom-holding-says-chip-deal-with-nvidia-track-2026-12-08/",
+            "publish_time": "2026-12-08（页面报道；精确时刻未显示）"
+          }
+        ],
+        "tags": "跟踪许可决定及项目建设节点。"
+      },
+      {
+        "id": "INT-TECH-002",
+        "title": "微软拟推动美国云服务商核验AI客户身份并报告可疑用途",
+        "category": "国际科技与人工智能",
+        "location": "美国",
+        "event_time": "2026-12-08（微软高管拟提出政策倡议）",
+        "publish_time": "2026-12-08（路透社）",
+        "summary": "路透社报道，微软总裁布拉德·史密斯计划再次呼吁美国政府要求大型云服务商核验AI客户身份、识别并报告可疑活动。若政策落地，云算力客户审查可能进一步制度化。",
+        "key_facts": "提议针对大型云服务商；政策目标包括降低恶意AI使用及绕过先进芯片出口限制的风险；目前属于企业政策倡议，并非已生效法规。",
+        "importance_score": 7,
+        "importance_reason": "云端算力治理可能影响跨境AI服务和全球模型开发者的合规成本。",
+        "impact_assessment": "跨境云服务监管：中；周期：中期；可信度中。",
+        "china_impact_analysis": "中国企业使用美国云服务、海外数据中心及跨境算力资源时，可能面对更严格客户身份与用途审查；影响中、周期中期、可信度中。",
+        "verification_status": "目前为微软倡议，尚不能视作美国政府已采纳或实施的规则。",
+        "developing_details": "观察美国商务部或国会是否提出正式规则，以及其他云厂商回应。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "路透社",
+            "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse",
+            "url": "https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/",
+            "publish_time": "2026-12-08（页面报道；精确时刻未显示）"
+          }
+        ],
+        "tags": "等待美国政府正式政策文本，不将企业建议等同监管规定。"
+      }
+    ],
+    "major_social_events": []
+  },
+  "china_news": {
+    "policy_and_government": [
+      {
+        "id": "CN-POL-001",
+        "title": "中央政治局会议部署2027年经济工作：扩大内需、就业优先与房地产风险化解",
+        "category": "中国政策与政务",
+        "location": "中国北京",
+        "event_time": "2026-12-07（会议召开）",
+        "publish_time": "2026-12-07 14:07:33（新华社发布）",
+        "summary": "中央政治局会议分析研究2027年经济工作，提出实施更加积极有效的财政政策和适度宽松的货币政策，把扩大内需与就业优先摆在突出位置，并强调稳住房地产市场、完善资本市场稳市机制。",
+        "key_facts": "会议要求推动消费扩容提质、投资止跌回稳；推进现代化产业体系建设；推动房地产发展新模式基础制度平稳落地；有序化解存量风险、防范增量风险。",
+        "importance_score": 10,
+        "importance_reason": "这是年度宏观政策方向的重要信号，影响财政、货币、就业、房地产和资本市场预期。",
+        "impact_assessment": "宏观政策预期：高；周期：中长期；可信度高（新华社发布会议通稿）。",
+        "china_impact_analysis": "消费与就业优先或带动服务消费、耐用品更新及地方稳就业政策；房地产风险化解有助于降低金融拖累，但实际效果取决于后续中央经济工作会议及政策细则。",
+        "verification_status": "政策方向已公布，具体预算规模、工具参数和实施时间尚未全部明确。",
+        "developing_details": "下一步关注中央经济工作会议及各部委落实文件。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "新华社",
+            "title": "中共中央政治局召开会议 分析研究2027年经济工作",
+            "url": "https://www.news.cn/politics/20261207/926182fb39e54137b7fe30bed5f37653/c.html",
+            "publish_time": "2026-12-07 14:07:33"
+          },
+          {
+            "organization": "新华网",
+            "title": "新华视点｜推动经济持续向新向优向好发展——从中央政治局会议看2027年经济工作奋进方向",
+            "url": "https://www.news.cn/fortune/20261208/2f2e5782bf5247c4b16ec4321f48a1dd/c.html",
+            "publish_time": "2026-12-08 00:22:51"
+          }
+        ],
+        "tags": "对照后续财政预算、货币政策工具和房地产配套细则。"
+      },
+      {
+        "id": "CN-POL-002",
+        "title": "全国社会保障基金境内投资管理新规公布，2027年1月1日起施行",
+        "category": "中国政策与政务",
+        "location": "中国北京",
+        "event_time": "2026-11-27（规章签署）；2026-12-07（公布与答记者问）",
+        "publish_time": "2026-12-07 21:46:45（新华社报道）",
+        "summary": "财政部、人力资源社会保障部修订全国社会保障基金境内投资管理办法，扩大可投资产品范围，同时强化投资比例、集中度、管理人和托管人风险约束。新规自2027年1月1日起施行。",
+        "key_facts": "可投资范围增加存托凭证、基础设施公募REITs及部分套期保值工具；存款和利率类产品比例不得低于40%，二级市场股票类产品不得高于40%。",
+        "importance_score": 8,
+        "importance_reason": "国家长期储备基金投资规则调整，涉及长期资本配置与风险管理框架。",
+        "impact_assessment": "长期资金制度：中高；周期：长期；可信度高（部委规章及答记者问）。",
+        "china_impact_analysis": "可能提高社保基金投资工具的制度确定性，但不等于立即大幅增持股票；资产配置仍受比例限制和安全性要求约束。对资本市场影响中、长期、可信度中。",
+        "verification_status": "规章条文和施行日期已明确；具体资产配置调整节奏未公布。",
+        "developing_details": "关注2027年实施细则、投资管理人遴选和基金年度投资报告。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "财政部、人力资源社会保障部",
+            "title": "全国社会保障基金境内投资管理办法（财政部、人力资源社会保障部令第117号）",
+            "url": "https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207_4006050.htm",
+            "publish_time": "2026-11-27公布；2026-12-07答记者问"
+          },
+          {
+            "organization": "新华社",
+            "title": "两部门修订出台《全国社会保障基金境内投资管理办法》",
+            "url": "https://www.xinhuanet.com/fortune/20261207/f59b12cbfee14de386e6c502fe05400d/c.html",
+            "publish_time": "2026-12-07 21:46:45"
+          }
+        ],
+        "tags": "后续以财政部、人社部及社保基金会披露为准。"
+      }
+    ],
+    "economy_and_markets": [
+      {
+        "id": "CN-ECO-001",
+        "title": "中国前11个月货物贸易进出口总值49.8万亿元，同比增长20.8%",
+        "category": "中国经济与金融市场",
+        "location": "中国",
+        "event_time": "2026-01-01至2026-11-30（统计期）；2026-12-08（公布）",
+        "publish_time": "2026-12-08 13:35（中国政府网转载新华社）",
+        "summary": "海关总署数据显示，2026年前11个月中国货物贸易进出口总值49.8万亿元，同比增长20.8%；出口增长18.1%，进口增长24.6%。11月单月进出口4.99万亿元，同比增长27.8%。",
+        "key_facts": "前11个月出口28.87万亿元、进口20.93万亿元；11月出口增长23.4%、进口增长34.3%；机电产品出口增长25.9%。",
+        "importance_score": 9,
+        "importance_reason": "外贸是宏观增长与产业链景气的重要指标，数据覆盖全国且具备官方统计基础。",
+        "impact_assessment": "出口韧性：高；周期：中期；可信度高（海关统计，经政府网发布）。",
+        "china_impact_analysis": "出口增长为制造业订单与就业提供支撑；进口增速较快，但不能单凭名义金额推断内需全面复苏。需继续关注贸易伙伴结构、价格因素及贸易摩擦。",
+        "verification_status": "官方总量数据与美联社报道的贸易顺差及单月增速互相印证；结构性成因仍需结合商品和伙伴明细。",
+        "developing_details": "后续观察12月外贸、出口价格、进口数量和主要贸易伙伴政策。",
+        "sources": "",
+        "follow_up": [
+          {
+            "organization": "中国政府网（新华社）",
+            "title": "China's foreign trade expands 20.8 pct in first 11 months",
+            "url": "https://english.www.gov.cn/archive/statistics/202612/08/content_WS6b17973cc6d00ca5f9a0ec9d.html",
+            "publish_time": "2026-12-08 13:35"
+          },
+          {
+            "organization": "美联社",
+            "title": "China's trade surplus is on track for a record year as November exports soar",
+            "url": "https://apnews.com/article/a857088a5a5533e859197b230ee71812",
+            "publish_time": "2026-12-08（页面报道；精确时刻未显示）"
+          }
+        ],
+        "tags": "跟踪海关分商品、分市场数据及主要经济体贸易救济措施。"
+      }
+    ],
+    "technology_and_ai": [],
+    "society_and_livelihood": []
+  },
+  "china_impact_dashboard": {
+    "trade": "影响程度：中高；周期：中期；可信度：高。前11个月外贸总额增长20.8%，出口增长18.1%，对制造业订单和就业形成支撑；但贸易摩擦与市场集中度仍是风险。",
+    "finance": "影响程度：中；周期：短中期；可信度：中。美联储政策预期可能影响全球美元流动性和风险偏好；国内稳市机制获政治局会议强调，但不构成股市收益保证。",
+    "technology": "影响程度：中；周期：中长期；可信度：中。海外云算力客户核验倡议及芯片出口许可显示算力合规趋严，企业需加强跨境云服务和芯片供应链合规。",
+    "energy": "影响程度：低至中；周期：短中期；可信度：中。当前纳入的国际事件未证实出现新的关键能源运输中断；应继续跟踪中东局势和油价，而不引用未经核实的断供说法。",
+    "employment": "影响程度：中；周期：中期；可信度：中。政治局会议将就业优先置于突出位置，外贸制造业增长有助订单稳定，实际就业改善仍需后续就业数据确认。",
+    "public_livelihood": "影响程度：中；周期：中长期；可信度：中。扩大消费、稳房地产与社保基金规则完善均与居民预期相关；社保基金投资规则调整不意味着个人养老金账户立即变化。",
+    "overall_outlook": "中国政策基调偏稳增长并强化内需和就业，外贸表现较强；外部需关注美联储、AI投资预期和地缘安全。市场方向仍取决于后续政策落地和数据。",
+    "confidence": "总体中等。中国政策、外贸和澳洲利率有官方原始来源；乌克兰现场进展、美国市场与AI政策倡议部分依赖单家媒体，未达到所有重大新闻双来源独立核验标准。"
+  },
+  "next_24_hours_watchlist": {
+    "events": [
+      {
+        "name": "美联储年内最后一次议息会议继续举行",
+        "beijing_time": "2026-12-09（会议继续；决议预计北京时间12月10日03:00，已超出本次24小时窗口）",
+        "reason": "观察利率决定、经济预测和主席对2027年政策路径的表述。",
+        "potential_impact": "可能影响美元、美债收益率、全球股债估值和风险偏好。",
+        "china_link": "影响人民币汇率、港股和跨境资本风险偏好。",
+        "priority": "高",
+        "schedule_status": "会议日程已公布；决议时间据经济日历换算，需以美联储正式日程为准。",
+        "source": "https://us.econoday.com/byweek?day=8&lid=0&month=12&year=2026"
+      },
+      {
+        "name": "乌克兰冬季民防峰会后续安排",
+        "beijing_time": "时间待确认（峰会于12月8日在芬兰举行）",
+        "reason": "观察移动避难设施承诺及盟友对乌支持安排。",
+        "potential_impact": "影响欧洲安全和冬季能源设施风险。",
+        "china_link": "间接影响欧洲需求、能源价格与航运保险风险。",
+        "priority": "中",
+        "schedule_status": "峰会已举行；后续公告时间未确认。",
+        "source": "https://apnews.com/article/russia-ukraine-zelenskyy-finland-allies-putin-62b1e79b0b03b0775d2ca2f34086e1d1"
+      }
+    ],
+    "economic_calendar": [
+      {
+        "name": "美国联邦公开市场委员会会议",
+        "beijing_time": "12月9日会议继续；政策决定预计12月10日03:00（北京时间）",
+        "priority": "高",
+        "status": "正式会议日程；决议时点来自经济日历。",
+        "source": "https://us.econoday.com/byweek?day=8&lid=0&month=12&year=2026"
+      },
+      {
+        "name": "美国11月消费者价格指数",
+        "beijing_time": "预计12月10日21:30（北京时间，超出未来24小时）",
+        "priority": "高",
+        "status": "经济日历列示，须以美国劳工统计局日程为最终依据。",
+        "source": "https://us.econoday.com/byweek?day=8&lid=0&month=12&year=2026"
+      }
+    ],
+    "policy_announcements": [
+      {
+        "name": "中国2027年经济工作后续部署及中央经济工作会议日程",
+        "beijing_time": "时间待确认",
+        "priority": "中",
+        "status": "尚无本次检索中可核实的准确公开时间，不作为已确定日程。",
+        "source": "https://www.news.cn/politics/20261207/926182fb39e54137b7fe30bed5f37653/c.html"
+      }
+    ],
+    "diplomatic_events": [
+      {
+        "name": "乌克兰民防峰会后续与美俄乌外交接触",
+        "beijing_time": "时间待确认",
+        "priority": "中",
+        "status": "后续会谈日程未获正式确认。",
+        "source": "https://apnews.com/article/russia-ukraine-zelenskyy-finland-allies-putin-62b1e79b0b03b0775d2ca2f34086e1d1"
+      }
+    ],
+    "technology_events": [
+      {
+        "name": "英伟达芯片向哈萨克斯坦项目交付许可进展",
+        "beijing_time": "时间待确认",
+        "priority": "中",
+        "status": "企业订单已宣布，许可证审批与交付日期未公布。",
+        "source": "https://www.reuters.com/world/asia-pacific/kazakhstans-freedom-holding-says-chip-deal-with-nvidia-on-track-2026-12-08/"
+      }
+    ],
+    "potential_risks": [
+      "美联储政策与市场预期偏差引发跨资产波动。",
+      "AI云算力客户核验倡议可能演变为跨境合规要求，但当前尚非生效法规。",
+      "乌克兰冬季能源设施安全风险持续，关注经独立来源核实的后续进展。"
+    ]
+  },
+  "quality_control": {
+    "duplicate_check": true,
+    "major_news_cross_verified": false,
+    "unverified_claims_marked": true,
+    "source_urls_checked": true
+  }
+}
